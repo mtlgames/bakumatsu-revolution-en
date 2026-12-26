@@ -29,13 +29,22 @@ Flags: bits 8-11 pick the size (scales at `0x197410`: 0.88, 0.80, 0.62, 1.0, 0.7
   width in cells of 12 px, except inside the string class (`LENGTH_INSIDE`), which indexes characters with it.
 - **Texts longer than their field** (items, skills, quests...): byte `1F` and three letters (`A` + 5 bits each) stand
   for an entry in a table in the new space. Converting expands them, so they work in every box.
+- **Line count of coded texts.** The skill window centres its description by the lines `0x2F62C` counts in the raw bytes,
+  where a code hides the breaks: two-line texts hung over the window's frame. Its call (`0x431C8`) now spells codes out.
+  The other callers count program and menu strings, which have no codes.
 - **EBOOT strings longer than their slot** move to the new space and every reference follows (`Eboot.repoint`).
 - **Menu text over 64 bytes.** `0xA4394` copied it into 64 bytes inside the window object, and the overflow moved the
   window off the screen; over 128 it drew nothing. It now keeps a pointer: 384 bytes, checked by `tools/fit.py`.
 - **Brackets in dialogue.** `0x32FEC` turned `[ < (` into colours and `] > )` into colour off. No line uses them, so the
   comparisons are disabled and English can use brackets.
 - **Moved columns** (`vwf.PLACES`): x positions in code changed by a few pixels where a whole English word needs them
-  (quest goal/place/reward, "Difficulty", shop prices before "ryo", profile jobs, dojo button hints).
+  (quest goal/place/reward, "Difficulty", shop prices before "ryo", profile jobs, dojo button hints). `vwf.ATTACK` does
+  the same for the gear window's attack value, whose x the game computes from the label's length.
+- **Centred texts.** The menus' own popups (bag, synthesis, shop, storage, vault), the hero's creation and the money
+  windows centre or right-align by `length()` x their 14 px cell (`0x98` / `0x160` of the screen, set at `0x35628`), while
+  our `length()` rounds up in 12 px cells: texts came out up to 14 px left. Those 41 calls (`vwf.CENTRED`) go to a second
+  `length()` that counts in 14 px, to the nearest. `tools/debug/align.py` compares every text's edges with the original.
+- **The element question** (`0x3DD4C`) is three texts, "Type", the element, "Add it?"; `vwf.IMBUE` moves the third.
 - **Headings and button hints** are pictures; their cut-out tables are ours (`docs/re/graphics.md` §Redrawing).
 - A plain `%` or `@` is stored as `％`/`＠` (`gametext.stored`) and drawn as the ASCII one: both start codes.
 

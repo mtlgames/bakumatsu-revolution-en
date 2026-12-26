@@ -173,7 +173,7 @@ def program(elf, english):
 def code_sites():
     """[(vaddr, bytes)] of every place in the program the build patches on purpose (vwf.py, gfx.py)."""
     words = [*vwf.CONVERT_CALLS, *vwf.NEW_GLYPH_CALLS, *vwf.PLACES, *vwf.BRACKETS, *vwf.MENU_TEXT, *vwf.LENGTH_INSIDE,
-             *gfx.FLOOR_CARD, gfx.FLOOR_DRAW_CALL]
+             vwf.LINES_CALL, vwf.ATTACK[0], vwf.IMBUE[0], *vwf.CENTRED, *gfx.FLOOR_CARD, gfx.FLOOR_DRAW_CALL]
     return ([(site, 4) for site in words] + [(site, 8) for site in (*vwf.HOOKS, vwf.LENGTH)]
             + [(gfx.HEADING_TABLE, 16 * len(gfx.HEADINGS)),
                (gfx.HINT_TABLE + 16 * gfx.FIRST_HINT, 16 * len(gfx.HINT_ORDER))])
@@ -253,7 +253,8 @@ def intended_relocations(elf, new):
     rect_xy, rect_pos, advance_xy, advance_pos, measure = vwf.HOOKS
     entries = [(site, 3, {vwf.CONVERT}) for site in vwf.CONVERT_CALLS]
     entries += [(site, 3, {vwf.NEW_GLYPH}) for site in vwf.NEW_GLYPH_CALLS]
-    entries += [(site, 3, set()) for site in (*vwf.LENGTH_INSIDE, vwf.MENU_TEXT[1])]
+    entries += [(site, 3, set()) for site in (*vwf.LENGTH_INSIDE, vwf.MENU_TEXT[1], vwf.LINES_CALL)]
+    entries += [(site, 3, {vwf.WIDTH}) for site in vwf.CENTRED]
     entries.append((gfx.FLOOR_DRAW_CALL, 3, {gfx.FLOOR_DRAW}))
     entries += [(site, 2, {site + 8}) for site in (rect_xy, rect_pos, advance_xy, advance_pos)]
     entries += [(measure, 2, {0x29E0C, measure + 8}), (vwf.LENGTH, 2, {vwf.WIDTH})]

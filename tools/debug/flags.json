@@ -27,6 +27,18 @@
   102,
   8
  ],
+ "create_female": [
+  86,
+  22
+ ],
+ "discard_confirm": [
+  84,
+  23
+ ],
+ "discard_done": [
+  88,
+  31
+ ],
  "dojo": [
   59,
   17
@@ -103,6 +115,10 @@
   95,
   12
  ],
+ "dojo_page_2": [
+  84,
+  11
+ ],
  "dorm": [
   14,
   5
@@ -110,6 +126,22 @@
  "dungeon_menu": [
   160,
   7
+ ],
+ "dungeon_menu_1": [
+  160,
+  21
+ ],
+ "dungeon_menu_2": [
+  162,
+  5
+ ],
+ "dungeon_menu_3": [
+  164,
+  19
+ ],
+ "dungeon_menu_4": [
+  164,
+  3
  ],
  "dungeon_oboro": [
   130,
@@ -130,6 +162,10 @@
  "exchange": [
   150,
   14
+ ],
+ "exchange_items": [
+  156,
+  19
  ],
  "floor_card_oboro": [
   130,
@@ -155,6 +191,18 @@
   145,
   29
  ],
+ "imbue_confirm": [
+  91,
+  4
+ ],
+ "imbue_done": [
+  91,
+  27
+ ],
+ "item_remove": [
+  87,
+  4
+ ],
  "job": [
   58,
   11
@@ -162,6 +210,10 @@
  "job_confirm": [
   78,
   19
+ ],
+ "job_gunner": [
+  74,
+  9
  ],
  "kawara": [
   7,
@@ -311,6 +363,14 @@
   83,
   30
  ],
+ "synth_confirm": [
+  108,
+  10
+ ],
+ "synth_done": [
+  108,
+  28
+ ],
  "synth_howto": [
   71,
   19
@@ -318,6 +378,10 @@
  "synth_howto_weapons": [
   87,
   13
+ ],
+ "synth_menu": [
+  68,
+  14
  ],
  "synth_mix": [
   85,
@@ -343,8 +407,48 @@
   45,
   11
  ],
+ "town_dojo": [
+  65,
+  23
+ ],
+ "town_newsstand": [
+  50,
+  25
+ ],
+ "town_shop": [
+  60,
+  9
+ ],
+ "upgrade_confirm": [
+  87,
+  26
+ ],
+ "upgrade_done": [
+  89,
+  19
+ ],
  "vault": [
   21,
   13
+ ],
+ "vault_deposit": [
+  36,
+  7
+ ],
+ "vault_deposited": [
+  39,
+  31
+ ],
+ "vault_withdraw": [
+  32,
+  21
+ ],
+ "vault_withdraw_ask": [
+  39,
+  3
+ ],
+ "vault_withdrawn": [
+  39,
+  27
  ]
 }

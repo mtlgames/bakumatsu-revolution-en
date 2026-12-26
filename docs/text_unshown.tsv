@@ -1,0 +1,12 @@
+# Strings no tour shows, "id<TAB>reason" each; read by tools/debug/cover.py. No waivers for whole groups.
+eb_159df4	the details of a save, drawn by the PSP's own menu outside the game (fit.py: SYSTEM); PPSSPPHeadless has no such menu
+td_001	name of a school building, left from another game: no code draws it (fit.py: TEXTDATA_SYSTEM)
+td_002	name of a school building, left from another game: no code draws it (fit.py: TEXTDATA_SYSTEM)
+td_003	name of a school building, left from another game: no code draws it (fit.py: TEXTDATA_SYSTEM)
+td_004	name of a school building, left from another game: no code draws it (fit.py: TEXTDATA_SYSTEM)
+td_005	name of a school building, left from another game: no code draws it (fit.py: TEXTDATA_SYSTEM)
+td_011	name of the save for the PSP's own save dialog and menu, which the game does not draw
+td_012	name of the save for the PSP's own save dialog and menu, which the game does not draw
+eb_15913c	the prompt of the PSP's own keyboard, which PPSSPP draws, not the game: read in the shot of name_keyboard
+eb_159334	the prompt of the PSP's own keyboard, which PPSSPP draws, not the game: read in the shot of profile_comment
+sfo_title	the title in the PSP's own menu, outside the game (PARAM.SFO; tests/test_romdiff.py reads it back from the build)

@@ -76,5 +76,7 @@ quantity	px	190	docs/boxes/shop_quantity.png	centred	1	1
 quantity_unit	px	90	docs/boxes/shop_quantity.png	after the digits	1	1
 create_confirm	px	260	docs/boxes/create_confirm.png	the question under the hero creation, x 155 to the window's edge	1	1
 popup	px	370	docs/boxes/quest_confirm.png	window as wide as its text plus 50 px (90 for a notice without Yes and No), as many lines as the Japanese; a question under 150 px leaves Yes and No outside the window	1	1
-popup_item	px	240	docs/boxes/shop_confirm.png	fixed window, the item on the line above; the text sits 24 px left of the centre	1	1
+popup_item	px	240	docs/boxes/shop_confirm.png	fixed window, the item on the line above; centred by vwf.CENTRED	1	1
 popup_job	px	290	docs/boxes/job_confirm.png	fixed window; a job name is part of the second line	2	1
+vault_ask	px	200	docs/boxes/vault_deposit.png	fixed window, inner edges at x 122 and 343; centred by vwf.CENTRED	1	1
+vault_done	px	280	docs/boxes/vault_deposited.png	fixed window, x 78 to 402, the amount on the line above; centred by vwf.CENTRED	1	1

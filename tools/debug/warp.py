@@ -99,13 +99,19 @@ class Game:
         return self.run.frame()
 
     def run_to(self, frame):
+        """Run to a frame, in steps: psp.py gives up on a stop after 30 s, which a long wait takes on a busy machine."""
+        for step in range(int(self.at) + 240, int(frame), 240):
+            self._run_to(step)
+        self._run_to(frame)
+
+    def _run_to(self, frame):
         target = self.run.base + round(frame * psp.FRAME_US)
         while True:
             st = self.ws.call("cpu.status")
             if st["stepping"]:
                 fn = self.hooks.get(st["pc"] - LOAD)
-                if fn and st["us"] != self._hit:
-                    self._hit = st["us"]
+                if fn and (st["us"], st["pc"]) != self._hit:  # the clock has whole microseconds: two hooks can share one
+                    self._hit = st["us"], st["pc"]
                     fn(self, st["pc"] - LOAD)
                 if st["us"] >= target - 100:
                     break

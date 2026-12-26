@@ -26,6 +26,8 @@ WAS = {0x2AB34: (0xAFC400BC, 0xAFC600C0), 0x2B1FC: (0xAFC400BC, 0xAFC600C0), 0x2
        0x2B24C: (0x02609025, 0x0216B021), 0x29DD4: (0x34040000, 0x2D4A0081), LENGTH: (0x03E00008, 0x8C82000C)}
 LENGTH_INSIDE = (0xA3B98, 0xA3BA4, 0xA3D04)  # its calls in the class itself, which index characters with it
 WIDTH = 0x2A3D4  # (size, format, ...) -> pixels
+LINES = 0x2F62C  # (text) -> its number of lines, from the raw bytes: an expansion code hides the line breaks
+LINES_CALL = 0x431C8  # the skill window, which centres the description by it; every other caller has uncoded text
 CELL = 12  # the narrowest cell the layouts multiply a length by (size 4); 14 at size 1, where the gap gets a bit wider
 # Dialogue turns ] [ > < ) ( into colour codes: the instructions that load each to compare with. No line uses them, so
 # they load a value no byte has, and English can have its brackets.
@@ -48,9 +50,24 @@ PLACES = {0x72BF8: (0x8C, 0x7E),  # profile page 3: the job names, further from 
           0x7AB74: (0x142, 0x132), 0x7ABA4: (0x142, 0x132), 0x7AC10: (0x142, 0x132),
           0x78218: (0x13D, 0x12D), 0x4EAFC: (0x137, 0x127),
           0x7A740: (0x2A, 0x22), 0x7A760: (0x74, 0x70),  # quest list: Solo/Co-op Quest, and the word Difficulty
+          0x4D248: (0xDA, 0xC3),  # quest results: the heading, in the middle of its window
           0x7C354: (0x11E, 0x11A),  # shop: the price column, so that "ryo" stays inside the window
           # dojo lessons: R Fast-Forward and the square's Show/Hide Window, ending at x 475 like in the other scenes
           0x6EEC8: (433, 398), 0x6EEE4: (417, 382), 0x6EF00: (305, 270), 0x6EF1C: (289, 254)}
+# gear window: the attack value 42 px after the column's start, not 4 cells (48), or it touches "Guard":
+# addu $a2, $fp, $a2 becomes addiu $a2, $fp, 42
+ATTACK = 0x3A174, 0x03C63021, 0x27C6002A
+# "Type", the element in its brackets, "Add it?": the third piece 66 px after the second, not 3 cells (42), which is room
+# for the longest element: addu $a2, $a0, $a1 becomes addiu $a2, $zero, 66
+IMBUE = 0x3E570, 0x00853021, 0x24060042
+# Calls of length() that centre a text, size its window or align it right, always by the menus' own cell (WIDE, at 0x98
+# and 0x160 of the screens). They get the length in that cell, to the nearest: rounded up in CELL, it put the text
+# up to 14 px left. Popups of the bag, synthesis, shop, storage and vault, the hero's creation, money.
+WIDE = 14
+CENTRED = (0x35F3C, 0x37DC8, 0x3ABE0, 0x3AC7C, 0x3CFEC, 0x3D0CC, 0x3D298, 0x3DEEC, 0x3E1A4, 0x3E3F8, 0x3E4C4, 0x3EE34,
+           0x3EEA8, 0x3EFB4, 0x3F18C, 0x3FA08, 0x3FB84, 0x3FBFC, 0x3FE98, 0x3FF50, 0x40C6C, 0x40D8C, 0x41048, 0x43E38,
+           0x43F1C, 0x441BC, 0x442A0, 0x6D1A8, 0x6D25C, 0x6D2E0, 0x73F14, 0x73FD8, 0x74088, 0x740F4, 0x744B8, 0x745C4,
+           0x74630, 0x7C660, 0x7C7B8, 0x7C978, 0x7E4B4)
 SCALES = 0x197410
 STRINGS = (0x228000, 0x234000)
 
@@ -322,7 +339,7 @@ scan:
     la $a1, FORMAT
     jal WIDTH
     lw $a2, 0($a2)
-    addiu $v0, $v0, CELL - 1
+    addiu $v0, $v0, ROUND
     ori $t0, $zero, CELL
     divu $zero, $v0, $t0
     mflo $v0
@@ -337,6 +354,51 @@ colour:                         # @5r, @%dr: skip to its r
     addiu $t0, $t0, 1
     b scan
     nop
+done:
+    jr $ra
+    nop
+"""
+
+# $a0 = a text -> its lines, counted in what an expansion code stands for ($t3 = the text to go back to after it)
+LINES_STUB = """
+    ori $v0, $zero, 1
+    move $t3, $zero
+    ori $t4, $zero, 0x1f
+    ori $t5, $zero, 0x0a
+count:
+    lbu $t1, 0($a0)
+    beqz $t1, ended
+    addiu $a0, $a0, 1
+    beq $t1, $t4, code
+    nop
+    bne $t1, $t5, count
+    nop
+    b count
+    addiu $v0, $v0, 1
+code:
+    lbu $t0, 0($a0)
+    lbu $t1, 1($a0)
+    lbu $t2, 2($a0)
+    addiu $t3, $a0, 3
+    addiu $t0, $t0, -0x41
+    addiu $t1, $t1, -0x41
+    addiu $t2, $t2, -0x41
+    sll $t0, $t0, 10
+    sll $t1, $t1, 5
+    or $t0, $t0, $t1
+    or $t0, $t0, $t2
+    sll $t0, $t0, 2
+    la $t1, LONG
+    addu $t0, $t0, $t1
+    lw $t0, 0($t0)
+    b count
+    addu $a0, $t0, $t1
+ended:
+    beqz $t3, done
+    nop
+    move $a0, $t3
+    b count
+    move $t3, $zero
 done:
     jr $ra
     nop
@@ -380,6 +442,8 @@ def install(elf, long_texts=(), moved=None, split=None):
     for site, (old, new) in PLACES.items():
         assert elf.word(site) & 0xFFFF == old, hex(site)
         elf.put(site, elf.word(site) & 0xFFFF0000 | new, "moved column")
+    for (site, was, new), name in ((ATTACK, "attack value"), (IMBUE, "element question")):
+        elf.put(site, new, name, was)
     names["LONG"] = elf.add(long_table(long_texts))
     convert = elf.asm(CONVERT_STUB.replace("NSIZES", str(len(latinfont.SIZES))), names)
     for site in CONVERT_CALLS:
@@ -403,7 +467,12 @@ def install(elf, long_texts=(), moved=None, split=None):
     elf.put(accept, MENU_WORDS[accept] & 0xFFFF0000 | MENU_LIMIT + 1, "menu length", MENU_WORDS[accept])
     elf.jal(copy, elf.asm(KEEP_POINTER), STRCPY)
     elf.put(use, 0x8E280084, "menu text", MENU_WORDS[use])  # lw $t0, 0x84($s1)
+    elf.jal(LINES_CALL, elf.asm(LINES_STUB, names), LINES)
     own = elf.asm(LENGTH_ORIGINAL, {})
     for site in LENGTH_INSIDE:
         elf.jal(site, own, LENGTH)
-    hook(LENGTH, LENGTH_STUB.replace("CELL", str(CELL)), {"FORMAT": elf.add(b"%s\0"), "WIDTH": WIDTH})
+    width = {"FORMAT": elf.add(b"%s\0"), "WIDTH": WIDTH}
+    hook(LENGTH, LENGTH_STUB.replace("ROUND", str(CELL - 1)).replace("CELL", str(CELL)), width)
+    nearest = elf.asm(LENGTH_STUB.replace("ROUND", str(WIDE // 2)).replace("CELL", str(WIDE)), width)
+    for site in CENTRED:
+        elf.jal(site, nearest, LENGTH)

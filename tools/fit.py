@@ -56,7 +56,8 @@ LAST_LINE = {"event": 236}  # the page-turn petal sits at the end of the last of
 
 # ids "td_NNN": numbers and ranges
 TEXTDATA = {
-    "popup": "6-10 13-39 46-50 60-85 105 108-112 118-124 128-131",
+    "vault_ask": "46 47", "vault_done": "48 49",
+    "popup": "6-10 13-39 50 60-85 105 108-112 118-124 128-131",
     "menu": "44 45 114-116", "title": "125-127", "heading": "41-43 117", "menu_hint": "51-59", "quest_label": "86-88",
     "log": "89-100", "job_hint": "101-103", "popup_job": "104", "item_name": "106", "item_desc": "107", "cost": "113",
     "unit": "40",

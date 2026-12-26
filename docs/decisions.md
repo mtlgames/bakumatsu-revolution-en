@@ -30,3 +30,7 @@ D1-D9 are the owner's standing answers, given in the harness prompt on 2026-12-2
   program); the dungeon HUD has "Floor" under its two-digit number, inside the badge.
 - **Pictures:** brush lettering for headings, plates and signs, plain sans for button hints; the shop street's signs are
   English too (General Store, New Arrivals, Dango, Pawn). The logo stays Japanese (D5).
+- **Popups (phase 8):** the program centres texts by their real width, and the element question is short ("Type【Fire】
+  Add it?") because its window is fixed. Texts that start at a fixed place get a wording that ends up centred.
+- **Lone words:** no description or line ends on a single leftover word, except a sentence of its own ("Thanks."), a
+  punchline ("Hii-chan♪") and an item's name after "Tells you how to make:".

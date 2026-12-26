@@ -18,6 +18,11 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 - Emotion: anger, fear, grief and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
 
+Known, not findings:
+- An entry with blank English is a leftover no code refers to (`eb_152024`, the saving joke: 0 references,
+  `script/keep_jp.txt`) or a particle English needs no word for. No player sees either.
+- `eb_151eb0` is only measured, to centre "Type", the element and "Add it?", which the game draws as three pieces.
+
 ## Report
 ### Issues
 #### Critical (continuity break, reveal given away, wrong speaker)

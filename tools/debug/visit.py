@@ -82,6 +82,8 @@ def visit(scene, iso, out, folder):
             scene.then(g)
         shutil.copy(g.shot("s.png"), os.path.join(out, scene.name + ".png"))
         rows = drawlog.log(g, 2, windows=True)
+        if len(rows) < 3:  # some dungeon windows are drawn every few frames
+            rows = drawlog.log(g, 8, windows=True)
         with open(os.path.join(out, scene.name + ".txt"), "w", encoding="utf-8", newline="\n") as f:
             for caller, x, y, flags, text in rows:
                 f.write(f"{caller if caller == 'window' else format(caller, '06x')}\t{x}\t{y}\t{flags:x}\t{text!r}\n")

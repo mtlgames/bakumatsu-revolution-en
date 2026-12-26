@@ -22,3 +22,13 @@ One line each: the skill file it belongs in, then the fact.
 - `references/pipeline.md` §Checks: a ROM-diff test that permits a site because its patched word points into the new space passes any misdirected write; derive the sites from the original references to what moved, and read every string back from the built files.
 - `assets/batches.py`: control codes are compared as counts, so two colour codes swapped pass lint; compare the colour codes in order too. `needs_english` must not skip whole categories: each one goes in `keep_jp.txt` with its reason.
 - `references/translation.md`: message pieces that end in a space lose it in a TSV edited by hand (an editor or tool trims line ends); re-add them with a script and test the joined sentences.
+- `references/platform-psp.md` §Engine: when long strings are stored as short codes and expanded at draw time, the game's own line counter sees no line breaks in the code; give it the count (here `vwf.LINES`), or multi-line boxes come out one line high.
+- `references/platform-psp.md` §Engine: after a font change that alters what the game's length() counts, search every caller that multiplies it by a cell width: one screen used its own cell and drew its question over the window border.
+- `references/emulator-qa.md` §Hooks: list screens cache a second copy of each record's name; overwriting only the record leaves the old name on screen.
+- `references/emulator-qa.md` §Hooks: two breakpoints can fire in the same microsecond, so a hook runner that skips "already handled" stops must compare time and address, not time alone.
+- `references/emulator-qa.md` §Hooks: the draw log runs ahead of the picture; log first, wait a few frames, then take the shot.
+- `references/emulator-qa.md` §Text coverage: a script that a running tour chain loads later must not be edited until the chain has started it; copy the tools or wait.
+- `references/emulator-qa.md` §Visual QA: compare every text's left, centre and right edge with the original's draw log (tools/debug/align.py here); it found popups 8-14 px off centre that marker tours, fit checks and earlier reviews had passed.
+- `references/emulator-qa.md` §Debug tool: showing a popup's text in another popup does not test its own window; three pieces joined in the real one ran over the border. Open each real popup (sell the needed items through the shop's stock in memory).
+- `references/emulator-qa.md` §Debug tool: a scratch script named like a standard module (typing.py) breaks every script run from its folder.
+- `references/emulator-qa.md` §Hooks: a wait of 1000 frames can outlast psp.py's 30 s socket limit on a busy machine and looks like a hang; run long waits in steps.

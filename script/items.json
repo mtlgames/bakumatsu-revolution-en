@@ -375,7 +375,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "ざっとう[n]少し強化された短剣[n]",
-  "en": "A slightly improved[n]dagger"
+  "en": "A slightly[n]improved dagger"
  },
  {
   "id": "item_027_name",
@@ -473,7 +473,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "こてつ[n]優れた武士が使ったと[n]される刀",
-  "en": "A sword said to have[n]been used by a fine[n]samurai"
+  "en": "A sword said to[n]have been used[n]by a fine samurai"
  },
  {
   "id": "item_034_name",
@@ -823,7 +823,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "らいきり[n]雷すらも切ったと[n]いわれる剣",
-  "en": "They say it cut even[n]lightning"
+  "en": "They say it cut[n]even lightning"
  },
  {
   "id": "item_059_name",
@@ -1159,7 +1159,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "ぼうじゃく[n]邪なモノを叩きすぎて[n]紅に染まった棒",
-  "en": "A stick dyed red from[n]beating too many evil[n]things"
+  "en": "A stick dyed red[n]from beating too[n]many evil things"
  },
  {
   "id": "item_083_name",
@@ -2503,7 +2503,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "もくぎょのうろこ[n]異様な輝きを出す[n]木魚達磨の鱗",
-  "en": "A scale of a Mokugyo[n]Daruma, with an eerie[n]gleam"
+  "en": "A scale of a[n]Mokugyo Daruma, with[n]an eerie gleam"
  },
  {
   "id": "item_179_name",
@@ -2699,7 +2699,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "ごうかなおおがさ[n]とても豪華な大きな傘[n]まだ使えそう",
-  "en": "A large, very fancy[n]umbrella[n]It still looks usable"
+  "en": "A large and very[n]fancy umbrella[n]It still looks usable"
  },
  {
   "id": "item_193_name",
@@ -2727,7 +2727,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "ごうかなはい[n]価値がある物が燃えた[n]後に残った灰",
-  "en": "What was left after[n]something valuable[n]burned"
+  "en": "What was left[n]after something[n]valuable burned"
  },
  {
   "id": "item_195_name",
@@ -3203,7 +3203,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "すざくのはね[n]聖獣朱雀の力が[n]宿った羽",
-  "en": "A feather with the power[n]of the sacred beast[n]Suzaku"
+  "en": "A feather with[n]the power of the[n]sacred beast Suzaku"
  },
  {
   "id": "item_229_name",
@@ -3217,7 +3217,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "せいりゅうのつの[n]聖獣青龍の力が[n]宿った角",
-  "en": "A horn with the power[n]of the sacred beast[n]Seiryu"
+  "en": "A horn with[n]the power of the[n]sacred beast Seiryu"
  },
  {
   "id": "item_230_name",
@@ -3231,7 +3231,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "びゃっこのきば[n]聖獣白虎の力が[n]宿った牙",
-  "en": "A fang with the power[n]of the sacred beast[n]Byakko"
+  "en": "A fang with[n]the power of the[n]sacred beast Byakko"
  },
  {
   "id": "item_231_name",
@@ -3245,7 +3245,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "げんぶのこうら[n]聖獣玄武の力が[n]宿った甲羅",
-  "en": "A shell with the power[n]of the sacred beast[n]Genbu"
+  "en": "A shell with[n]the power of the[n]sacred beast Genbu"
  },
  {
   "id": "item_232_name",
@@ -3273,7 +3273,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "ひゃくめのびゃくがん[n]百目の特別な力を[n]持つ目",
-  "en": "An eye that holds a[n]special power of[n]Hyakume's"
+  "en": "An eye that holds[n]a special power[n]of Hyakume's"
  },
  {
   "id": "item_234_name",
@@ -3525,7 +3525,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "ごうりきのまもり[n]力が上がるお守り[n]",
-  "en": "A charm that raises[n]Power"
+  "en": "A charm that[n]raises Power"
  },
  {
   "id": "item_252_name",
@@ -3553,7 +3553,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "けんじゃのまもり[n]知恵が上がるお守り[n]",
-  "en": "A charm that raises[n]Wits"
+  "en": "A charm that[n]raises Wits"
  },
  {
   "id": "item_254_name",
@@ -3581,7 +3581,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "かいそくのまもり[n]素早さが上がるお守り[n]",
-  "en": "A charm that raises[n]Speed"
+  "en": "A charm that[n]raises Speed"
  },
  {
   "id": "item_256_name",
@@ -3609,7 +3609,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "こううんのまもり[n]運が上がるお守り[n]",
-  "en": "A charm that raises[n]Luck"
+  "en": "A charm that[n]raises Luck"
  },
  {
   "id": "item_258_name",

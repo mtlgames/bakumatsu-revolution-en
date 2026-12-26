@@ -58,11 +58,15 @@ DUNGEON = routes(ACCEPT, SKIP_EVENT)
 TO_CHEST = "8 right;40 -;8 right;40 -;8 right;70 -;8 right;30 -;8 down;30 -;8 left;30 -;8 down;16 -"
 UP = tap("up", 20, 8)  # town menus remember the cursor
 BUY = routes(TOWN, SHOP, pick(1), A, A, B, B)  # buy one medicine, back to town (cursor on the shop)
+DEPOSITED = routes(TOWN, DORM, pick(1), pick(0), A)  # all the money into the vault
 DEPOSIT = routes(BUY, UP, UP, A, pick(0), pick(0))  # dorm > warehouse > deposit: the bag's list
 # become a priest (the job whose staff grants a skill), buy the staff (third weapon), equip it
 PRIEST = routes(TOWN, DORM, pick(3), pick(1), tap("left", 20, 8), A, B, B)
 STAFF = routes(PRIEST, DOWN, DOWN, A, pick(0), pick(2), A, B, B)
 EQUIPPED = routes(STAFF, tap("triangle", 100, 8), pick(0), A, A)
+LEFT = tap("left", 20, 8)  # from No to Yes
+# buy two more herbs and put all three in the pot: medicine; then the question
+MIX = routes(BUY, A, pick(1), A, A, A, A, B, B, MENU, pick(2), pick(0), pick(0), A, *[UP] * 3, A, tap("start", 100, 8))
 
 
 # ---- hooks ----
@@ -166,6 +170,35 @@ def into_dungeon(g):
     g.wait(240)
 
 
+def orbs(*steps):
+    """From the shop's open item list, whose first two items become the staff's upgrade orb and the fire orb: buy one of
+    each and play the steps. An item record starts with its number, from 1."""
+    def then(g):
+        sys.path.append(os.path.join(ROOT, "tools"))
+        import iso9660
+        with open(g.iso, "rb") as f:
+            table = next(f"{lba * 2048} {size}" for path, lba, size, _ in iso9660.listing(f) if path.endswith("itemall.dat"))
+            at, size = map(int, table.split())
+            f.seek(at)
+            table = f.read(size)
+        heap = g.ws.mem(HEAP[0], HEAP[1] - HEAP[0])
+        for listed, sold in ((273, 2), (277, 9)):
+            record = table[4 + 190 * listed:4 + 190 * (listed + 1)]
+            found = [m.start() for m in re.finditer(re.escape(record[:40]), heap)]
+            if not found:
+                raise RuntimeError("the shop's stock is not in memory")
+            for start in found:
+                g.write(HEAP[0] + start - warp.LOAD, struct.pack("<H", sold + 1))
+        g.play(routes(A, A, DOWN, A, A, B, B, MENU, *steps))
+    return then
+
+
+def exchange_items(g):
+    """The loot exchange with something to cash in: the first chest's item."""
+    g.play(routes(TO_CHEST, "60 -"))
+    late(dungeon([state(7)]), "120 -")(g)
+
+
 def event_scenes():
     out = []
     for family, folder, fmt in ((0, "board", "B{}"), (4, "terminal", "T{:02d}"), (5, "station", "S{:04d}")):
@@ -238,7 +271,31 @@ def scenes():
               net=True),
         Scene("coop_rooms", routes(TOWN, KAWARA, pick(1), pick(1), "400 -"), net=True),
     ]
+    s += [
+        Scene("town_newsstand", routes(TOWN, DOWN)),
+        Scene("town_shop", routes(TOWN, DOWN, DOWN)),
+        Scene("town_dojo", routes(TOWN, DOWN, DOWN, DOWN)),
+        Scene("job_gunner", routes(TOWN, DORM, pick(3), DOWN, DOWN)),
+        Scene("create_female", routes(warp.CREATE, DOWN, RIGHT)),
+        Scene("vault_deposit", routes(TOWN, DORM, pick(1), pick(0))),
+        Scene("vault_withdraw", routes(TOWN, DORM, pick(1), pick(1))),
+        Scene("vault_deposited", routes(DEPOSITED, "60 -")),
+        Scene("vault_withdraw_ask", routes(DEPOSITED, "60 -", A, "60 -", DOWN, "60 -", A, "60 -")),
+        Scene("vault_withdrawn", routes(DEPOSITED, "60 -", A, "60 -", DOWN, "60 -", A, "60 -", A, "60 -")),
+        Scene("item_remove", routes(EQUIPPED, A)),
+        # the bag's and the synthesis screens' own popups
+        Scene("discard_confirm", routes(BUY, MENU, pick(0), A, A)),
+        Scene("discard_done", routes(BUY, MENU, pick(0), A, A, LEFT, A, "60 -")),
+        Scene("synth_menu", routes(STAFF, MENU, pick(2), pick(0))),
+        Scene("synth_confirm", MIX),
+        Scene("synth_done", routes(MIX, LEFT, A, "320 -")),
+        Scene("upgrade_confirm", routes(STAFF, A, pick(1)), then=orbs(pick(2), pick(0), pick(1), A, "60 -")),
+        Scene("upgrade_done", routes(STAFF, A, pick(1)), then=orbs(pick(2), pick(0), pick(1), A, "60 -", LEFT, A, "90 -")),
+        Scene("imbue_confirm", routes(STAFF, A, pick(1)), then=orbs(pick(2), pick(0), pick(2), A, A)),
+        Scene("imbue_done", routes(STAFF, A, pick(1)), then=orbs(pick(2), pick(0), pick(2), A, A, LEFT, A, "90 -")),
+    ]
     # 18 dojo tutorials, ten to a page
+    s.append(Scene("dojo_page_2", routes(TOWN, DOJO, RIGHT)))
     for i in range(18):
         page, row = divmod(i, 10)
         s.append(Scene(f"dojo_{i + 1:02d}", routes(TOWN, DOJO, *[RIGHT] * page, pick(row), "120 -")))
@@ -249,6 +306,8 @@ def scenes():
         s.append(Scene(f"floor_card_{name}", ACCEPT, [quest_data(q)], then=to_floor_card))
     s += [
         Scene("dungeon_menu", DUNGEON, then=lambda g: g.play(MENU)),
+        *[Scene(f"dungeon_menu_{n}", DUNGEON, then=lambda g, n=n: g.play(routes(MENU, *[DOWN] * n))) for n in range(1, 5)],
+        Scene("exchange_items", DUNGEON, then=exchange_items),
         Scene("stairs", DUNGEON, then=late(dungeon([(0x2C5, b"\0"), (0x205, b"\1")], True), "60 -")),
         Scene("exchange", DUNGEON, then=late(dungeon([state(7)]), "120 -")),
         Scene("quest_clear", DUNGEON, then=late(dungeon([state(3), (0x1CC, b"\1")], True), "150 -")),

@@ -132,7 +132,7 @@ def entry_key(entry):
 
 
 # Counters and particles English has no word for (個 twice, を after a sum): a blank
-BLANKED = ("eb_151dc0", "eb_159cec", "eb_1595e8")
+BLANKED = ("eb_151dc0", "eb_159cec", "eb_1595e8", "eb_151ea8")
 _groups = None
 
 

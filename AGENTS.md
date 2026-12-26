@@ -11,6 +11,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Fits:     `python -X utf8 tools/fit.py` (English vs `docs/boxes.tsv`; `--list ID` prints a string's box and pixels)
 - Tour:     `python -X utf8 tools/debug/visit.py ISO OUT [name..]` (shot + draw log per scene, any build); `build.py --marker`
   / `--stress` for engine or box changes, `tools/debug/marker_check.py` for the whole proof (~2 min).
+- Forced:   `python -X utf8 tools/debug/forced.py ISO OUT [job..]` (every string no scene reaches, stress cases), then
+  `cover.py`, `centre.py`, `align.py` and `qasheets.py` on the folders, then the skill's `qa_gate.py` and `vqa.py` (`docs/re/debug.md`).
+- QA gate:  `python -X utf8 tools/qa_check.py` (smoke, every string seen, popups centred, every sheet's verdict on this build)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/bakumatsu_en.iso --out work/qa/smoke --frames 900 --smoke`
 - Scenes:   `python -X utf8 tools/debug/scenes.py regen [name..]` (debug tool, ~10 min for all; env `ROM_UNDER_TEST`
   for a build). Reach any screen with it, never ask for saves. Strings: `tools/debug/viewer.py OUT --id items:0-9`.
