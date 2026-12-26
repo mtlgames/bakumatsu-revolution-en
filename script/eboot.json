@@ -1,0 +1,3989 @@
+[
+ {
+  "id": "eb_14ec8c",
+  "box": "eboot",
+  "size": 47,
+  "refs": 0,
+  "dup": "★ボリュームファイルのオープンに失敗しました★[n]",
+  "jp": "★ボリュームファイルのオープンに失敗しました★[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_14eddc",
+  "box": "eboot",
+  "size": 19,
+  "refs": 0,
+  "dup": "オーバーラン検出",
+  "jp": "オーバーラン検出",
+  "en": ""
+ },
+ {
+  "id": "eb_15032c",
+  "box": "eboot",
+  "size": 43,
+  "refs": 1,
+  "dup": "Lボタンでホスト、Rボタンでクライアント接続[n]",
+  "jp": "Lボタンでホスト、Rボタンでクライアント接続[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_150358",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "○ボタンでメンバーFIX[n]",
+  "jp": "○ボタンでメンバーFIX[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_150374",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "部屋",
+  "jp": "部屋",
+  "en": ""
+ },
+ {
+  "id": "eb_15037c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "－－",
+  "jp": "－－",
+  "en": ""
+ },
+ {
+  "id": "eb_150948",
+  "box": "eboot",
+  "size": 51,
+  "refs": 0,
+  "dup": "常駐テクスチャの読み込み用領域の解放に失敗しました",
+  "jp": "常駐テクスチャの読み込み用領域の解放に失敗しました",
+  "en": ""
+ },
+ {
+  "id": "eb_150b8c",
+  "box": "eboot",
+  "size": 35,
+  "refs": 1,
+  "dup": "タイプの指定が間違っています:[%d]",
+  "jp": "タイプの指定が間違っています:[%d]",
+  "en": ""
+ },
+ {
+  "id": "eb_150c5c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "メモリの確保に失敗しました[n]",
+  "jp": "メモリの確保に失敗しました[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_150ddc",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "あ",
+  "jp": "あ",
+  "en": ""
+ },
+ {
+  "id": "eb_1511a8",
+  "box": "eboot",
+  "size": 27,
+  "refs": 0,
+  "dup": "０で除算しようとしました",
+  "jp": "０で除算しようとしました",
+  "en": ""
+ },
+ {
+  "id": "eb_151220",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "はい",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "eb_151228",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "いいえ",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "eb_151bc0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "良好",
+  "jp": "良好",
+  "en": ""
+ },
+ {
+  "id": "eb_151bc8",
+  "box": "eboot",
+  "size": 3,
+  "refs": 2,
+  "dup": "毒",
+  "jp": "毒",
+  "en": ""
+ },
+ {
+  "id": "eb_151bcc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "睡眠",
+  "jp": "睡眠",
+  "en": ""
+ },
+ {
+  "id": "eb_151bd4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "混乱",
+  "jp": "混乱",
+  "en": ""
+ },
+ {
+  "id": "eb_151bdc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "魔封じ",
+  "jp": "魔封じ",
+  "en": ""
+ },
+ {
+  "id": "eb_151bf8",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "タイトルへ戻りますか？",
+  "jp": "タイトルへ戻りますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_151c10",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "所持金",
+  "jp": "所持金",
+  "en": ""
+ },
+ {
+  "id": "eb_151c18",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "両",
+  "jp": "両",
+  "en": ""
+ },
+ {
+  "id": "eb_151c20",
+  "box": "eboot",
+  "size": 3,
+  "refs": 2,
+  "dup": "＋",
+  "jp": "＋",
+  "en": ""
+ },
+ {
+  "id": "eb_151c94",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "道具",
+  "jp": "道具",
+  "en": ""
+ },
+ {
+  "id": "eb_151c9c",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "技",
+  "jp": "技",
+  "en": ""
+ },
+ {
+  "id": "eb_151ca0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "合成",
+  "jp": "合成",
+  "en": ""
+ },
+ {
+  "id": "eb_151ca8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "状態",
+  "jp": "状態",
+  "en": ""
+ },
+ {
+  "id": "eb_151cb0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "冒険記録",
+  "jp": "冒険記録",
+  "en": ""
+ },
+ {
+  "id": "eb_151cbc",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "タイトルへ",
+  "jp": "タイトルへ",
+  "en": ""
+ },
+ {
+  "id": "eb_151cc8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "合成方法",
+  "jp": "合成方法",
+  "en": ""
+ },
+ {
+  "id": "eb_151cd8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 0,
+  "dup": "振動",
+  "jp": "振動",
+  "en": ""
+ },
+ {
+  "id": "eb_151cf0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "個数",
+  "jp": "個数",
+  "en": ""
+ },
+ {
+  "id": "eb_151cf8",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "無",
+  "jp": "無",
+  "en": ""
+ },
+ {
+  "id": "eb_151cfc",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "火",
+  "jp": "火",
+  "en": ""
+ },
+ {
+  "id": "eb_151d00",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "氷",
+  "jp": "氷",
+  "en": ""
+ },
+ {
+  "id": "eb_151d04",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "雷",
+  "jp": "雷",
+  "en": ""
+ },
+ {
+  "id": "eb_151d08",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "土",
+  "jp": "土",
+  "en": ""
+ },
+ {
+  "id": "eb_151d0c",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "ー",
+  "jp": "ー",
+  "en": ""
+ },
+ {
+  "id": "eb_151d10",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "技封じ",
+  "jp": "技封じ",
+  "en": ""
+ },
+ {
+  "id": "eb_151d18",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "攻撃：",
+  "jp": "攻撃：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d20",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "防御：",
+  "jp": "防御：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d28",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "体力：",
+  "jp": "体力：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d30",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "技　：",
+  "jp": "技　：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d38",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "状態付与：",
+  "jp": "状態付与：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d44",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "装備制限：",
+  "jp": "装備制限：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d50",
+  "box": "eboot",
+  "size": 3,
+  "refs": 2,
+  "dup": "剣",
+  "jp": "剣",
+  "en": ""
+ },
+ {
+  "id": "eb_151d54",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "僧",
+  "jp": "僧",
+  "en": ""
+ },
+ {
+  "id": "eb_151d58",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "銃",
+  "jp": "銃",
+  "en": ""
+ },
+ {
+  "id": "eb_151d5c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "力　　：",
+  "jp": "力　　：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d68",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "知恵　：",
+  "jp": "知恵　：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d74",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "素早さ：",
+  "jp": "素早さ：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d80",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "運　　：",
+  "jp": "運　　：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d8c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 3,
+  "dup": "属性：",
+  "jp": "属性：",
+  "en": ""
+ },
+ {
+  "id": "eb_151d98",
+  "box": "eboot",
+  "size": 11,
+  "refs": 2,
+  "dup": "レア度：",
+  "jp": "レア度：",
+  "en": ""
+ },
+ {
+  "id": "eb_151da4",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "個数を選択してください。",
+  "jp": "個数を選択してください。",
+  "en": ""
+ },
+ {
+  "id": "eb_151dc0",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "個",
+  "jp": "個",
+  "en": ""
+ },
+ {
+  "id": "eb_151e04",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "合成",
+  "jp": "合成",
+  "en": ""
+ },
+ {
+  "id": "eb_151e0c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "強化",
+  "jp": "強化",
+  "en": ""
+ },
+ {
+  "id": "eb_151e14",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "属性付与",
+  "jp": "属性付与",
+  "en": ""
+ },
+ {
+  "id": "eb_151e20",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "武具",
+  "jp": "武具",
+  "en": ""
+ },
+ {
+  "id": "eb_151e28",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "道具",
+  "jp": "道具",
+  "en": ""
+ },
+ {
+  "id": "eb_151e30",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "素材",
+  "jp": "素材",
+  "en": ""
+ },
+ {
+  "id": "eb_151e38",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "成功率…",
+  "jp": "成功率…",
+  "en": ""
+ },
+ {
+  "id": "eb_151e48",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "％",
+  "jp": "％",
+  "en": ""
+ },
+ {
+  "id": "eb_151e50",
+  "box": "eboot",
+  "size": 3,
+  "refs": 2,
+  "dup": "両",
+  "jp": "両",
+  "en": ""
+ },
+ {
+  "id": "eb_151e54",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "【合成結果】",
+  "jp": "【合成結果】",
+  "en": ""
+ },
+ {
+  "id": "eb_151e64",
+  "box": "eboot",
+  "size": 15,
+  "refs": 2,
+  "dup": "を合成しました",
+  "jp": "を合成しました",
+  "en": ""
+ },
+ {
+  "id": "eb_151e74",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "属性玉",
+  "jp": "属性玉",
+  "en": ""
+ },
+ {
+  "id": "eb_151e80",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "属性",
+  "jp": "属性",
+  "en": ""
+ },
+ {
+  "id": "eb_151e94",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "ー",
+  "jp": "ー",
+  "en": ""
+ },
+ {
+  "id": "eb_151e98",
+  "box": "eboot",
+  "size": 15,
+  "refs": 2,
+  "dup": "【強化内容】",
+  "jp": "【強化内容】",
+  "en": ""
+ },
+ {
+  "id": "eb_151ea8",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "に",
+  "jp": "に",
+  "en": ""
+ },
+ {
+  "id": "eb_151eac",
+  "box": "eboot",
+  "size": 3,
+  "refs": 2,
+  "dup": "＋",
+  "jp": "＋",
+  "en": ""
+ },
+ {
+  "id": "eb_151eb0",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "属性【%s】を付与しますか？",
+  "jp": "属性【%s】を付与しますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_151ecc",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "を付与しますか？",
+  "jp": "を付与しますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_151ee0",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "？？？？？？？？",
+  "jp": "？？？？？？？？",
+  "en": ""
+ },
+ {
+  "id": "eb_151ef4",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "を合成してもよろしいですか？",
+  "jp": "を合成してもよろしいですか？",
+  "en": ""
+ },
+ {
+  "id": "eb_151f80",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "所持品",
+  "jp": "所持品",
+  "en": ""
+ },
+ {
+  "id": "eb_151f88",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "を捨てますか？",
+  "jp": "を捨てますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_151f9c",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "＋",
+  "jp": "＋",
+  "en": ""
+ },
+ {
+  "id": "eb_151fa0",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "所持品を持っていません",
+  "jp": "所持品を持っていません",
+  "en": ""
+ },
+ {
+  "id": "eb_151fb8",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "これ以上投げる事は出来ません",
+  "jp": "これ以上投げる事は出来ません",
+  "en": ""
+ },
+ {
+  "id": "eb_151fd8",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "このアイテムは投げられない",
+  "jp": "このアイテムは投げられない",
+  "en": ""
+ },
+ {
+  "id": "eb_151ff4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "投げる",
+  "jp": "投げる",
+  "en": ""
+ },
+ {
+  "id": "eb_151ffc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "捨てる",
+  "jp": "捨てる",
+  "en": ""
+ },
+ {
+  "id": "eb_152004",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "使う",
+  "jp": "使う",
+  "en": ""
+ },
+ {
+  "id": "eb_15200c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "装備する",
+  "jp": "装備する",
+  "en": ""
+ },
+ {
+  "id": "eb_152018",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "外す",
+  "jp": "外す",
+  "en": ""
+ },
+ {
+  "id": "eb_152024",
+  "box": "eboot",
+  "size": 31,
+  "refs": 0,
+  "dup": "冒険の記録を必死で行ってます",
+  "jp": "冒険の記録を必死で行ってます",
+  "en": ""
+ },
+ {
+  "id": "eb_15206c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "技名",
+  "jp": "技名",
+  "en": ""
+ },
+ {
+  "id": "eb_152074",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "消費技量",
+  "jp": "消費技量",
+  "en": ""
+ },
+ {
+  "id": "eb_1520a0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "状態",
+  "jp": "状態",
+  "en": ""
+ },
+ {
+  "id": "eb_1520a8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "職業",
+  "jp": "職業",
+  "en": ""
+ },
+ {
+  "id": "eb_1520b0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "体力",
+  "jp": "体力",
+  "en": ""
+ },
+ {
+  "id": "eb_1520b8",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "技",
+  "jp": "技",
+  "en": ""
+ },
+ {
+  "id": "eb_1520c0",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "力",
+  "jp": "力",
+  "en": ""
+ },
+ {
+  "id": "eb_1520c4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "知恵",
+  "jp": "知恵",
+  "en": ""
+ },
+ {
+  "id": "eb_1520cc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "攻撃力",
+  "jp": "攻撃力",
+  "en": ""
+ },
+ {
+  "id": "eb_1520d4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "素早さ",
+  "jp": "素早さ",
+  "en": ""
+ },
+ {
+  "id": "eb_1520dc",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "運",
+  "jp": "運",
+  "en": ""
+ },
+ {
+  "id": "eb_1520e0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "防御力",
+  "jp": "防御力",
+  "en": ""
+ },
+ {
+  "id": "eb_1520e8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "装備品",
+  "jp": "装備品",
+  "en": ""
+ },
+ {
+  "id": "eb_15211c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "はい",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "eb_152124",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "いいえ",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "eb_15212c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "　　　",
+  "jp": "　　　",
+  "en": ""
+ },
+ {
+  "id": "eb_152134",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "．　　",
+  "jp": "．　　",
+  "en": ""
+ },
+ {
+  "id": "eb_15213c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "．．　",
+  "jp": "．．　",
+  "en": ""
+ },
+ {
+  "id": "eb_152144",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "．．．",
+  "jp": "．．．",
+  "en": ""
+ },
+ {
+  "id": "eb_152250",
+  "box": "eboot",
+  "size": 11,
+  "refs": 2,
+  "dup": "は力尽きた",
+  "jp": "は力尽きた",
+  "en": ""
+ },
+ {
+  "id": "eb_15225c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "指定アイテムを取得した！！",
+  "jp": "指定アイテムを取得した！！",
+  "en": ""
+ },
+ {
+  "id": "eb_152278",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "指定モンスターを",
+  "jp": "指定モンスターを",
+  "en": ""
+ },
+ {
+  "id": "eb_15228c",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "討伐した！！",
+  "jp": "討伐した！！",
+  "en": ""
+ },
+ {
+  "id": "eb_15229c",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "超弩級妖怪を倒した！！",
+  "jp": "超弩級妖怪を倒した！！",
+  "en": ""
+ },
+ {
+  "id": "eb_1522b4",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "指定階数に到達した！！",
+  "jp": "指定階数に到達した！！",
+  "en": ""
+ },
+ {
+  "id": "eb_1522cc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "あと",
+  "jp": "あと",
+  "en": ""
+ },
+ {
+  "id": "eb_1522d4",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "秒で帰還します",
+  "jp": "秒で帰還します",
+  "en": ""
+ },
+ {
+  "id": "eb_1522e4",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "町に戻ります",
+  "jp": "町に戻ります",
+  "en": ""
+ },
+ {
+  "id": "eb_1523dc",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "何ものかがあらわれた！！",
+  "jp": "何ものかがあらわれた！！",
+  "en": ""
+ },
+ {
+  "id": "eb_1523f8",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "あやしい気配は遠ざかった行った",
+  "jp": "あやしい気配は遠ざかった行った",
+  "en": ""
+ },
+ {
+  "id": "eb_1524d0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "上がる",
+  "jp": "上がる",
+  "en": ""
+ },
+ {
+  "id": "eb_1524d8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "そのまま",
+  "jp": "そのまま",
+  "en": ""
+ },
+ {
+  "id": "eb_15250c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "達成内容",
+  "jp": "達成内容",
+  "en": ""
+ },
+ {
+  "id": "eb_152518",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "依頼名　　：",
+  "jp": "依頼名　　：",
+  "en": ""
+ },
+ {
+  "id": "eb_152528",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "達成報酬　：",
+  "jp": "達成報酬　：",
+  "en": ""
+ },
+ {
+  "id": "eb_152538",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "%d両",
+  "jp": "%d両",
+  "en": ""
+ },
+ {
+  "id": "eb_152544",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "換金内容",
+  "jp": "換金内容",
+  "en": ""
+ },
+ {
+  "id": "eb_152550",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "／",
+  "jp": "／",
+  "en": ""
+ },
+ {
+  "id": "eb_152558",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "両",
+  "jp": "両",
+  "en": ""
+ },
+ {
+  "id": "eb_15255c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "合計",
+  "jp": "合計",
+  "en": ""
+ },
+ {
+  "id": "eb_1525bc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "ﾒﾆｭｰ",
+  "jp": "ﾒﾆｭｰ",
+  "en": ""
+ },
+ {
+  "id": "eb_1525c4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "ﾏｯﾌﾟ",
+  "jp": "ﾏｯﾌﾟ",
+  "en": ""
+ },
+ {
+  "id": "eb_1525cc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 4,
+  "dup": "戻る",
+  "jp": "戻る",
+  "en": ""
+ },
+ {
+  "id": "eb_1525d4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "錬金",
+  "jp": "錬金",
+  "en": ""
+ },
+ {
+  "id": "eb_1525e0",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "これ以上投げられません",
+  "jp": "これ以上投げられません",
+  "en": ""
+ },
+ {
+  "id": "eb_1525f8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "は力尽きた",
+  "jp": "は力尽きた",
+  "en": ""
+ },
+ {
+  "id": "eb_1526bc",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "ファーストウッド",
+  "jp": "ファーストウッド",
+  "en": ""
+ },
+ {
+  "id": "eb_1526d0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "魔物の巣窟",
+  "jp": "魔物の巣窟",
+  "en": ""
+ },
+ {
+  "id": "eb_1526dc",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "戸惑いし心の夢幻",
+  "jp": "戸惑いし心の夢幻",
+  "en": ""
+ },
+ {
+  "id": "eb_1526f0",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "大地の裂け目",
+  "jp": "大地の裂け目",
+  "en": ""
+ },
+ {
+  "id": "eb_152708",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "死へと誘うモノ",
+  "jp": "死へと誘うモノ",
+  "en": ""
+ },
+ {
+  "id": "eb_157dcc",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "無",
+  "jp": "無",
+  "en": ""
+ },
+ {
+  "id": "eb_157dd0",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "火",
+  "jp": "火",
+  "en": ""
+ },
+ {
+  "id": "eb_157dd4",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "氷",
+  "jp": "氷",
+  "en": ""
+ },
+ {
+  "id": "eb_157dd8",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "雷",
+  "jp": "雷",
+  "en": ""
+ },
+ {
+  "id": "eb_157ddc",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "土",
+  "jp": "土",
+  "en": ""
+ },
+ {
+  "id": "eb_157eb8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 4,
+  "dup": "%s＋%d",
+  "jp": "%s＋%d",
+  "en": ""
+ },
+ {
+  "id": "eb_158924",
+  "box": "eboot_debug",
+  "size": 23,
+  "refs": 0,
+  "dup": "通信テスト　frmcnt=%d",
+  "jp": "通信テスト　frmcnt=%d",
+  "en": ""
+ },
+ {
+  "id": "eb_1589a8",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 1,
+  "dup": "ACQNET未初期化状態",
+  "jp": "ACQNET未初期化状態",
+  "en": ""
+ },
+ {
+  "id": "eb_1589bc",
+  "box": "eboot_debug",
+  "size": 43,
+  "refs": 1,
+  "dup": "ACQNET初期化済み(LOBY、GAME開始可能状態)",
+  "jp": "ACQNET初期化済み(LOBY、GAME開始可能状態)",
+  "en": ""
+ },
+ {
+  "id": "eb_1589e8",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 1,
+  "dup": "ACQNET終了処理中",
+  "jp": "ACQNET終了処理中",
+  "en": ""
+ },
+ {
+  "id": "eb_158a58",
+  "box": "eboot_debug",
+  "size": 35,
+  "refs": 1,
+  "dup": "LOBY(親)メンバFIX待ち(Client0件)",
+  "jp": "LOBY(親)メンバFIX待ち(Client0件)",
+  "en": ""
+ },
+ {
+  "id": "eb_158a7c",
+  "box": "eboot_debug",
+  "size": 39,
+  "refs": 1,
+  "dup": "LOBY(親)メンバFIX待ち(Client1件以上)",
+  "jp": "LOBY(親)メンバFIX待ち(Client1件以上)",
+  "en": ""
+ },
+ {
+  "id": "eb_158aa4",
+  "box": "eboot_debug",
+  "size": 27,
+  "refs": 1,
+  "dup": "CL->HOST初期化電文受信待ち",
+  "jp": "CL->HOST初期化電文受信待ち",
+  "en": ""
+ },
+ {
+  "id": "eb_158ac0",
+  "box": "eboot_debug",
+  "size": 27,
+  "refs": 1,
+  "dup": "HOST->CL初期化電文設定待ち",
+  "jp": "HOST->CL初期化電文設定待ち",
+  "en": ""
+ },
+ {
+  "id": "eb_158adc",
+  "box": "eboot_debug",
+  "size": 31,
+  "refs": 1,
+  "dup": "HOST->CL初期化電文送信完了待ち",
+  "jp": "HOST->CL初期化電文送信完了待ち",
+  "en": ""
+ },
+ {
+  "id": "eb_158afc",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 3,
+  "dup": "LOBY(親)終了処理中",
+  "jp": "LOBY(親)終了処理中",
+  "en": ""
+ },
+ {
+  "id": "eb_158b10",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 1,
+  "dup": "LOBY(子)初期化中",
+  "jp": "LOBY(子)初期化中",
+  "en": ""
+ },
+ {
+  "id": "eb_158b24",
+  "box": "eboot_debug",
+  "size": 43,
+  "refs": 1,
+  "dup": "LOBY(子)HOST指定待ち(接続可能なHOST=0件)",
+  "jp": "LOBY(子)HOST指定待ち(接続可能なHOST=0件)",
+  "en": ""
+ },
+ {
+  "id": "eb_158b50",
+  "box": "eboot_debug",
+  "size": 47,
+  "refs": 1,
+  "dup": "LOBY(子)HOST指定待ち(接続可能なHOST=1件以上)",
+  "jp": "LOBY(子)HOST指定待ち(接続可能なHOST=1件以上)",
+  "en": ""
+ },
+ {
+  "id": "eb_158b80",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 1,
+  "dup": "Matching Accept待ち",
+  "jp": "Matching Accept待ち",
+  "en": ""
+ },
+ {
+  "id": "eb_158b94",
+  "box": "eboot_debug",
+  "size": 27,
+  "refs": 1,
+  "dup": "CL->HOST初期化電文設定待ち",
+  "jp": "CL->HOST初期化電文設定待ち",
+  "en": ""
+ },
+ {
+  "id": "eb_158bb0",
+  "box": "eboot_debug",
+  "size": 43,
+  "refs": 1,
+  "dup": "初期化開始待ち(サーバからのコネクト待ち）",
+  "jp": "初期化開始待ち(サーバからのコネクト待ち）",
+  "en": ""
+ },
+ {
+  "id": "eb_158bdc",
+  "box": "eboot_debug",
+  "size": 27,
+  "refs": 1,
+  "dup": "初期化完了待ち(PTP通信中)",
+  "jp": "初期化完了待ち(PTP通信中)",
+  "en": ""
+ },
+ {
+  "id": "eb_158bf8",
+  "box": "eboot_debug",
+  "size": 23,
+  "refs": 3,
+  "dup": "LOBY(子)LOBY終了処理中",
+  "jp": "LOBY(子)LOBY終了処理中",
+  "en": ""
+ },
+ {
+  "id": "eb_158c10",
+  "box": "eboot_debug",
+  "size": 43,
+  "refs": 1,
+  "dup": "LOBY(子)通信合意後のホストからのキャンセル",
+  "jp": "LOBY(子)通信合意後のホストからのキャンセル",
+  "en": ""
+ },
+ {
+  "id": "eb_158c3c",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 2,
+  "dup": "GAME(親)初期化中",
+  "jp": "GAME(親)初期化中",
+  "en": ""
+ },
+ {
+  "id": "eb_158c50",
+  "box": "eboot_debug",
+  "size": 23,
+  "refs": 1,
+  "dup": "GAME(親)ゲーム用通信中",
+  "jp": "GAME(親)ゲーム用通信中",
+  "en": ""
+ },
+ {
+  "id": "eb_158c68",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 2,
+  "dup": "GAME(親)終了処理中",
+  "jp": "GAME(親)終了処理中",
+  "en": ""
+ },
+ {
+  "id": "eb_158c7c",
+  "box": "eboot_debug",
+  "size": 23,
+  "refs": 1,
+  "dup": "GAME(親)終了処理完了",
+  "jp": "GAME(親)終了処理完了",
+  "en": ""
+ },
+ {
+  "id": "eb_158c94",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 1,
+  "dup": "GAME(親)初期化失敗",
+  "jp": "GAME(親)初期化失敗",
+  "en": ""
+ },
+ {
+  "id": "eb_158ca8",
+  "box": "eboot_debug",
+  "size": 27,
+  "refs": 1,
+  "dup": "GAME(親)ゲーム中の通信異常",
+  "jp": "GAME(親)ゲーム中の通信異常",
+  "en": ""
+ },
+ {
+  "id": "eb_158cc4",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 3,
+  "dup": "GAME(子)初期化中",
+  "jp": "GAME(子)初期化中",
+  "en": ""
+ },
+ {
+  "id": "eb_158cd8",
+  "box": "eboot_debug",
+  "size": 23,
+  "refs": 1,
+  "dup": "GAME(子)ゲーム用通信中",
+  "jp": "GAME(子)ゲーム用通信中",
+  "en": ""
+ },
+ {
+  "id": "eb_158cf0",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 2,
+  "dup": "GAME(子)終了処理中",
+  "jp": "GAME(子)終了処理中",
+  "en": ""
+ },
+ {
+  "id": "eb_158d04",
+  "box": "eboot_debug",
+  "size": 23,
+  "refs": 1,
+  "dup": "GAME(子)終了処理完了",
+  "jp": "GAME(子)終了処理完了",
+  "en": ""
+ },
+ {
+  "id": "eb_158d1c",
+  "box": "eboot_debug",
+  "size": 19,
+  "refs": 1,
+  "dup": "GAME(子)初期化失敗",
+  "jp": "GAME(子)初期化失敗",
+  "en": ""
+ },
+ {
+  "id": "eb_158d30",
+  "box": "eboot_debug",
+  "size": 27,
+  "refs": 1,
+  "dup": "GAME(子)ゲーム中の通信異常",
+  "jp": "GAME(子)ゲーム中の通信異常",
+  "en": ""
+ },
+ {
+  "id": "eb_158d4c",
+  "box": "eboot_debug",
+  "size": 35,
+  "refs": 1,
+  "dup": "ワイアレスLANOFF状態（初期化時用）",
+  "jp": "ワイアレスLANOFF状態（初期化時用）",
+  "en": ""
+ },
+ {
+  "id": "eb_158d70",
+  "box": "eboot_debug",
+  "size": 15,
+  "refs": 1,
+  "dup": "PROC_ABEND 終了",
+  "jp": "PROC_ABEND 終了",
+  "en": ""
+ },
+ {
+  "id": "eb_158f78",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "寄宿舎",
+  "jp": "寄宿舎",
+  "en": ""
+ },
+ {
+  "id": "eb_158f80",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "瓦版",
+  "jp": "瓦版",
+  "en": ""
+ },
+ {
+  "id": "eb_158f88",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "よろず屋",
+  "jp": "よろず屋",
+  "en": ""
+ },
+ {
+  "id": "eb_158f94",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "道場",
+  "jp": "道場",
+  "en": ""
+ },
+ {
+  "id": "eb_158f9c",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "倉庫に入れる",
+  "jp": "倉庫に入れる",
+  "en": ""
+ },
+ {
+  "id": "eb_158fac",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "倉庫から出す",
+  "jp": "倉庫から出す",
+  "en": ""
+ },
+ {
+  "id": "eb_158fbc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "金庫",
+  "jp": "金庫",
+  "en": ""
+ },
+ {
+  "id": "eb_158fc4",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "宅配受け取り",
+  "jp": "宅配受け取り",
+  "en": ""
+ },
+ {
+  "id": "eb_158fd4",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "武具購入",
+  "jp": "武具購入",
+  "en": ""
+ },
+ {
+  "id": "eb_158fe0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "道具購入",
+  "jp": "道具購入",
+  "en": ""
+ },
+ {
+  "id": "eb_158fec",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "売却",
+  "jp": "売却",
+  "en": ""
+ },
+ {
+  "id": "eb_158ff4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "掲示板",
+  "jp": "掲示板",
+  "en": ""
+ },
+ {
+  "id": "eb_158ffc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "図鑑",
+  "jp": "図鑑",
+  "en": ""
+ },
+ {
+  "id": "eb_159004",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "倉庫",
+  "jp": "倉庫",
+  "en": ""
+ },
+ {
+  "id": "eb_15900c",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "プロフィール",
+  "jp": "プロフィール",
+  "en": ""
+ },
+ {
+  "id": "eb_15901c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "職業変更",
+  "jp": "職業変更",
+  "en": ""
+ },
+ {
+  "id": "eb_159028",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "確認",
+  "jp": "確認",
+  "en": ""
+ },
+ {
+  "id": "eb_159030",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "閲覧",
+  "jp": "閲覧",
+  "en": ""
+ },
+ {
+  "id": "eb_159038",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "旅人",
+  "jp": "旅人",
+  "en": ""
+ },
+ {
+  "id": "eb_159040",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "剣客",
+  "jp": "剣客",
+  "en": ""
+ },
+ {
+  "id": "eb_159048",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "法僧",
+  "jp": "法僧",
+  "en": ""
+ },
+ {
+  "id": "eb_159050",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "銃士",
+  "jp": "銃士",
+  "en": ""
+ },
+ {
+  "id": "eb_159058",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "司祭",
+  "jp": "司祭",
+  "en": ""
+ },
+ {
+  "id": "eb_159060",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "超術士",
+  "jp": "超術士",
+  "en": ""
+ },
+ {
+  "id": "eb_159068",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "修道士",
+  "jp": "修道士",
+  "en": ""
+ },
+ {
+  "id": "eb_159070",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "侍",
+  "jp": "侍",
+  "en": ""
+ },
+ {
+  "id": "eb_159074",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "忍者",
+  "jp": "忍者",
+  "en": ""
+ },
+ {
+  "id": "eb_15907c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "君主",
+  "jp": "君主",
+  "en": ""
+ },
+ {
+  "id": "eb_15913c",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "名前を入力して下さい(６文字)",
+  "jp": "名前を入力して下さい(６文字)",
+  "en": ""
+ },
+ {
+  "id": "eb_159160",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "男",
+  "jp": "男",
+  "en": ""
+ },
+ {
+  "id": "eb_159164",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "女",
+  "jp": "女",
+  "en": ""
+ },
+ {
+  "id": "eb_159168",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "名　前",
+  "jp": "名　前",
+  "en": ""
+ },
+ {
+  "id": "eb_159170",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "性　別",
+  "jp": "性　別",
+  "en": ""
+ },
+ {
+  "id": "eb_159178",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "職　業",
+  "jp": "職　業",
+  "en": ""
+ },
+ {
+  "id": "eb_159180",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "名前入力",
+  "jp": "名前入力",
+  "en": ""
+ },
+ {
+  "id": "eb_15918c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "作　成",
+  "jp": "作　成",
+  "en": ""
+ },
+ {
+  "id": "eb_159194",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "作成してもよろしいですか？",
+  "jp": "作成してもよろしいですか？",
+  "en": ""
+ },
+ {
+  "id": "eb_1591b0",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "主人公を作成して下さい",
+  "jp": "主人公を作成して下さい",
+  "en": ""
+ },
+ {
+  "id": "eb_1591c8",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "すでにセーブデータが存在します",
+  "jp": "すでにセーブデータが存在します",
+  "en": ""
+ },
+ {
+  "id": "eb_1591e8",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "上書きしてよろしいですか？",
+  "jp": "上書きしてよろしいですか？",
+  "en": ""
+ },
+ {
+  "id": "eb_159204",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "タイトルへ戻りますか？",
+  "jp": "タイトルへ戻りますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_15931c",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "チュートリアル一覧",
+  "jp": "チュートリアル一覧",
+  "en": ""
+ },
+ {
+  "id": "eb_159334",
+  "box": "eboot",
+  "size": 35,
+  "refs": 1,
+  "dup": "コメントを入力して下さい(３０文字)",
+  "jp": "コメントを入力して下さい(３０文字)",
+  "en": ""
+ },
+ {
+  "id": "eb_159358",
+  "box": "eboot",
+  "size": 35,
+  "refs": 0,
+  "dup": "交代したい生徒を選んでください。",
+  "jp": "交代したい生徒を選んでください。",
+  "en": ""
+ },
+ {
+  "id": "eb_159374",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "い。",
+  "jp": "い。",
+  "en": ""
+ },
+ {
+  "id": "eb_15937c",
+  "box": "eboot",
+  "size": 39,
+  "refs": 0,
+  "dup": "上下キーで選び決定キーで決定します。",
+  "jp": "上下キーで選び決定キーで決定します。",
+  "en": ""
+ },
+ {
+  "id": "eb_1593a4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "番号",
+  "jp": "番号",
+  "en": ""
+ },
+ {
+  "id": "eb_1593ac",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "名前",
+  "jp": "名前",
+  "en": ""
+ },
+ {
+  "id": "eb_1593b4",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "最終更新日",
+  "jp": "最終更新日",
+  "en": ""
+ },
+ {
+  "id": "eb_1593c0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "一言",
+  "jp": "一言",
+  "en": ""
+ },
+ {
+  "id": "eb_1593e8",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "‐‐‐‐／‐‐／‐‐",
+  "jp": "‐‐‐‐／‐‐／‐‐",
+  "en": ""
+ },
+ {
+  "id": "eb_159400",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "%04d／%02d／%02d",
+  "jp": "%04d／%02d／%02d",
+  "en": ""
+ },
+ {
+  "id": "eb_15942c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "基本能力値",
+  "jp": "基本能力値",
+  "en": ""
+ },
+ {
+  "id": "eb_159440",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "体力",
+  "jp": "体力",
+  "en": ""
+ },
+ {
+  "id": "eb_159448",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "力",
+  "jp": "力",
+  "en": ""
+ },
+ {
+  "id": "eb_15944c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "知恵",
+  "jp": "知恵",
+  "en": ""
+ },
+ {
+  "id": "eb_159454",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "攻撃力",
+  "jp": "攻撃力",
+  "en": ""
+ },
+ {
+  "id": "eb_15945c",
+  "box": "eboot",
+  "size": 3,
+  "refs": 2,
+  "dup": "：",
+  "jp": "：",
+  "en": ""
+ },
+ {
+  "id": "eb_159460",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "技",
+  "jp": "技",
+  "en": ""
+ },
+ {
+  "id": "eb_159464",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "素早さ",
+  "jp": "素早さ",
+  "en": ""
+ },
+ {
+  "id": "eb_15946c",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "運",
+  "jp": "運",
+  "en": ""
+ },
+ {
+  "id": "eb_159470",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "防御力",
+  "jp": "防御力",
+  "en": ""
+ },
+ {
+  "id": "eb_159484",
+  "box": "eboot",
+  "size": 23,
+  "refs": 0,
+  "dup": "まだ作成されていません",
+  "jp": "まだ作成されていません",
+  "en": ""
+ },
+ {
+  "id": "eb_15949c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "名前：",
+  "jp": "名前：",
+  "en": ""
+ },
+ {
+  "id": "eb_1594a4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "職業：",
+  "jp": "職業：",
+  "en": ""
+ },
+ {
+  "id": "eb_1594ac",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "遊戯時間：",
+  "jp": "遊戯時間：",
+  "en": ""
+ },
+ {
+  "id": "eb_1594b8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "装備：",
+  "jp": "装備：",
+  "en": ""
+ },
+ {
+  "id": "eb_1594c0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "一言：",
+  "jp": "一言：",
+  "en": ""
+ },
+ {
+  "id": "eb_1594d8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "%d万石",
+  "jp": "%d万石",
+  "en": ""
+ },
+ {
+  "id": "eb_1594e0",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "町の大きさ：",
+  "jp": "町の大きさ：",
+  "en": ""
+ },
+ {
+  "id": "eb_1594f0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "%d人",
+  "jp": "%d人",
+  "en": ""
+ },
+ {
+  "id": "eb_1594f8",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "友人数　　：",
+  "jp": "友人数　　：",
+  "en": ""
+ },
+ {
+  "id": "eb_159508",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "%d／%d（%d％）",
+  "jp": "%d／%d（%d％）",
+  "en": ""
+ },
+ {
+  "id": "eb_159518",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "依頼達成率：",
+  "jp": "依頼達成率：",
+  "en": ""
+ },
+ {
+  "id": "eb_159528",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "%d回",
+  "jp": "%d回",
+  "en": ""
+ },
+ {
+  "id": "eb_159530",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "依頼受領数：",
+  "jp": "依頼受領数：",
+  "en": ""
+ },
+ {
+  "id": "eb_159540",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "弩級総討伐数：",
+  "jp": "弩級総討伐数：",
+  "en": ""
+ },
+ {
+  "id": "eb_159550",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "%dターン",
+  "jp": "%dターン",
+  "en": ""
+ },
+ {
+  "id": "eb_15955c",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "弩級討伐最小ターン数：",
+  "jp": "弩級討伐最小ターン数：",
+  "en": ""
+ },
+ {
+  "id": "eb_159574",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "%dダメージ",
+  "jp": "%dダメージ",
+  "en": ""
+ },
+ {
+  "id": "eb_159580",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "弩級への最大ダメージ　：",
+  "jp": "弩級への最大ダメージ　：",
+  "en": ""
+ },
+ {
+  "id": "eb_15959c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "弩級からの最大ダメージ：",
+  "jp": "弩級からの最大ダメージ：",
+  "en": ""
+ },
+ {
+  "id": "eb_1595b8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "使用頻度：",
+  "jp": "使用頻度：",
+  "en": ""
+ },
+ {
+  "id": "eb_1595e8",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "を",
+  "jp": "を",
+  "en": ""
+ },
+ {
+  "id": "eb_159624",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【壱】",
+  "jp": "【壱】",
+  "en": ""
+ },
+ {
+  "id": "eb_15962c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【弐】",
+  "jp": "【弐】",
+  "en": ""
+ },
+ {
+  "id": "eb_159634",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【参】",
+  "jp": "【参】",
+  "en": ""
+ },
+ {
+  "id": "eb_15963c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【肆】",
+  "jp": "【肆】",
+  "en": ""
+ },
+ {
+  "id": "eb_159644",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【伍】",
+  "jp": "【伍】",
+  "en": ""
+ },
+ {
+  "id": "eb_15964c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【陸】",
+  "jp": "【陸】",
+  "en": ""
+ },
+ {
+  "id": "eb_159654",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【添】",
+  "jp": "【添】",
+  "en": ""
+ },
+ {
+  "id": "eb_15965c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【捌】",
+  "jp": "【捌】",
+  "en": ""
+ },
+ {
+  "id": "eb_159664",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【玖】",
+  "jp": "【玖】",
+  "en": ""
+ },
+ {
+  "id": "eb_15966c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "【拾】",
+  "jp": "【拾】",
+  "en": ""
+ },
+ {
+  "id": "eb_159674",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾壱】",
+  "jp": "【拾壱】",
+  "en": ""
+ },
+ {
+  "id": "eb_159680",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾弐】",
+  "jp": "【拾弐】",
+  "en": ""
+ },
+ {
+  "id": "eb_15968c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾参】",
+  "jp": "【拾参】",
+  "en": ""
+ },
+ {
+  "id": "eb_159698",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾肆】",
+  "jp": "【拾肆】",
+  "en": ""
+ },
+ {
+  "id": "eb_1596a4",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾伍】",
+  "jp": "【拾伍】",
+  "en": ""
+ },
+ {
+  "id": "eb_1596b0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾陸】",
+  "jp": "【拾陸】",
+  "en": ""
+ },
+ {
+  "id": "eb_1596bc",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾添】",
+  "jp": "【拾添】",
+  "en": ""
+ },
+ {
+  "id": "eb_1596c8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾捌】",
+  "jp": "【拾捌】",
+  "en": ""
+ },
+ {
+  "id": "eb_1596d4",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【拾玖】",
+  "jp": "【拾玖】",
+  "en": ""
+ },
+ {
+  "id": "eb_1596e0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "【弐拾】",
+  "jp": "【弐拾】",
+  "en": ""
+ },
+ {
+  "id": "eb_1596ec",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "人員募集",
+  "jp": "人員募集",
+  "en": ""
+ },
+ {
+  "id": "eb_1596f8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "参加する",
+  "jp": "参加する",
+  "en": ""
+ },
+ {
+  "id": "eb_159704",
+  "box": "eboot",
+  "size": 11,
+  "refs": 2,
+  "dup": "協力依頼",
+  "jp": "協力依頼",
+  "en": ""
+ },
+ {
+  "id": "eb_159734",
+  "box": "eboot",
+  "size": 35,
+  "refs": 1,
+  "dup": "―入りたい部屋を選んでください―",
+  "jp": "―入りたい部屋を選んでください―",
+  "en": ""
+ },
+ {
+  "id": "eb_159758",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "部屋",
+  "jp": "部屋",
+  "en": ""
+ },
+ {
+  "id": "eb_159760",
+  "box": "eboot",
+  "size": 63,
+  "refs": 1,
+  "dup": "－－－－－－－－－－－－　空　室　－－－－－－－－－－－－－－",
+  "jp": "－－－－－－－－－－－－　空　室　－－－－－－－－－－－－－－",
+  "en": ""
+ },
+ {
+  "id": "eb_15980c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "部屋名",
+  "jp": "部屋名",
+  "en": ""
+ },
+ {
+  "id": "eb_159814",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "参加者",
+  "jp": "参加者",
+  "en": ""
+ },
+ {
+  "id": "eb_15981c",
+  "box": "eboot",
+  "size": 23,
+  "refs": 2,
+  "dup": "―あと　　入れます―",
+  "jp": "―あと　　入れます―",
+  "en": ""
+ },
+ {
+  "id": "eb_159834",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "%d人",
+  "jp": "%d人",
+  "en": ""
+ },
+ {
+  "id": "eb_15983c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 3,
+  "dup": "―　　―",
+  "jp": "―　　―",
+  "en": ""
+ },
+ {
+  "id": "eb_159848",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "満室",
+  "jp": "満室",
+  "en": ""
+ },
+ {
+  "id": "eb_159850",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "参加者を受け付けています・・・",
+  "jp": "参加者を受け付けています・・・",
+  "en": ""
+ },
+ {
+  "id": "eb_159870",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "部屋が満室になりました・・・",
+  "jp": "部屋が満室になりました・・・",
+  "en": ""
+ },
+ {
+  "id": "eb_15989c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "募集結果",
+  "jp": "募集結果",
+  "en": ""
+ },
+ {
+  "id": "eb_1598a8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "募集主：",
+  "jp": "募集主：",
+  "en": ""
+ },
+ {
+  "id": "eb_1598b8",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "参加者：",
+  "jp": "参加者：",
+  "en": ""
+ },
+ {
+  "id": "eb_1598c4",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "出発しますか？",
+  "jp": "出発しますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_1598d4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "はい",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "eb_1598dc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "いいえ",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "eb_1598e4",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "依頼内容",
+  "jp": "依頼内容",
+  "en": ""
+ },
+ {
+  "id": "eb_1598f0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "達成条件：",
+  "jp": "達成条件：",
+  "en": ""
+ },
+ {
+  "id": "eb_1598fc",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "指定場所：",
+  "jp": "指定場所：",
+  "en": ""
+ },
+ {
+  "id": "eb_159908",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "達成報酬：",
+  "jp": "達成報酬：",
+  "en": ""
+ },
+ {
+  "id": "eb_159914",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "%d両",
+  "jp": "%d両",
+  "en": ""
+ },
+ {
+  "id": "eb_15991c",
+  "box": "eboot",
+  "size": 39,
+  "refs": 1,
+  "dup": "募集主が開始するのを待っています・・・",
+  "jp": "募集主が開始するのを待っています・・・",
+  "en": ""
+ },
+ {
+  "id": "eb_159944",
+  "box": "eboot",
+  "size": 11,
+  "refs": 3,
+  "dup": "個人依頼",
+  "jp": "個人依頼",
+  "en": ""
+ },
+ {
+  "id": "eb_159950",
+  "box": "eboot",
+  "size": 11,
+  "refs": 3,
+  "dup": "協力依頼",
+  "jp": "協力依頼",
+  "en": ""
+ },
+ {
+  "id": "eb_15995c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "通常依頼",
+  "jp": "通常依頼",
+  "en": ""
+ },
+ {
+  "id": "eb_159968",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "DL依頼",
+  "jp": "DL依頼",
+  "en": ""
+ },
+ {
+  "id": "eb_159978",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "この依頼を受領しますか？",
+  "jp": "この依頼を受領しますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_1599a0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "難易度",
+  "jp": "難易度",
+  "en": ""
+ },
+ {
+  "id": "eb_1599ac",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "依頼名",
+  "jp": "依頼名",
+  "en": ""
+ },
+ {
+  "id": "eb_1599b4",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "依頼内容",
+  "jp": "依頼内容",
+  "en": ""
+ },
+ {
+  "id": "eb_1599c0",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "この依頼は個人専用です",
+  "jp": "この依頼は個人専用です",
+  "en": ""
+ },
+ {
+  "id": "eb_1599d8",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "この依頼は協力専用です",
+  "jp": "この依頼は協力専用です",
+  "en": ""
+ },
+ {
+  "id": "eb_1599f0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "達成条件：",
+  "jp": "達成条件：",
+  "en": ""
+ },
+ {
+  "id": "eb_1599fc",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "指定場所：",
+  "jp": "指定場所：",
+  "en": ""
+ },
+ {
+  "id": "eb_159a08",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "達成報酬：",
+  "jp": "達成報酬：",
+  "en": ""
+ },
+ {
+  "id": "eb_159a14",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "両",
+  "jp": "両",
+  "en": ""
+ },
+ {
+  "id": "eb_159a18",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "この依頼は選択出来ません",
+  "jp": "この依頼は選択出来ません",
+  "en": ""
+ },
+ {
+  "id": "eb_159af0",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "武具名",
+  "jp": "武具名",
+  "en": ""
+ },
+ {
+  "id": "eb_159af8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "道具名",
+  "jp": "道具名",
+  "en": ""
+ },
+ {
+  "id": "eb_159b00",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "売却",
+  "jp": "売却",
+  "en": ""
+ },
+ {
+  "id": "eb_159b10",
+  "box": "eboot",
+  "size": 3,
+  "refs": 2,
+  "dup": "両",
+  "jp": "両",
+  "en": ""
+ },
+ {
+  "id": "eb_159b14",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "売却出来る所持品がありません ",
+  "jp": "売却出来る所持品がありません ",
+  "en": ""
+ },
+ {
+  "id": "eb_159b34",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "所持金が足りません",
+  "jp": "所持金が足りません",
+  "en": ""
+ },
+ {
+  "id": "eb_159b48",
+  "box": "eboot",
+  "size": 35,
+  "refs": 1,
+  "dup": "所持品がいっぱいで購入出来ません",
+  "jp": "所持品がいっぱいで購入出来ません",
+  "en": ""
+ },
+ {
+  "id": "eb_159b6c",
+  "box": "eboot",
+  "size": 35,
+  "refs": 1,
+  "dup": "９９個までしか持つことが出来ません",
+  "jp": "９９個までしか持つことが出来ません",
+  "en": ""
+ },
+ {
+  "id": "eb_159b90",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "装備中のものは売却出来ません",
+  "jp": "装備中のものは売却出来ません",
+  "en": ""
+ },
+ {
+  "id": "eb_159bb0",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "を売却しますか？",
+  "jp": "を売却しますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_159bc4",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "を購入しますか？",
+  "jp": "を購入しますか？",
+  "en": ""
+ },
+ {
+  "id": "eb_159bdc",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "＋",
+  "jp": "＋",
+  "en": ""
+ },
+ {
+  "id": "eb_159be4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "預ける",
+  "jp": "預ける",
+  "en": ""
+ },
+ {
+  "id": "eb_159bec",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "取り出す",
+  "jp": "取り出す",
+  "en": ""
+ },
+ {
+  "id": "eb_159bf8",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "宅配箱",
+  "jp": "宅配箱",
+  "en": ""
+ },
+ {
+  "id": "eb_159c04",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "倉庫",
+  "jp": "倉庫",
+  "en": ""
+ },
+ {
+  "id": "eb_159c0c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "所持品",
+  "jp": "所持品",
+  "en": ""
+ },
+ {
+  "id": "eb_159c14",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "倉庫から取り出す",
+  "jp": "倉庫から取り出す",
+  "en": ""
+ },
+ {
+  "id": "eb_159c28",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "所持品を預ける",
+  "jp": "所持品を預ける",
+  "en": ""
+ },
+ {
+  "id": "eb_159c3c",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "倉庫内総数",
+  "jp": "倉庫内総数",
+  "en": ""
+ },
+ {
+  "id": "eb_159c48",
+  "box": "eboot",
+  "size": 11,
+  "refs": 2,
+  "dup": "所持品総数",
+  "jp": "所持品総数",
+  "en": ""
+ },
+ {
+  "id": "eb_159c54",
+  "box": "eboot",
+  "size": 23,
+  "refs": 2,
+  "dup": "所持品がいっぱいです",
+  "jp": "所持品がいっぱいです",
+  "en": ""
+ },
+ {
+  "id": "eb_159c6c",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "倉庫がいっぱいです",
+  "jp": "倉庫がいっぱいです",
+  "en": ""
+ },
+ {
+  "id": "eb_159c80",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "所持品がありません",
+  "jp": "所持品がありません",
+  "en": ""
+ },
+ {
+  "id": "eb_159c94",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "同じアイテムは",
+  "jp": "同じアイテムは",
+  "en": ""
+ },
+ {
+  "id": "eb_159ca4",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "99個までしか持てません",
+  "jp": "99個までしか持てません",
+  "en": ""
+ },
+ {
+  "id": "eb_159cbc",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "99個までしか預けられません",
+  "jp": "99個までしか預けられません",
+  "en": ""
+ },
+ {
+  "id": "eb_159cd8",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "宅配箱から取り出す",
+  "jp": "宅配箱から取り出す",
+  "en": ""
+ },
+ {
+  "id": "eb_159cec",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "個",
+  "jp": "個",
+  "en": ""
+ },
+ {
+  "id": "eb_159cf0",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "宅配箱内総数",
+  "jp": "宅配箱内総数",
+  "en": ""
+ },
+ {
+  "id": "eb_159d00",
+  "box": "eboot",
+  "size": 35,
+  "refs": 2,
+  "dup": "ダウンロードアイテムがありません",
+  "jp": "ダウンロードアイテムがありません",
+  "en": ""
+ },
+ {
+  "id": "eb_159d24",
+  "box": "eboot",
+  "size": 59,
+  "refs": 1,
+  "dup": "ダウンロードアイテムは複数所持できません[n]（倉庫にあります）",
+  "jp": "ダウンロードアイテムは複数所持できません[n]（倉庫にあります）",
+  "en": ""
+ },
+ {
+  "id": "eb_159d60",
+  "box": "eboot",
+  "size": 63,
+  "refs": 1,
+  "dup": "ダウンロードアイテムは複数所持できません[n]（所持品にあります）",
+  "jp": "ダウンロードアイテムは複数所持できません[n]（所持品にあります）",
+  "en": ""
+ },
+ {
+  "id": "eb_159df4",
+  "box": "eboot",
+  "size": 75,
+  "refs": 1,
+  "dup": "遊戯時間: %s[n]名前: %s[n]町の大きさ: %5d万石[n]クエスト進行度: %4d／%4d(%3d％)",
+  "jp": "遊戯時間: %s[n]名前: %s[n]町の大きさ: %5d万石[n]クエスト進行度: %4d／%4d(%3d％)",
+  "en": ""
+ },
+ {
+  "id": "eb_159ee8",
+  "box": "eboot",
+  "size": 35,
+  "refs": 2,
+  "dup": "DLCチェックするデータがありません",
+  "jp": "DLCチェックするデータがありません",
+  "en": ""
+ },
+ {
+  "id": "eb_159f34",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "ロードするデータがありません。",
+  "jp": "ロードするデータがありません。",
+  "en": ""
+ },
+ {
+  "id": "eb_159fd4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "炎１",
+  "jp": "炎１",
+  "en": ""
+ },
+ {
+  "id": "eb_159fdc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "炎２",
+  "jp": "炎２",
+  "en": ""
+ },
+ {
+  "id": "eb_159fe4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "炎３",
+  "jp": "炎３",
+  "en": ""
+ },
+ {
+  "id": "eb_159fec",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "炎４",
+  "jp": "炎４",
+  "en": ""
+ },
+ {
+  "id": "eb_159ff4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "炎５",
+  "jp": "炎５",
+  "en": ""
+ },
+ {
+  "id": "eb_159ffc",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "氷１",
+  "jp": "氷１",
+  "en": ""
+ },
+ {
+  "id": "eb_15a004",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "氷２",
+  "jp": "氷２",
+  "en": ""
+ },
+ {
+  "id": "eb_15a00c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "氷３",
+  "jp": "氷３",
+  "en": ""
+ },
+ {
+  "id": "eb_15a014",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "氷４",
+  "jp": "氷４",
+  "en": ""
+ },
+ {
+  "id": "eb_15a01c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "氷５",
+  "jp": "氷５",
+  "en": ""
+ },
+ {
+  "id": "eb_15a024",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "雷１",
+  "jp": "雷１",
+  "en": ""
+ },
+ {
+  "id": "eb_15a02c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "雷２",
+  "jp": "雷２",
+  "en": ""
+ },
+ {
+  "id": "eb_15a034",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "土１",
+  "jp": "土１",
+  "en": ""
+ },
+ {
+  "id": "eb_15a03c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "土２",
+  "jp": "土２",
+  "en": ""
+ },
+ {
+  "id": "eb_15a044",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "土３",
+  "jp": "土３",
+  "en": ""
+ },
+ {
+  "id": "eb_15a04c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "風１",
+  "jp": "風１",
+  "en": ""
+ },
+ {
+  "id": "eb_15a054",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "風２",
+  "jp": "風２",
+  "en": ""
+ },
+ {
+  "id": "eb_15a05c",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "風３",
+  "jp": "風３",
+  "en": ""
+ },
+ {
+  "id": "eb_15a2a0",
+  "box": "eboot",
+  "size": 3,
+  "refs": 1,
+  "dup": "毒",
+  "jp": "毒",
+  "en": ""
+ },
+ {
+  "id": "eb_15a2a4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "睡眠",
+  "jp": "睡眠",
+  "en": ""
+ },
+ {
+  "id": "eb_15a2ac",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "混乱",
+  "jp": "混乱",
+  "en": ""
+ },
+ {
+  "id": "eb_15a2b4",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "技封じ",
+  "jp": "技封じ",
+  "en": ""
+ },
+ {
+  "id": "eb_15a2ec",
+  "box": "eboot",
+  "size": 23,
+  "refs": 6,
+  "dup": "のダメージを受けた！",
+  "jp": "のダメージを受けた！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a304",
+  "box": "eboot",
+  "size": 7,
+  "refs": 2,
+  "dup": "の攻撃",
+  "jp": "の攻撃",
+  "en": ""
+ },
+ {
+  "id": "eb_15a30c",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "は攻撃をかわした",
+  "jp": "は攻撃をかわした",
+  "en": ""
+ },
+ {
+  "id": "eb_15a320",
+  "box": "eboot",
+  "size": 11,
+  "refs": 2,
+  "dup": "は力尽きた",
+  "jp": "は力尽きた",
+  "en": ""
+ },
+ {
+  "id": "eb_15a32c",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "は目を覚ました",
+  "jp": "は目を覚ました",
+  "en": ""
+ },
+ {
+  "id": "eb_15a33c",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "は眠っている",
+  "jp": "は眠っている",
+  "en": ""
+ },
+ {
+  "id": "eb_15a34c",
+  "box": "eboot",
+  "size": 15,
+  "refs": 2,
+  "dup": "（レア度：%d）",
+  "jp": "（レア度：%d）",
+  "en": ""
+ },
+ {
+  "id": "eb_15a35c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 2,
+  "dup": "@5r%s@%%drを手に入れた！",
+  "jp": "@5r%s@%%drを手に入れた！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a378",
+  "box": "eboot",
+  "size": 15,
+  "refs": 2,
+  "dup": "@5r%s@%%drは",
+  "jp": "@5r%s@%%drは",
+  "en": ""
+ },
+ {
+  "id": "eb_15a388",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "それ以上持てません",
+  "jp": "それ以上持てません",
+  "en": ""
+ },
+ {
+  "id": "eb_15a39c",
+  "box": "eboot",
+  "size": 31,
+  "refs": 1,
+  "dup": "所持品がいっぱいで持てません",
+  "jp": "所持品がいっぱいで持てません",
+  "en": ""
+ },
+ {
+  "id": "eb_15a3bc",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "%sがすでに取っていた",
+  "jp": "%sがすでに取っていた",
+  "en": ""
+ },
+ {
+  "id": "eb_15a3d4",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "混乱のワナにかかった！",
+  "jp": "混乱のワナにかかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a3ec",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "混乱の状態になった！",
+  "jp": "混乱の状態になった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a404",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "技封じのワナにかかった！",
+  "jp": "技封じのワナにかかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a420",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "技封じの状態になった！",
+  "jp": "技封じの状態になった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a438",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "眠りのワナにかかった！",
+  "jp": "眠りのワナにかかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a450",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "睡眠の状態になった！",
+  "jp": "睡眠の状態になった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a468",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "装備外しのワナにかかった！",
+  "jp": "装備外しのワナにかかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a484",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "装備がすべて外れた！",
+  "jp": "装備がすべて外れた！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a49c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "トゲトゲのワナにかかった！",
+  "jp": "トゲトゲのワナにかかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a4b8",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "ＨＰが半分になった！！",
+  "jp": "ＨＰが半分になった！！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a4d0",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "毒のワナにかかった！",
+  "jp": "毒のワナにかかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a4e8",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "毒の状態になった！",
+  "jp": "毒の状態になった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a4fc",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "転送のワナにかかった！",
+  "jp": "転送のワナにかかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a514",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "はどこかに飛ばされた！",
+  "jp": "はどこかに飛ばされた！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a52c",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "ワナは発動しなかった！",
+  "jp": "ワナは発動しなかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a544",
+  "box": "eboot",
+  "size": 15,
+  "refs": 2,
+  "dup": "存在しない罠",
+  "jp": "存在しない罠",
+  "en": ""
+ },
+ {
+  "id": "eb_15a554",
+  "box": "eboot",
+  "size": 15,
+  "refs": 1,
+  "dup": "ワナを回避した",
+  "jp": "ワナを回避した",
+  "en": ""
+ },
+ {
+  "id": "eb_15a564",
+  "box": "eboot",
+  "size": 3,
+  "refs": 9,
+  "dup": "は",
+  "jp": "は",
+  "en": ""
+ },
+ {
+  "id": "eb_15a568",
+  "box": "eboot",
+  "size": 19,
+  "refs": 6,
+  "dup": "の状態になった！",
+  "jp": "の状態になった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a57c",
+  "box": "eboot",
+  "size": 23,
+  "refs": 7,
+  "dup": "のダメージを与えた！",
+  "jp": "のダメージを与えた！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a594",
+  "box": "eboot",
+  "size": 11,
+  "refs": 4,
+  "dup": "を攻撃した",
+  "jp": "を攻撃した",
+  "en": ""
+ },
+ {
+  "id": "eb_15a5a0",
+  "box": "eboot",
+  "size": 27,
+  "refs": 1,
+  "dup": "しかし、攻撃はかわされた",
+  "jp": "しかし、攻撃はかわされた",
+  "en": ""
+ },
+ {
+  "id": "eb_15a5bc",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "を使った！",
+  "jp": "を使った！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a5c8",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "の状態を回復した！",
+  "jp": "の状態を回復した！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a5dc",
+  "box": "eboot",
+  "size": 19,
+  "refs": 3,
+  "dup": "効果がなかった！",
+  "jp": "効果がなかった！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a5f0",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "を使用した",
+  "jp": "を使用した",
+  "en": ""
+ },
+ {
+  "id": "eb_15a5fc",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "は体力を",
+  "jp": "は体力を",
+  "en": ""
+ },
+ {
+  "id": "eb_15a608",
+  "box": "eboot",
+  "size": 11,
+  "refs": 2,
+  "dup": "回復した！",
+  "jp": "回復した！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a614",
+  "box": "eboot",
+  "size": 7,
+  "refs": 1,
+  "dup": "は技を",
+  "jp": "は技を",
+  "en": ""
+ },
+ {
+  "id": "eb_15a61c",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "は体力・技を回復した！",
+  "jp": "は体力・技を回復した！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a634",
+  "box": "eboot",
+  "size": 15,
+  "refs": 2,
+  "dup": "を回復した！",
+  "jp": "を回復した！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a644",
+  "box": "eboot",
+  "size": 23,
+  "refs": 1,
+  "dup": "隠された罠を発見した",
+  "jp": "隠された罠を発見した",
+  "en": ""
+ },
+ {
+  "id": "eb_15a65c",
+  "box": "eboot",
+  "size": 23,
+  "refs": 2,
+  "dup": "罠は見つからなかった",
+  "jp": "罠は見つからなかった",
+  "en": ""
+ },
+ {
+  "id": "eb_15a674",
+  "box": "eboot",
+  "size": 11,
+  "refs": 1,
+  "dup": "を投げた！",
+  "jp": "を投げた！",
+  "en": ""
+ },
+ {
+  "id": "eb_15a784",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "%d両を手に入れた！",
+  "jp": "%d両を手に入れた！",
+  "en": ""
+ },
+ {
+  "id": "eb_15b97c",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "メモリの確保に失敗",
+  "jp": "メモリの確保に失敗",
+  "en": ""
+ },
+ {
+  "id": "eb_15bac4",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "メモリの確保失敗",
+  "jp": "メモリの確保失敗",
+  "en": ""
+ },
+ {
+  "id": "eb_15bad8",
+  "box": "eboot",
+  "size": 31,
+  "refs": 2,
+  "dup": "メモリの確保に失敗しました。[n]",
+  "jp": "メモリの確保に失敗しました。[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_15baf8",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "廃物箱 キャラ選択",
+  "jp": "廃物箱 キャラ選択",
+  "en": ""
+ },
+ {
+  "id": "eb_15bcf0",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "%sが存在しません[n]",
+  "jp": "%sが存在しません[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_15bd10",
+  "box": "eboot",
+  "size": 27,
+  "refs": 2,
+  "dup": "メモリの確保に失敗しました",
+  "jp": "メモリの確保に失敗しました",
+  "en": ""
+ },
+ {
+  "id": "eb_15bd6c",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "%sが存在しません[n]",
+  "jp": "%sが存在しません[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_15bd8c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 2,
+  "dup": "メモリの確保に失敗しました",
+  "jp": "メモリの確保に失敗しました",
+  "en": ""
+ },
+ {
+  "id": "eb_15be1c",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "%sが存在しません[n]",
+  "jp": "%sが存在しません[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_15be3c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 2,
+  "dup": "メモリの確保に失敗しました",
+  "jp": "メモリの確保に失敗しました",
+  "en": ""
+ },
+ {
+  "id": "eb_15be94",
+  "box": "eboot",
+  "size": 19,
+  "refs": 1,
+  "dup": "%sが存在しません[n]",
+  "jp": "%sが存在しません[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_15beb4",
+  "box": "eboot",
+  "size": 27,
+  "refs": 2,
+  "dup": "メモリの確保に失敗しました",
+  "jp": "メモリの確保に失敗しました",
+  "en": ""
+ },
+ {
+  "id": "eb_15bf28",
+  "box": "eboot",
+  "size": 19,
+  "refs": 0,
+  "dup": "%sが存在しません[n]",
+  "jp": "%sが存在しません[n]",
+  "en": ""
+ },
+ {
+  "id": "eb_15bf48",
+  "box": "eboot",
+  "size": 27,
+  "refs": 0,
+  "dup": "メモリの確保に失敗しました",
+  "jp": "メモリの確保に失敗しました",
+  "en": ""
+ },
+ {
+  "id": "eb_15bf9c",
+  "box": "eboot",
+  "size": 27,
+  "refs": 2,
+  "dup": "メモリの確保に失敗しました",
+  "jp": "メモリの確保に失敗しました",
+  "en": ""
+ }
+]

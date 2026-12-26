@@ -1,0 +1,219 @@
+[
+ {
+  "id": "enemy_00",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "カラカサ",
+  "en": ""
+ },
+ {
+  "id": "enemy_01",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "鬼火",
+  "en": ""
+ },
+ {
+  "id": "enemy_02",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "べとべとさん",
+  "en": ""
+ },
+ {
+  "id": "enemy_03",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "樹木子",
+  "en": ""
+ },
+ {
+  "id": "enemy_04",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "狂骨",
+  "en": ""
+ },
+ {
+  "id": "enemy_05",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ツチノコ",
+  "en": ""
+ },
+ {
+  "id": "enemy_06",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "百目",
+  "en": ""
+ },
+ {
+  "id": "enemy_07",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ざしきわらし",
+  "en": ""
+ },
+ {
+  "id": "enemy_08",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ツマオレ",
+  "en": ""
+ },
+ {
+  "id": "enemy_09",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "狐火",
+  "en": ""
+ },
+ {
+  "id": "enemy_10",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "一つ目入道",
+  "en": ""
+ },
+ {
+  "id": "enemy_11",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "霊魂",
+  "en": ""
+ },
+ {
+  "id": "enemy_12",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "樹林子",
+  "en": ""
+ },
+ {
+  "id": "enemy_13",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "木魚達磨",
+  "en": ""
+ },
+ {
+  "id": "enemy_14",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "トビヘビ",
+  "en": ""
+ },
+ {
+  "id": "enemy_15",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ざしきわらら",
+  "en": ""
+ },
+ {
+  "id": "enemy_16",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "一つ目大道",
+  "en": ""
+ },
+ {
+  "id": "enemy_17",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "一つ目天道",
+  "en": ""
+ },
+ {
+  "id": "enemy_18",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ぽくぽく",
+  "en": ""
+ },
+ {
+  "id": "enemy_19",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "百目鬼",
+  "en": ""
+ },
+ {
+  "id": "enemy_20",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ぺちゃぺちゃさん",
+  "en": ""
+ },
+ {
+  "id": "enemy_21",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "不夜の達磨",
+  "en": ""
+ },
+ {
+  "id": "enemy_22",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "不知火",
+  "en": ""
+ },
+ {
+  "id": "enemy_23",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "樹森子",
+  "en": ""
+ },
+ {
+  "id": "enemy_24",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "テマリ",
+  "en": ""
+ },
+ {
+  "id": "enemy_25",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ぺたぺたさん",
+  "en": ""
+ },
+ {
+  "id": "enemy_26",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ジャノメ",
+  "en": ""
+ },
+ {
+  "id": "enemy_27",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "地縛霊",
+  "en": ""
+ },
+ {
+  "id": "enemy_28",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "ミズチ",
+  "en": ""
+ },
+ {
+  "id": "enemy_29",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "清姫",
+  "en": ""
+ },
+ {
+  "id": "enemy_30",
+  "box": "enemy_name",
+  "size": 16,
+  "jp": "滝夜叉姫",
+  "en": ""
+ }
+]

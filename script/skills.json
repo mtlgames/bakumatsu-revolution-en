@@ -1,0 +1,1164 @@
+[
+ {
+  "id": "skill_000_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚用氷単発",
+  "en": ""
+ },
+ {
+  "id": "skill_000_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_001_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚用炎単発",
+  "en": ""
+ },
+ {
+  "id": "skill_001_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_002_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵ボス用炎単発",
+  "en": ""
+ },
+ {
+  "id": "skill_002_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_003_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵ボス用氷単発",
+  "en": ""
+ },
+ {
+  "id": "skill_003_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_004_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "封技裂斬",
+  "en": ""
+ },
+ {
+  "id": "skill_004_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を技封じにする技",
+  "en": ""
+ },
+ {
+  "id": "skill_005_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "割火斬",
+  "en": ""
+ },
+ {
+  "id": "skill_005_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_006_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "多死斬",
+  "en": ""
+ },
+ {
+  "id": "skill_006_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]低威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_007_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "華袈斬",
+  "en": ""
+ },
+ {
+  "id": "skill_007_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]高威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_008_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "氷雨",
+  "en": ""
+ },
+ {
+  "id": "skill_008_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]中範囲を毒にする技",
+  "en": ""
+ },
+ {
+  "id": "skill_009_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "鬼斬",
+  "en": ""
+ },
+ {
+  "id": "skill_009_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]中威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_010_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "鬼斬・酒",
+  "en": ""
+ },
+ {
+  "id": "skill_010_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつけ[n]睡眠にする技",
+  "en": ""
+ },
+ {
+  "id": "skill_011_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "錐斬・舞",
+  "en": ""
+ },
+ {
+  "id": "skill_011_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]高威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_012_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "風力",
+  "en": ""
+ },
+ {
+  "id": "skill_012_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_013_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "火力",
+  "en": ""
+ },
+ {
+  "id": "skill_013_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_014_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "雷力",
+  "en": ""
+ },
+ {
+  "id": "skill_014_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "雷の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_015_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "土力",
+  "en": ""
+ },
+ {
+  "id": "skill_015_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "土の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_016_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "氷力",
+  "en": ""
+ },
+ {
+  "id": "skill_016_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_017_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛風",
+  "en": ""
+ },
+ {
+  "id": "skill_017_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]風属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_018_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "業火力",
+  "en": ""
+ },
+ {
+  "id": "skill_018_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_019_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "土竜力",
+  "en": ""
+ },
+ {
+  "id": "skill_019_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "土の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_020_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "疾風力",
+  "en": ""
+ },
+ {
+  "id": "skill_020_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_021_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "迅雷力",
+  "en": ""
+ },
+ {
+  "id": "skill_021_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "雷の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_022_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "裂氷力",
+  "en": ""
+ },
+ {
+  "id": "skill_022_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_023_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛火",
+  "en": ""
+ },
+ {
+  "id": "skill_023_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]火属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_024_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛雷",
+  "en": ""
+ },
+ {
+  "id": "skill_024_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]雷属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_025_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛氷",
+  "en": ""
+ },
+ {
+  "id": "skill_025_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]氷属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_026_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛土",
+  "en": ""
+ },
+ {
+  "id": "skill_026_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]土属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_027_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛光",
+  "en": ""
+ },
+ {
+  "id": "skill_027_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を技封じにする技",
+  "en": ""
+ },
+ {
+  "id": "skill_028_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "翔雷",
+  "en": ""
+ },
+ {
+  "id": "skill_028_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]雷属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_029_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "風牙",
+  "en": ""
+ },
+ {
+  "id": "skill_029_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_030_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "翔火",
+  "en": ""
+ },
+ {
+  "id": "skill_030_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]火属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_031_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "消毒崩",
+  "en": ""
+ },
+ {
+  "id": "skill_031_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "毒から回復する技",
+  "en": ""
+ },
+ {
+  "id": "skill_032_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "睡火崩",
+  "en": ""
+ },
+ {
+  "id": "skill_032_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を睡眠にする技",
+  "en": ""
+ },
+ {
+  "id": "skill_033_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "毒雷崩",
+  "en": ""
+ },
+ {
+  "id": "skill_033_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "雷の力を借りて[n]敵単体を毒にする技",
+  "en": ""
+ },
+ {
+  "id": "skill_034_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "封土崩",
+  "en": ""
+ },
+ {
+  "id": "skill_034_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "土の力を借りて[n]敵単体を技封じにする技",
+  "en": ""
+ },
+ {
+  "id": "skill_035_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚雷単発",
+  "en": ""
+ },
+ {
+  "id": "skill_035_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_036_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚土単発",
+  "en": ""
+ },
+ {
+  "id": "skill_036_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_037_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚火全体",
+  "en": ""
+ },
+ {
+  "id": "skill_037_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_038_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚氷全体",
+  "en": ""
+ },
+ {
+  "id": "skill_038_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_039_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵ボス用雷単発",
+  "en": ""
+ },
+ {
+  "id": "skill_039_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_040_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "居合斬り",
+  "en": ""
+ },
+ {
+  "id": "skill_040_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]中威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_041_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "煉獄",
+  "en": ""
+ },
+ {
+  "id": "skill_041_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_042_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "裂氷陣",
+  "en": ""
+ },
+ {
+  "id": "skill_042_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]広範囲に攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_043_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚雷全体",
+  "en": ""
+ },
+ {
+  "id": "skill_043_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_044_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵ボス用土単発",
+  "en": ""
+ },
+ {
+  "id": "skill_044_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_045_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "怒涛風",
+  "en": ""
+ },
+ {
+  "id": "skill_045_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_046_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "疾風神力",
+  "en": ""
+ },
+ {
+  "id": "skill_046_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_047_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "大雪崩",
+  "en": ""
+ },
+ {
+  "id": "skill_047_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]広範囲に攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_048_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "業火乱舞",
+  "en": ""
+ },
+ {
+  "id": "skill_048_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_049_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "裂氷乱舞",
+  "en": ""
+ },
+ {
+  "id": "skill_049_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_050_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "火斬",
+  "en": ""
+ },
+ {
+  "id": "skill_050_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_051_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "散雷図",
+  "en": ""
+ },
+ {
+  "id": "skill_051_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "雷の力を借りて[n]広範囲に攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_052_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵雑魚土全体",
+  "en": ""
+ },
+ {
+  "id": "skill_052_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_053_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵ボス用氷単発改",
+  "en": ""
+ },
+ {
+  "id": "skill_053_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_054_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "神斬",
+  "en": ""
+ },
+ {
+  "id": "skill_054_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]高威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_055_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "敵ボス用炎単発改",
+  "en": ""
+ },
+ {
+  "id": "skill_055_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵専用",
+  "en": ""
+ },
+ {
+  "id": "skill_056_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "爆炎龍",
+  "en": ""
+ },
+ {
+  "id": "skill_056_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]中範囲に攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_057_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "土砂崩",
+  "en": ""
+ },
+ {
+  "id": "skill_057_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "土の力を借りて[n]敵単体を技封じにする技",
+  "en": ""
+ },
+ {
+  "id": "skill_058_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "毒牙",
+  "en": ""
+ },
+ {
+  "id": "skill_058_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつけ[n]毒にする技",
+  "en": ""
+ },
+ {
+  "id": "skill_059_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "護雷光",
+  "en": ""
+ },
+ {
+  "id": "skill_059_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "雷の力を借りて[n]広範囲を睡眠にする技",
+  "en": ""
+ },
+ {
+  "id": "skill_060_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "闘炎智戒",
+  "en": ""
+ },
+ {
+  "id": "skill_060_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]中範囲に攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_061_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "誠積氷",
+  "en": ""
+ },
+ {
+  "id": "skill_061_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]中範囲に攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_062_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "神斬・武死",
+  "en": ""
+ },
+ {
+  "id": "skill_062_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]最高威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_063_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "鬼斬・梅",
+  "en": ""
+ },
+ {
+  "id": "skill_063_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]中威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_064_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "割斬",
+  "en": ""
+ },
+ {
+  "id": "skill_064_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]高威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_065_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "錐斬",
+  "en": ""
+ },
+ {
+  "id": "skill_065_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]中威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_066_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "突",
+  "en": ""
+ },
+ {
+  "id": "skill_066_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]低威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_067_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "追突",
+  "en": ""
+ },
+ {
+  "id": "skill_067_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]中威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_068_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "激突",
+  "en": ""
+ },
+ {
+  "id": "skill_068_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]高威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_069_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "弾斬",
+  "en": ""
+ },
+ {
+  "id": "skill_069_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]中威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_070_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "袈裟斬",
+  "en": ""
+ },
+ {
+  "id": "skill_070_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を斬りつける[n]低威力の剣戟",
+  "en": ""
+ },
+ {
+  "id": "skill_071_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛弾",
+  "en": ""
+ },
+ {
+  "id": "skill_071_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]火属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_072_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "飛神",
+  "en": ""
+ },
+ {
+  "id": "skill_072_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "敵単体を撃ち抜く[n]火属性の技",
+  "en": ""
+ },
+ {
+  "id": "skill_073_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "業火崩",
+  "en": ""
+ },
+ {
+  "id": "skill_073_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_074_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "裂氷崩",
+  "en": ""
+ },
+ {
+  "id": "skill_074_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_075_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "土竜崩",
+  "en": ""
+ },
+ {
+  "id": "skill_075_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "土の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_076_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "吼風崩",
+  "en": ""
+ },
+ {
+  "id": "skill_076_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "風の力を借りて[n]敵単体を攻撃する技",
+  "en": ""
+ },
+ {
+  "id": "skill_077_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "業火神力",
+  "en": ""
+ },
+ {
+  "id": "skill_077_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]敵単体を攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_078_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "火陣",
+  "en": ""
+ },
+ {
+  "id": "skill_078_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "火の力を借りて[n]広範囲に攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_079_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "雷陣",
+  "en": ""
+ },
+ {
+  "id": "skill_079_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "雷の力を借りて[n]広範囲に攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_080_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "土陣",
+  "en": ""
+ },
+ {
+  "id": "skill_080_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "土の力を借りて[n]広範囲に攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_081_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "氷陣",
+  "en": ""
+ },
+ {
+  "id": "skill_081_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "氷の力を借りて[n]広範囲に攻撃する法撃",
+  "en": ""
+ },
+ {
+  "id": "skill_082_name",
+  "box": "skill_name",
+  "size": 16,
+  "jp": "消乱崩",
+  "en": ""
+ },
+ {
+  "id": "skill_082_desc",
+  "box": "skill_desc",
+  "size": 50,
+  "jp": "混乱から回復する技",
+  "en": ""
+ }
+]

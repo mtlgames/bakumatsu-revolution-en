@@ -18,7 +18,18 @@ record strides are verified by exact size division (`tools/recon_check.py`). No 
 No text: `bgm.dat`, `alc/athanorall.dat` (recipes), `event/eventFileListTbl.dat` (paths), `em/*.enc` (sprites),
 the other quest entries.
 
-Field widths (guess until the drawing code or a marker build shows the limits): the gaps between the offsets above.
+## Extraction (verified: `tools/extract.py --check`)
+`tools/gametext.py` reads and writes every string in one walk; `script/*.json` holds them (2171 entries; event
+lines are grouped per page, `0x52`, at most 3 lines). The test writes every string back byte-identically, writes
+a marker into each and reads it back, and finds no kana left outside the extracted fields (character tables and
+code excluded by range).
+
+Field bytes (verified by the data: bytes after them are numbers): item name 16 at +4 (unterminated when full),
+item description 128 at +0x3E; skill name 16 at +2, description 50 at +0x22; quest title 32, description 128,
+place 32, goal 32; help title 32 (bodies are empty: the help pages are the terminal events `T01`-`T18`, guess);
+enemy name 16 at +4. Bytes after a NUL are authoring residue and are kept. EBOOT strings are written in place
+within their 4-byte slot; longer English needs relocation (phase 5).
+
 Item descriptions start with the name's kana reading on their own line (e.g. `こんごうせき\n合成素材として…`); check
 on screen whether that line is shown or only used for sorting.
 

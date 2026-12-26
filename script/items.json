@@ -1,0 +1,6246 @@
+[
+ {
+  "id": "item_000_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "帰還呪符",
+  "en": ""
+ },
+ {
+  "id": "item_000_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きかんじゅふ[n]ダンジョンから町に[n]戻ることができる道具",
+  "en": ""
+ },
+ {
+  "id": "item_001_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "強化玉・刀",
+  "en": ""
+ },
+ {
+  "id": "item_001_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きょうかだま[n]刀を[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_002_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "強化玉・錫杖",
+  "en": ""
+ },
+ {
+  "id": "item_002_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きょうかだま[n]錫杖を[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_003_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "強化玉・銃",
+  "en": ""
+ },
+ {
+  "id": "item_003_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きょうかだま[n]銃を[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_004_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "強化玉・盾",
+  "en": ""
+ },
+ {
+  "id": "item_004_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きょうかだま[n]盾を[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_005_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "上強化玉・刀",
+  "en": ""
+ },
+ {
+  "id": "item_005_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じょうきょうかだま[n]刀をさらに[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_006_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "上強化玉・錫杖",
+  "en": ""
+ },
+ {
+  "id": "item_006_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じょうきょうかだま[n]錫杖をさらに[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_007_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "上強化玉・銃",
+  "en": ""
+ },
+ {
+  "id": "item_007_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じょうきょうかだま[n]銃をさらに[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_008_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "上強化玉・盾",
+  "en": ""
+ },
+ {
+  "id": "item_008_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じょうきょうかだま[n]盾をさらに[n]強化する事ができる玉",
+  "en": ""
+ },
+ {
+  "id": "item_009_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "属性玉・火",
+  "en": ""
+ },
+ {
+  "id": "item_009_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぞくせいだま[n]装備に火属性を[n]つけられる玉",
+  "en": ""
+ },
+ {
+  "id": "item_010_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "属性玉・氷",
+  "en": ""
+ },
+ {
+  "id": "item_010_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぞくせいだま[n]装備に氷属性を[n]つけられる玉",
+  "en": ""
+ },
+ {
+  "id": "item_011_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "属性玉・雷",
+  "en": ""
+ },
+ {
+  "id": "item_011_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぞくせいだま[n]装備に雷属性を[n]つけられる玉",
+  "en": ""
+ },
+ {
+  "id": "item_012_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "属性玉・土",
+  "en": ""
+ },
+ {
+  "id": "item_012_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぞくせいだま[n]装備に土属性を[n]つけられる玉",
+  "en": ""
+ },
+ {
+  "id": "item_013_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_013_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_014_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_014_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_015_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_015_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_016_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_016_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_017_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_017_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_018_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_018_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_019_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_019_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_020_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_020_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_021_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_021_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_022_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_022_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_023_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_023_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_024_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_024_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_025_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "短剣",
+  "en": ""
+ },
+ {
+  "id": "item_025_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たんけん[n]初心者でも扱える剣[n]",
+  "en": ""
+ },
+ {
+  "id": "item_026_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雑刀",
+  "en": ""
+ },
+ {
+  "id": "item_026_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ざっとう[n]少し強化された短剣[n]",
+  "en": ""
+ },
+ {
+  "id": "item_027_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雑刀・稟",
+  "en": ""
+ },
+ {
+  "id": "item_027_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぞうとうひん[n]かなり強化された短剣[n]贈り物にも使われる",
+  "en": ""
+ },
+ {
+  "id": "item_028_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒切",
+  "en": ""
+ },
+ {
+  "id": "item_028_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "どくぎり[n]相手を毒状態にする事[n]がある短剣",
+  "en": ""
+ },
+ {
+  "id": "item_029_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒切・腐襲",
+  "en": ""
+ },
+ {
+  "id": "item_029_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "どくぎりぷしゅう[n]相手を毒状態にする事[n]がある強化された短剣",
+  "en": ""
+ },
+ {
+  "id": "item_030_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "風切",
+  "en": ""
+ },
+ {
+  "id": "item_030_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かざきり[n]攻撃力に特化した短剣[n]",
+  "en": ""
+ },
+ {
+  "id": "item_031_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "初裂風切",
+  "en": ""
+ },
+ {
+  "id": "item_031_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しょれつかざきり[n]風切をさらに強化した[n]短剣",
+  "en": ""
+ },
+ {
+  "id": "item_032_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "日本刀",
+  "en": ""
+ },
+ {
+  "id": "item_032_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にほんとう[n]多くの武士に[n]愛用された刀",
+  "en": ""
+ },
+ {
+  "id": "item_033_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "虎鉄",
+  "en": ""
+ },
+ {
+  "id": "item_033_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こてつ[n]優れた武士が使ったと[n]される刀",
+  "en": ""
+ },
+ {
+  "id": "item_034_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "虎鉄・張",
+  "en": ""
+ },
+ {
+  "id": "item_034_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こてつちゃん[n]とても優れた武士が[n]使ったとされる刀",
+  "en": ""
+ },
+ {
+  "id": "item_035_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "畏奇刀",
+  "en": ""
+ },
+ {
+  "id": "item_035_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "いきとう[n]奇妙な形をした刀[n]",
+  "en": ""
+ },
+ {
+  "id": "item_036_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "畏奇刀・剛",
+  "en": ""
+ },
+ {
+  "id": "item_036_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "いきとうごう[n]畏奇刀をさらに強化[n]した刀",
+  "en": ""
+ },
+ {
+  "id": "item_037_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "酔華割",
+  "en": ""
+ },
+ {
+  "id": "item_037_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "すいかわり[n]相手を睡眠状態に[n]する事がある刀",
+  "en": ""
+ },
+ {
+  "id": "item_038_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "魁酎伝刀",
+  "en": ""
+ },
+ {
+  "id": "item_038_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かいちゅうでんとう[n]相手を睡眠状態に[n]する事がある刀",
+  "en": ""
+ },
+ {
+  "id": "item_039_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "羽侍刀",
+  "en": ""
+ },
+ {
+  "id": "item_039_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ばじとう[n]一部の侍に[n]愛用された刀",
+  "en": ""
+ },
+ {
+  "id": "item_040_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "羽侍刀・封",
+  "en": ""
+ },
+ {
+  "id": "item_040_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ばじとうふう[n]威力が高すぎて封印[n]されていた羽侍刀",
+  "en": ""
+ },
+ {
+  "id": "item_041_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武刀",
+  "en": ""
+ },
+ {
+  "id": "item_041_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "むとう[n]一部の武人に[n]愛用されていた刀",
+  "en": ""
+ },
+ {
+  "id": "item_042_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武刀・覇",
+  "en": ""
+ },
+ {
+  "id": "item_042_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "むとうは[n]覇気を持った者にしか[n]使えないとされる武刀",
+  "en": ""
+ },
+ {
+  "id": "item_043_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "砲伏絶刀",
+  "en": ""
+ },
+ {
+  "id": "item_043_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ほうふくぜっとう[n]大砲のような音と共に[n]全てを絶つ刀",
+  "en": ""
+ },
+ {
+  "id": "item_044_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "刀・大無双",
+  "en": ""
+ },
+ {
+  "id": "item_044_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "とうだいむそう[n]とても優れている刀[n]",
+  "en": ""
+ },
+ {
+  "id": "item_045_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "悪戦苦刀",
+  "en": ""
+ },
+ {
+  "id": "item_045_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "あくせんくとう[n]悪を苦しめるために[n]作られた刀",
+  "en": ""
+ },
+ {
+  "id": "item_046_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "力戦奮刀",
+  "en": ""
+ },
+ {
+  "id": "item_046_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "りきせんふんとう[n]実力以上の力が[n]出せるといわれる刀",
+  "en": ""
+ },
+ {
+  "id": "item_047_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "妖異拾刀",
+  "en": ""
+ },
+ {
+  "id": "item_047_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "よういしゅうとう[n]妖怪の力が込められて[n]いるとされる刀",
+  "en": ""
+ },
+ {
+  "id": "item_048_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "怪刀乱魔",
+  "en": ""
+ },
+ {
+  "id": "item_048_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かいとうらんま[n]全ての怪異を断ち切る[n]ために作られた刀",
+  "en": ""
+ },
+ {
+  "id": "item_049_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "善神観刀",
+  "en": ""
+ },
+ {
+  "id": "item_049_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぜんじんみとう[n]神に見守られていると[n]される刀",
+  "en": ""
+ },
+ {
+  "id": "item_050_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐本裂刀",
+  "en": ""
+ },
+ {
+  "id": "item_050_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にほんれっとう[n]日ノ本すら切り裂くと[n]いわれる刀",
+  "en": ""
+ },
+ {
+  "id": "item_051_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "禍鱗刀",
+  "en": ""
+ },
+ {
+  "id": "item_051_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かりんとう[n]強化された刀[n]舐めると甘い？",
+  "en": ""
+ },
+ {
+  "id": "item_052_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "刀魔",
+  "en": ""
+ },
+ {
+  "id": "item_052_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "とうま[n]魔を滅すると[n]いわれる刀",
+  "en": ""
+ },
+ {
+  "id": "item_053_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "聖神刀逸",
+  "en": ""
+ },
+ {
+  "id": "item_053_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "せいしんとういつ[n]神の祝福を[n]受けている刀",
+  "en": ""
+ },
+ {
+  "id": "item_054_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "智鎧宝剣",
+  "en": ""
+ },
+ {
+  "id": "item_054_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ちがいほうけん[n]宝石のような輝きを[n]持った剣",
+  "en": ""
+ },
+ {
+  "id": "item_055_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "廃犯薙剣",
+  "en": ""
+ },
+ {
+  "id": "item_055_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "はいはんちけん[n]罪の深さにより威力が[n]変わるといわれる剣",
+  "en": ""
+ },
+ {
+  "id": "item_056_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "彩蝕剣・毘",
+  "en": ""
+ },
+ {
+  "id": "item_056_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "さいしょくけんび[n]鮮やかな羽根が[n]あしらわれた剣",
+  "en": ""
+ },
+ {
+  "id": "item_057_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "真剣・翔武",
+  "en": ""
+ },
+ {
+  "id": "item_057_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しんけんしょうぶ[n]持つ者を武の高みへと[n]引き上げてくれる刀",
+  "en": ""
+ },
+ {
+  "id": "item_058_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雷切",
+  "en": ""
+ },
+ {
+  "id": "item_058_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "らいきり[n]雷すらも切ったと[n]いわれる剣",
+  "en": ""
+ },
+ {
+  "id": "item_059_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "今剣",
+  "en": ""
+ },
+ {
+  "id": "item_059_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "いまのつるぎ[n]源義経が使ったと[n]される剣",
+  "en": ""
+ },
+ {
+  "id": "item_060_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "布都御魂剣",
+  "en": ""
+ },
+ {
+  "id": "item_060_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふつのみたまのつるぎ[n]全ての物を断ち切ると[n]言われている霊剣",
+  "en": ""
+ },
+ {
+  "id": "item_061_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鬼夜秘命",
+  "en": ""
+ },
+ {
+  "id": "item_061_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きよひめ[n]清姫の力の全てを[n]濃縮した刀",
+  "en": ""
+ },
+ {
+  "id": "item_062_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_062_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_063_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_063_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_064_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_064_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_065_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_065_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_066_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "杖",
+  "en": ""
+ },
+ {
+  "id": "item_066_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "つえ[n]初心者でも扱える杖[n]",
+  "en": ""
+ },
+ {
+  "id": "item_067_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "転先杖",
+  "en": ""
+ },
+ {
+  "id": "item_067_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ころばぬさきのつえ[n]相手を睡眠状態にする[n]事がある杖",
+  "en": ""
+ },
+ {
+  "id": "item_068_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "亜下杖",
+  "en": ""
+ },
+ {
+  "id": "item_068_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "あしたのじょう[n]攻撃力が強化された杖[n]",
+  "en": ""
+ },
+ {
+  "id": "item_069_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "日杖",
+  "en": ""
+ },
+ {
+  "id": "item_069_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にちじょう[n]日輪の輝きを持った杖[n]",
+  "en": ""
+ },
+ {
+  "id": "item_070_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "日杖・鎖反磁",
+  "en": ""
+ },
+ {
+  "id": "item_070_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にちじょうさはんじ[n]太陽がそこにあるかの[n]ように感じる杖",
+  "en": ""
+ },
+ {
+  "id": "item_071_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "頑杖",
+  "en": ""
+ },
+ {
+  "id": "item_071_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "がんじょう[n]とても頑丈な杖[n]",
+  "en": ""
+ },
+ {
+  "id": "item_072_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大頑杖・呪",
+  "en": ""
+ },
+ {
+  "id": "item_072_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たいがんじょうじゅ[n]頑丈になるようにと[n]呪を施された杖",
+  "en": ""
+ },
+ {
+  "id": "item_073_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "呂杖",
+  "en": ""
+ },
+ {
+  "id": "item_073_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ろじょう[n]振ると普通の杖よりも[n]低い音が鳴る杖",
+  "en": ""
+ },
+ {
+  "id": "item_074_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "呂杖・酎遮",
+  "en": ""
+ },
+ {
+  "id": "item_074_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ろじょうちゅうしゃ[n]状態異常になりにくい[n]杖",
+  "en": ""
+ },
+ {
+  "id": "item_075_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "獅杖",
+  "en": ""
+ },
+ {
+  "id": "item_075_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しじょう[n]獅子の顔が装飾された[n]杖",
+  "en": ""
+ },
+ {
+  "id": "item_076_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "獅杖・命麗",
+  "en": ""
+ },
+ {
+  "id": "item_076_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しじょうめいれい[n]獅子の力が込められた[n]杖",
+  "en": ""
+ },
+ {
+  "id": "item_077_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "尾命変杖",
+  "en": ""
+ },
+ {
+  "id": "item_077_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おめいへんじょう[n]全ての命を変えると[n]いわれている杖",
+  "en": ""
+ },
+ {
+  "id": "item_078_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "異哭杖・猪",
+  "en": ""
+ },
+ {
+  "id": "item_078_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "いこくじょうちょ[n]猪の顔が装飾された杖[n]",
+  "en": ""
+ },
+ {
+  "id": "item_079_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "壱哭壱杖",
+  "en": ""
+ },
+ {
+  "id": "item_079_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "いっこくいちじょう[n]振ると鬼が哭くと[n]いわれている杖",
+  "en": ""
+ },
+ {
+  "id": "item_080_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "初凝武杖",
+  "en": ""
+ },
+ {
+  "id": "item_080_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しょぎょうむじょう[n]敵を無力化させると[n]いわれている杖",
+  "en": ""
+ },
+ {
+  "id": "item_081_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "士気棒",
+  "en": ""
+ },
+ {
+  "id": "item_081_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しきぼう[n]初心者でも扱える固い棒[n]",
+  "en": ""
+ },
+ {
+  "id": "item_082_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "棒邪紅",
+  "en": ""
+ },
+ {
+  "id": "item_082_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぼうじゃく[n]邪なモノを叩きすぎて[n]紅に染まった棒",
+  "en": ""
+ },
+ {
+  "id": "item_083_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "棒邪紅・無神",
+  "en": ""
+ },
+ {
+  "id": "item_083_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぼうじゃくぶじん[n]邪なモノが神にすがる[n]ほどの威力がある棒",
+  "en": ""
+ },
+ {
+  "id": "item_084_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "新棒",
+  "en": ""
+ },
+ {
+  "id": "item_084_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しんぼう[n]いつまでも新品の[n]新しさを持つ棒",
+  "en": ""
+ },
+ {
+  "id": "item_085_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "新棒・珠嵐",
+  "en": ""
+ },
+ {
+  "id": "item_085_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しんぼうたまらん[n]嵐に匹敵するほどの[n]威力を持った棒",
+  "en": ""
+ },
+ {
+  "id": "item_086_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "尊棒",
+  "en": ""
+ },
+ {
+  "id": "item_086_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "そんぼう[n]威厳を持った棒[n]",
+  "en": ""
+ },
+ {
+  "id": "item_087_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "尊棒・奇鬼",
+  "en": ""
+ },
+ {
+  "id": "item_087_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "そんぼうのきき[n]鬼の威厳すら叩き潰す[n]といわれる棒",
+  "en": ""
+ },
+ {
+  "id": "item_088_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "泥蛇棒",
+  "en": ""
+ },
+ {
+  "id": "item_088_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "どろたぼう[n]蛇の形をした棒[n]",
+  "en": ""
+ },
+ {
+  "id": "item_089_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "悔神棒",
+  "en": ""
+ },
+ {
+  "id": "item_089_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "くいしんぼう[n]叩かれたモノは懺悔の[n]念を抱くとされる棒",
+  "en": ""
+ },
+ {
+  "id": "item_090_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "悔神棒・蛮罪",
+  "en": ""
+ },
+ {
+  "id": "item_090_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "くいしんぼうばんざい[n]鬼ですら懺悔の念を[n]抱くとされる棒",
+  "en": ""
+ },
+ {
+  "id": "item_091_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "姫侍杖",
+  "en": ""
+ },
+ {
+  "id": "item_091_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひめじじょう[n]清姫の力の全てを[n]濃縮した杖",
+  "en": ""
+ },
+ {
+  "id": "item_092_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_092_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_093_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_093_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_094_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_094_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_095_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_095_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_096_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "短銃",
+  "en": ""
+ },
+ {
+  "id": "item_096_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たんじゅう[n]銃身が短い一般的な銃[n]",
+  "en": ""
+ },
+ {
+  "id": "item_097_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "優銃",
+  "en": ""
+ },
+ {
+  "id": "item_097_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ゆうじゅう[n]強化された短銃[n]",
+  "en": ""
+ },
+ {
+  "id": "item_098_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "優銃・不断",
+  "en": ""
+ },
+ {
+  "id": "item_098_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ゆうじゅうふだん[n]全てを断つことを[n]目的とされた短銃",
+  "en": ""
+ },
+ {
+  "id": "item_099_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鋼銃",
+  "en": ""
+ },
+ {
+  "id": "item_099_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こうがん[n]玉鋼を用いて強化[n]された短銃",
+  "en": ""
+ },
+ {
+  "id": "item_100_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鋼銃武致",
+  "en": ""
+ },
+ {
+  "id": "item_100_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こうがんむち[n]武士の刀の代わりを[n]目指して作られた銃",
+  "en": ""
+ },
+ {
+  "id": "item_101_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃",
+  "en": ""
+ },
+ {
+  "id": "item_101_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅう[n]一般的な銃[n]短銃よりも強い",
+  "en": ""
+ },
+ {
+  "id": "item_102_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "風覆銃",
+  "en": ""
+ },
+ {
+  "id": "item_102_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふふくじゅう[n]発射された弾は風すら[n]支配するといわれる銃",
+  "en": ""
+ },
+ {
+  "id": "item_103_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "命霊風覆銃",
+  "en": ""
+ },
+ {
+  "id": "item_103_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "めいれいふふくじゅう[n]風の精霊の力が[n]込められた銃",
+  "en": ""
+ },
+ {
+  "id": "item_104_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃覇",
+  "en": ""
+ },
+ {
+  "id": "item_104_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅうは[n]覇気を持った者しか[n]使えないといわれる銃",
+  "en": ""
+ },
+ {
+  "id": "item_105_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃覇・鼓",
+  "en": ""
+ },
+ {
+  "id": "item_105_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅうばこ[n]発射音がまるで太鼓の[n]音のように響く銃",
+  "en": ""
+ },
+ {
+  "id": "item_106_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "散銃",
+  "en": ""
+ },
+ {
+  "id": "item_106_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "さんじゅう[n]３の強化手段を用いて[n]強化された銃",
+  "en": ""
+ },
+ {
+  "id": "item_107_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "散銃・緑刑",
+  "en": ""
+ },
+ {
+  "id": "item_107_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "さんじゅうろっけい[n]３６の強化手段を[n]用いて強化された散銃",
+  "en": ""
+ },
+ {
+  "id": "item_108_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐銃",
+  "en": ""
+ },
+ {
+  "id": "item_108_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にじゅう[n]一発なのに二発分の[n]威力があるとされる銃",
+  "en": ""
+ },
+ {
+  "id": "item_109_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐銃・神角",
+  "en": ""
+ },
+ {
+  "id": "item_109_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にじゅうじんかく[n]弐銃にさらに鬼の力を[n]加えたとされる銃",
+  "en": ""
+ },
+ {
+  "id": "item_110_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃王武神",
+  "en": ""
+ },
+ {
+  "id": "item_110_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅうおうむじん[n]武神の力が宿っている[n]といわれる銃",
+  "en": ""
+ },
+ {
+  "id": "item_111_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃神雷牙",
+  "en": ""
+ },
+ {
+  "id": "item_111_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅうしんらいが[n]雷神の力が宿っている[n]といわれる銃",
+  "en": ""
+ },
+ {
+  "id": "item_112_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "長銃",
+  "en": ""
+ },
+ {
+  "id": "item_112_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ちょうじゅう[n]銃身が長く設計された[n]銃",
+  "en": ""
+ },
+ {
+  "id": "item_113_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "長銃・技牙",
+  "en": ""
+ },
+ {
+  "id": "item_113_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ちょうじゅうぎが[n]喰らった者は牙で咬ま[n]れたように感じる銃",
+  "en": ""
+ },
+ {
+  "id": "item_114_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "霞銃",
+  "en": ""
+ },
+ {
+  "id": "item_114_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かじゅう[n]発射された弾が霞むほ[n]どの威力を持つ長銃",
+  "en": ""
+ },
+ {
+  "id": "item_115_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武霞銃",
+  "en": ""
+ },
+ {
+  "id": "item_115_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "むかじゅう[n]霞銃の威力をさらに[n]強化した長銃",
+  "en": ""
+ },
+ {
+  "id": "item_116_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "燃銃",
+  "en": ""
+ },
+ {
+  "id": "item_116_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ねんじゅう[n]火薬の効率を[n]強化させた長銃",
+  "en": ""
+ },
+ {
+  "id": "item_117_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "念殻燃銃",
+  "en": ""
+ },
+ {
+  "id": "item_117_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ねんがらねんじゅう[n]持つ者の意思を伝える[n]とされる長銃",
+  "en": ""
+ },
+ {
+  "id": "item_118_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "百銃",
+  "en": ""
+ },
+ {
+  "id": "item_118_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひゃくがん[n]百目の力の全てを[n]濃縮した銃",
+  "en": ""
+ },
+ {
+  "id": "item_119_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_119_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_120_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_120_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_121_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_121_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_122_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "試作弾",
+  "en": ""
+ },
+ {
+  "id": "item_122_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しさくだん[n]威力は高くない[n]実験的に作られた弾",
+  "en": ""
+ },
+ {
+  "id": "item_123_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弾",
+  "en": ""
+ },
+ {
+  "id": "item_123_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たま[n]一般的な弾[n]",
+  "en": ""
+ },
+ {
+  "id": "item_124_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒の弾",
+  "en": ""
+ },
+ {
+  "id": "item_124_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "どくのたま[n]相手を毒状態に[n]する事がある弾",
+  "en": ""
+ },
+ {
+  "id": "item_125_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "眠りの弾",
+  "en": ""
+ },
+ {
+  "id": "item_125_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ねむりのたま[n]相手を睡眠状態に[n]する事がある弾",
+  "en": ""
+ },
+ {
+  "id": "item_126_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "封技の弾",
+  "en": ""
+ },
+ {
+  "id": "item_126_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふうぎのたま[n]相手を技封じ状態に[n]する事がある弾",
+  "en": ""
+ },
+ {
+  "id": "item_127_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大弾",
+  "en": ""
+ },
+ {
+  "id": "item_127_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おおだま[n]強化された弾[n]",
+  "en": ""
+ },
+ {
+  "id": "item_128_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大弾・燕",
+  "en": ""
+ },
+ {
+  "id": "item_128_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "だいだんえん[n]目に留まる事がない[n]速さを持つ弾",
+  "en": ""
+ },
+ {
+  "id": "item_129_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "逸致弾・血",
+  "en": ""
+ },
+ {
+  "id": "item_129_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "いっちだんけつ[n]血を出す事なく[n]死を与えるとされる弾",
+  "en": ""
+ },
+ {
+  "id": "item_130_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "一投猟弾",
+  "en": ""
+ },
+ {
+  "id": "item_130_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "いっとうりょうだん[n]大猟を依願して[n]作られた弾",
+  "en": ""
+ },
+ {
+  "id": "item_131_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐本獣弾",
+  "en": ""
+ },
+ {
+  "id": "item_131_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にほんじゅうだん[n]獣の力が宿っている弾[n]",
+  "en": ""
+ },
+ {
+  "id": "item_132_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐本王弾",
+  "en": ""
+ },
+ {
+  "id": "item_132_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "にほんおうだん[n]覇王が護身用に[n]使っていたとされる弾",
+  "en": ""
+ },
+ {
+  "id": "item_133_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "厳護道弾",
+  "en": ""
+ },
+ {
+  "id": "item_133_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ごんごどうだん[n]全ての護りを打ち砕く[n]といわれている弾",
+  "en": ""
+ },
+ {
+  "id": "item_134_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_134_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_135_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_135_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_136_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_136_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_137_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "小盾",
+  "en": ""
+ },
+ {
+  "id": "item_137_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しょうたて[n]初心者でも扱える[n]小さな盾",
+  "en": ""
+ },
+ {
+  "id": "item_138_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "月盾",
+  "en": ""
+ },
+ {
+  "id": "item_138_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "つきたて[n]満月のように丸い盾[n]",
+  "en": ""
+ },
+ {
+  "id": "item_139_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "月盾・重智",
+  "en": ""
+ },
+ {
+  "id": "item_139_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "つきたてのおもち[n]月盾をさらに強化した[n]盾",
+  "en": ""
+ },
+ {
+  "id": "item_140_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "金盾",
+  "en": ""
+ },
+ {
+  "id": "item_140_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こんだて[n]金のような輝きを持つ[n]盾",
+  "en": ""
+ },
+ {
+  "id": "item_141_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "狂金盾",
+  "en": ""
+ },
+ {
+  "id": "item_141_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きょうのこんだて[n]恐ろしいほどの輝きを[n]持つ盾",
+  "en": ""
+ },
+ {
+  "id": "item_142_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾",
+  "en": ""
+ },
+ {
+  "id": "item_142_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たて[n]一般的な盾[n]",
+  "en": ""
+ },
+ {
+  "id": "item_143_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鬼盾与志",
+  "en": ""
+ },
+ {
+  "id": "item_143_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きだてよし[n]持つ者に鬼の力を[n]与えるとされる盾",
+  "en": ""
+ },
+ {
+  "id": "item_144_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "新鮮捕盾",
+  "en": ""
+ },
+ {
+  "id": "item_144_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しんせんとれたて[n]ある組織で[n]作られたとされる盾",
+  "en": ""
+ },
+ {
+  "id": "item_145_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大盾",
+  "en": ""
+ },
+ {
+  "id": "item_145_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おおたて[n]大きな盾[n]",
+  "en": ""
+ },
+ {
+  "id": "item_146_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾・魔奇",
+  "en": ""
+ },
+ {
+  "id": "item_146_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "だてまき[n]魔の力によって[n]作られたとされる盾",
+  "en": ""
+ },
+ {
+  "id": "item_147_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾・芽鐘",
+  "en": ""
+ },
+ {
+  "id": "item_147_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "だてめがね[n]叩くとゴーンと[n]鐘のように鳴る盾",
+  "en": ""
+ },
+ {
+  "id": "item_148_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾・雅宗",
+  "en": ""
+ },
+ {
+  "id": "item_148_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "だてまさむね[n]とても雅な装飾が[n]されている盾",
+  "en": ""
+ },
+ {
+  "id": "item_149_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "散怪盾",
+  "en": ""
+ },
+ {
+  "id": "item_149_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "さんかいだて[n]妖怪の力を分散させる[n]といわれる盾",
+  "en": ""
+ },
+ {
+  "id": "item_150_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "護界盾",
+  "en": ""
+ },
+ {
+  "id": "item_150_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ごかいだて[n]世界の護りを得られる[n]といわれる盾",
+  "en": ""
+ },
+ {
+  "id": "item_151_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "百戒盾",
+  "en": ""
+ },
+ {
+  "id": "item_151_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひゃっかいだて[n]全ての攻撃から身を[n]守るといわれる盾",
+  "en": ""
+ },
+ {
+  "id": "item_152_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾無の盾",
+  "en": ""
+ },
+ {
+  "id": "item_152_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たてなしのたて[n]源氏八領の最後の一領[n]の失われた盾",
+  "en": ""
+ },
+ {
+  "id": "item_153_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "浄玻璃鏡",
+  "en": ""
+ },
+ {
+  "id": "item_153_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じょうはりのかがみ[n]善悪を見抜くと[n]言われている盾",
+  "en": ""
+ },
+ {
+  "id": "item_154_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "八咫鏡",
+  "en": ""
+ },
+ {
+  "id": "item_154_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "やたのかがみ[n]まるで鏡のように[n]磨かれた神秘的な盾",
+  "en": ""
+ },
+ {
+  "id": "item_155_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_155_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_156_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_156_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_157_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_157_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_158_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_158_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_159_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_159_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_160_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "錆びた短剣",
+  "en": ""
+ },
+ {
+  "id": "item_160_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "さびたたんけん[n]錆びてしまった短剣[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_161_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "古びた刀剣",
+  "en": ""
+ },
+ {
+  "id": "item_161_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふるびたとうけん[n]古びてしまった刀剣[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_162_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "折れた杖",
+  "en": ""
+ },
+ {
+  "id": "item_162_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おれたつえ[n]折れてしまった杖[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_163_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "折れた士気棒",
+  "en": ""
+ },
+ {
+  "id": "item_163_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おれたしきぼう[n]折れてしまった士気棒[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_164_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "壊れた短銃",
+  "en": ""
+ },
+ {
+  "id": "item_164_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こわれたたんじゅう[n]壊れてしまった短銃[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_165_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "壊れた銃",
+  "en": ""
+ },
+ {
+  "id": "item_165_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こわれたじゅう[n]壊れてしまった銃[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_166_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "壊れた長銃",
+  "en": ""
+ },
+ {
+  "id": "item_166_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こわれたちょうじゅう[n]壊れてしまった長銃[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_167_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "小鍋のふた",
+  "en": ""
+ },
+ {
+  "id": "item_167_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こなべのふた[n]一般家庭にも[n]ありそうな鍋のふた",
+  "en": ""
+ },
+ {
+  "id": "item_168_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "壊れた盾",
+  "en": ""
+ },
+ {
+  "id": "item_168_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こわれたたて[n]壊れてしまった盾[n]あまり価値はない",
+  "en": ""
+ },
+ {
+  "id": "item_169_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鉄くず",
+  "en": ""
+ },
+ {
+  "id": "item_169_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "てつくず[n]とても小さい鉄の破片[n]",
+  "en": ""
+ },
+ {
+  "id": "item_170_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鉄",
+  "en": ""
+ },
+ {
+  "id": "item_170_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "てつ[n]ある程度の大きさの鉄[n]",
+  "en": ""
+ },
+ {
+  "id": "item_171_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "玉鋼",
+  "en": ""
+ },
+ {
+  "id": "item_171_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たまはがね[n]とても固い鉄[n]",
+  "en": ""
+ },
+ {
+  "id": "item_172_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "木くず",
+  "en": ""
+ },
+ {
+  "id": "item_172_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きくず[n]とても小さい木の破片[n]",
+  "en": ""
+ },
+ {
+  "id": "item_173_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "木片",
+  "en": ""
+ },
+ {
+  "id": "item_173_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "もくへん[n]ある程度の大きさを[n]持つ木の破片",
+  "en": ""
+ },
+ {
+  "id": "item_174_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "朴の木",
+  "en": ""
+ },
+ {
+  "id": "item_174_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ほおのき[n]とても固い木の破片[n]",
+  "en": ""
+ },
+ {
+  "id": "item_175_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雑草",
+  "en": ""
+ },
+ {
+  "id": "item_175_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ざっそう[n]その辺にも[n]生えていそうな草",
+  "en": ""
+ },
+ {
+  "id": "item_176_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "樹木子の枝",
+  "en": ""
+ },
+ {
+  "id": "item_176_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅぼっこのえだ[n]みずみずしい[n]樹木子の枝",
+  "en": ""
+ },
+ {
+  "id": "item_177_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "樹木子の葉",
+  "en": ""
+ },
+ {
+  "id": "item_177_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅぼっこのは[n]みずみずしい[n]樹木子の葉",
+  "en": ""
+ },
+ {
+  "id": "item_178_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "木魚の鱗",
+  "en": ""
+ },
+ {
+  "id": "item_178_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "もくぎょのうろこ[n]異様な輝きを出す[n]木魚達磨の鱗",
+  "en": ""
+ },
+ {
+  "id": "item_179_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "樹林子の尾葉",
+  "en": ""
+ },
+ {
+  "id": "item_179_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゅりんこのおば[n]樹林子の特定の枝に[n]生えている葉",
+  "en": ""
+ },
+ {
+  "id": "item_180_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鬼火の残り火",
+  "en": ""
+ },
+ {
+  "id": "item_180_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おにびののこりび[n]不思議と熱くない[n]鬼火の残り火",
+  "en": ""
+ },
+ {
+  "id": "item_181_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "狂鬼の爪",
+  "en": ""
+ },
+ {
+  "id": "item_181_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きょうきのつめ[n]恨みのこもった[n]狂った鬼の爪",
+  "en": ""
+ },
+ {
+  "id": "item_182_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "狂鬼の角",
+  "en": ""
+ },
+ {
+  "id": "item_182_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きょうきのつの[n]恨みのこもった[n]狂った鬼の角",
+  "en": ""
+ },
+ {
+  "id": "item_183_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "狐火の残り火",
+  "en": ""
+ },
+ {
+  "id": "item_183_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きつねびののこりび[n]ほんのりと温かい[n]狐火の残り火",
+  "en": ""
+ },
+ {
+  "id": "item_184_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "剛鬼の角",
+  "en": ""
+ },
+ {
+  "id": "item_184_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ごうきのつの[n]恨みのこもった[n]剛き鬼の角",
+  "en": ""
+ },
+ {
+  "id": "item_185_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "一つ目の皮",
+  "en": ""
+ },
+ {
+  "id": "item_185_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひとつめのかわ[n]強い妖力を持った[n]妖怪の皮",
+  "en": ""
+ },
+ {
+  "id": "item_186_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "一つ目の爪",
+  "en": ""
+ },
+ {
+  "id": "item_186_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひとつめのつめ[n]強い妖力を持った[n]妖怪の爪",
+  "en": ""
+ },
+ {
+  "id": "item_187_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "一つ目の骨",
+  "en": ""
+ },
+ {
+  "id": "item_187_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひとつめのほね[n]強い妖力を持った[n]妖怪の骨",
+  "en": ""
+ },
+ {
+  "id": "item_188_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "一つ目の目",
+  "en": ""
+ },
+ {
+  "id": "item_188_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひとつめのめ[n]強い妖力を持った[n]妖怪の目",
+  "en": ""
+ },
+ {
+  "id": "item_189_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "一つ目の腕",
+  "en": ""
+ },
+ {
+  "id": "item_189_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひとつめのうで[n]強い妖力を持った[n]妖怪の腕",
+  "en": ""
+ },
+ {
+  "id": "item_190_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "べとべとした塊",
+  "en": ""
+ },
+ {
+  "id": "item_190_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "べとべとしたかたまり[n]腐った匂いのする[n]べとべとした塊",
+  "en": ""
+ },
+ {
+  "id": "item_191_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "破れた大傘",
+  "en": ""
+ },
+ {
+  "id": "item_191_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "やぶれたおおがさ[n]破れてしまっている[n]大きな傘",
+  "en": ""
+ },
+ {
+  "id": "item_192_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "豪華な大傘",
+  "en": ""
+ },
+ {
+  "id": "item_192_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ごうかなおおがさ[n]とても豪華な大きな傘[n]まだ使えそう",
+  "en": ""
+ },
+ {
+  "id": "item_193_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "彩色葉",
+  "en": ""
+ },
+ {
+  "id": "item_193_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "さいしょくは[n]とても色鮮やかな[n]樹林子の葉",
+  "en": ""
+ },
+ {
+  "id": "item_194_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "豪華な灰",
+  "en": ""
+ },
+ {
+  "id": "item_194_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ごうかなはい[n]価値がある物が燃えた[n]後に残った灰",
+  "en": ""
+ },
+ {
+  "id": "item_195_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "酒呑の酒",
+  "en": ""
+ },
+ {
+  "id": "item_195_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しゅてんのさけ[n]酒呑童子が飲んだと[n]いわれる酒",
+  "en": ""
+ },
+ {
+  "id": "item_196_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "きれいな箱",
+  "en": ""
+ },
+ {
+  "id": "item_196_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きれいなはこ[n]とてもきれいな箱[n]",
+  "en": ""
+ },
+ {
+  "id": "item_197_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銅",
+  "en": ""
+ },
+ {
+  "id": "item_197_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "どう[n]合成素材として[n]使われる金属",
+  "en": ""
+ },
+ {
+  "id": "item_198_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銀",
+  "en": ""
+ },
+ {
+  "id": "item_198_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぎん[n]合成素材として[n]使われる金属",
+  "en": ""
+ },
+ {
+  "id": "item_199_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "金",
+  "en": ""
+ },
+ {
+  "id": "item_199_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きん[n]合成素材として[n]使われる金属",
+  "en": ""
+ },
+ {
+  "id": "item_200_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "金剛石",
+  "en": ""
+ },
+ {
+  "id": "item_200_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こんごうせき[n]合成素材として[n]使われる金属っぽい石",
+  "en": ""
+ },
+ {
+  "id": "item_201_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "黒曜石",
+  "en": ""
+ },
+ {
+  "id": "item_201_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こくようせき[n]合成素材として[n]使われる金属っぽい石",
+  "en": ""
+ },
+ {
+  "id": "item_202_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "真珠",
+  "en": ""
+ },
+ {
+  "id": "item_202_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しんじゅ[n]光り輝いている真珠[n]",
+  "en": ""
+ },
+ {
+  "id": "item_203_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "黒真珠",
+  "en": ""
+ },
+ {
+  "id": "item_203_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "くろしんじゅ[n]黒光りする珍しい真珠[n]",
+  "en": ""
+ },
+ {
+  "id": "item_204_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "賢者の石",
+  "en": ""
+ },
+ {
+  "id": "item_204_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "けんじゃのいし[n]知識を与えるとされる[n]石",
+  "en": ""
+ },
+ {
+  "id": "item_205_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "魅惑の欠片",
+  "en": ""
+ },
+ {
+  "id": "item_205_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "みわくのかけら[n]持つ者に魅惑を[n]感じさせる欠片",
+  "en": ""
+ },
+ {
+  "id": "item_206_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雷鳴の欠片",
+  "en": ""
+ },
+ {
+  "id": "item_206_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "らいめいのかけら[n]持つ者に雷鳴を[n]感じさせる欠片",
+  "en": ""
+ },
+ {
+  "id": "item_207_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雪原の欠片",
+  "en": ""
+ },
+ {
+  "id": "item_207_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "せつげんのかけら[n]持つ者に雪原を[n]感じさせる欠片",
+  "en": ""
+ },
+ {
+  "id": "item_208_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "濃霧の欠片",
+  "en": ""
+ },
+ {
+  "id": "item_208_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "のうむのかけら[n]持つ者に濃霧を[n]感じさせる欠片",
+  "en": ""
+ },
+ {
+  "id": "item_209_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "光明の欠片",
+  "en": ""
+ },
+ {
+  "id": "item_209_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こうみょうのかけら[n]持つ者に光明を[n]感じさせる欠片",
+  "en": ""
+ },
+ {
+  "id": "item_210_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "暗闇の欠片",
+  "en": ""
+ },
+ {
+  "id": "item_210_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "くらやみのかけら[n]持つ者に暗闇を[n]感じさせる欠片",
+  "en": ""
+ },
+ {
+  "id": "item_211_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "夢幻の欠片",
+  "en": ""
+ },
+ {
+  "id": "item_211_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "むげんのかけら[n]持つ者に夢幻を[n]感じさせる欠片",
+  "en": ""
+ },
+ {
+  "id": "item_212_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "誠の心",
+  "en": ""
+ },
+ {
+  "id": "item_212_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "せいのこころ[n]武士道を示す心の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_213_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "義の心",
+  "en": ""
+ },
+ {
+  "id": "item_213_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぎのこころ[n]武士道を示す心の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_214_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "礼の心",
+  "en": ""
+ },
+ {
+  "id": "item_214_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "れいのこころ[n]武士道を示す心の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_215_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "忠の心",
+  "en": ""
+ },
+ {
+  "id": "item_215_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ちゅうのこころ[n]武士道を示す心の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_216_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "仁の心",
+  "en": ""
+ },
+ {
+  "id": "item_216_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じんのこころ[n]武士道を示す心の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_217_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "勇の心",
+  "en": ""
+ },
+ {
+  "id": "item_217_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ゆうのこころ[n]武士道を示す心の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_218_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "名の心",
+  "en": ""
+ },
+ {
+  "id": "item_218_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "めいのこころ[n]武士道を示す心の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_219_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "百獣の証",
+  "en": ""
+ },
+ {
+  "id": "item_219_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひゃくじゅうのあかし[n]百獣の王が[n]持っていたとされる証",
+  "en": ""
+ },
+ {
+  "id": "item_220_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武士の証",
+  "en": ""
+ },
+ {
+  "id": "item_220_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぶしのあかし[n]有名な武士が[n]持っていたとされる証",
+  "en": ""
+ },
+ {
+  "id": "item_221_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "覇王の証",
+  "en": ""
+ },
+ {
+  "id": "item_221_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "はおうのあかし[n]古の覇王が[n]持っていたとされる証",
+  "en": ""
+ },
+ {
+  "id": "item_222_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "嵐神の御魂",
+  "en": ""
+ },
+ {
+  "id": "item_222_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "らんじんのみたま[n]嵐神の力が[n]宿っている珠",
+  "en": ""
+ },
+ {
+  "id": "item_223_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "魔神の御魂",
+  "en": ""
+ },
+ {
+  "id": "item_223_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まじんのみたま[n]魔神の力が[n]宿っている珠",
+  "en": ""
+ },
+ {
+  "id": "item_224_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武神の御魂",
+  "en": ""
+ },
+ {
+  "id": "item_224_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぶじんのみたま[n]武神の力が[n]宿っている珠",
+  "en": ""
+ },
+ {
+  "id": "item_225_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "風神の御魂",
+  "en": ""
+ },
+ {
+  "id": "item_225_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふうじんのみたま[n]風神の力が[n]宿っている珠",
+  "en": ""
+ },
+ {
+  "id": "item_226_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雷神の御魂",
+  "en": ""
+ },
+ {
+  "id": "item_226_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "らいじんのみたま[n]雷神の力が[n]宿っている珠",
+  "en": ""
+ },
+ {
+  "id": "item_227_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "邪鬼払いの札",
+  "en": ""
+ },
+ {
+  "id": "item_227_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゃきはらいのふだ[n]鬼の力を払うとされる[n]お札",
+  "en": ""
+ },
+ {
+  "id": "item_228_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "朱雀の羽",
+  "en": ""
+ },
+ {
+  "id": "item_228_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "すざくのはね[n]聖獣朱雀の力が[n]宿った羽",
+  "en": ""
+ },
+ {
+  "id": "item_229_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "青龍の角",
+  "en": ""
+ },
+ {
+  "id": "item_229_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "せいりゅうのつの[n]聖獣青龍の力が[n]宿った角",
+  "en": ""
+ },
+ {
+  "id": "item_230_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "白虎の牙",
+  "en": ""
+ },
+ {
+  "id": "item_230_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "びゃっこのきば[n]聖獣白虎の力が[n]宿った牙",
+  "en": ""
+ },
+ {
+  "id": "item_231_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "玄武の甲羅",
+  "en": ""
+ },
+ {
+  "id": "item_231_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "げんぶのこうら[n]聖獣玄武の力が[n]宿った甲羅",
+  "en": ""
+ },
+ {
+  "id": "item_232_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "百目の白目",
+  "en": ""
+ },
+ {
+  "id": "item_232_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひゃくめのしろめ[n]百目の目の一つ[n]",
+  "en": ""
+ },
+ {
+  "id": "item_233_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "百目の白眼",
+  "en": ""
+ },
+ {
+  "id": "item_233_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ひゃくめのびゃくがん[n]百目の特別な力を[n]持つ目",
+  "en": ""
+ },
+ {
+  "id": "item_234_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "清姫の血",
+  "en": ""
+ },
+ {
+  "id": "item_234_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きよひめのち[n]清姫の妖力が[n]こもっている血",
+  "en": ""
+ },
+ {
+  "id": "item_235_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "滝夜叉姫の血",
+  "en": ""
+ },
+ {
+  "id": "item_235_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たきやしゃひめのち[n]滝夜叉姫の妖力が[n]こもっている血",
+  "en": ""
+ },
+ {
+  "id": "item_236_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_236_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_237_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "古びた生地",
+  "en": ""
+ },
+ {
+  "id": "item_237_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふるびたきじ[n]年代物の生地[n]とても汚い",
+  "en": ""
+ },
+ {
+  "id": "item_238_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "古びた紐",
+  "en": ""
+ },
+ {
+  "id": "item_238_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふるびたひも[n]年代物の紐[n]とても汚い",
+  "en": ""
+ },
+ {
+  "id": "item_239_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "古風な袴",
+  "en": ""
+ },
+ {
+  "id": "item_239_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こふうなはかま[n]有名人が使っていた袴[n]とそっくりな袴",
+  "en": ""
+ },
+ {
+  "id": "item_240_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "伝説のお面",
+  "en": ""
+ },
+ {
+  "id": "item_240_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "でんせつのおめん[n]売ると少しだけど[n]お金になりそう",
+  "en": ""
+ },
+ {
+  "id": "item_241_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "宝の地図",
+  "en": ""
+ },
+ {
+  "id": "item_241_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "たからのちず[n]売るとそこそこの[n]お金になりそう",
+  "en": ""
+ },
+ {
+  "id": "item_242_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "お年玉",
+  "en": ""
+ },
+ {
+  "id": "item_242_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おとしだま[n]売るとそれなりの[n]お金になりそう",
+  "en": ""
+ },
+ {
+  "id": "item_243_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "埋蔵金",
+  "en": ""
+ },
+ {
+  "id": "item_243_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まいぞうきん[n]売るとかなりの[n]お金になりそう",
+  "en": ""
+ },
+ {
+  "id": "item_244_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "かすてぃら",
+  "en": ""
+ },
+ {
+  "id": "item_244_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かすてぃら[n]ポルトガルから[n]伝わった南蛮菓子",
+  "en": ""
+ },
+ {
+  "id": "item_245_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "スキヤキ鍋",
+  "en": ""
+ },
+ {
+  "id": "item_245_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "すきやきなべ[n]異国の料理の[n]スキヤキ用の鍋",
+  "en": ""
+ },
+ {
+  "id": "item_246_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ジャーキー",
+  "en": ""
+ },
+ {
+  "id": "item_246_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "じゃーきー[n]犬がまっしぐらな[n]食べ物",
+  "en": ""
+ },
+ {
+  "id": "item_247_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "活貝臭",
+  "en": ""
+ },
+ {
+  "id": "item_247_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かつかいしゅう[n]良いかどうかは[n]微妙な貝の匂い袋",
+  "en": ""
+ },
+ {
+  "id": "item_248_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "低糖かすてぃら",
+  "en": ""
+ },
+ {
+  "id": "item_248_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ていとうかすてぃら[n]女の子に人気の[n]甘くておいしいお菓子",
+  "en": ""
+ },
+ {
+  "id": "item_249_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "桂ママの写真",
+  "en": ""
+ },
+ {
+  "id": "item_249_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かつらままのしゃしん[n]桂ママの昔の写真[n]どんな写真かはヒミツ",
+  "en": ""
+ },
+ {
+  "id": "item_250_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "力の守り",
+  "en": ""
+ },
+ {
+  "id": "item_250_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ちからのまもり[n]少しだけ力が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_251_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "剛力の守り",
+  "en": ""
+ },
+ {
+  "id": "item_251_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ごうりきのまもり[n]力が上がるお守り[n]",
+  "en": ""
+ },
+ {
+  "id": "item_252_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "知の守り",
+  "en": ""
+ },
+ {
+  "id": "item_252_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ちのまもり[n]少しだけ知恵が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_253_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "賢者の守り",
+  "en": ""
+ },
+ {
+  "id": "item_253_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "けんじゃのまもり[n]知恵が上がるお守り[n]",
+  "en": ""
+ },
+ {
+  "id": "item_254_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "速の守り",
+  "en": ""
+ },
+ {
+  "id": "item_254_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "そくのまもり[n]少しだけ素早さが[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_255_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "快速の守り",
+  "en": ""
+ },
+ {
+  "id": "item_255_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かいそくのまもり[n]素早さが上がるお守り[n]",
+  "en": ""
+ },
+ {
+  "id": "item_256_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "運の守り",
+  "en": ""
+ },
+ {
+  "id": "item_256_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "うんのまもり[n]少しだけ運が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_257_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "幸運の守り",
+  "en": ""
+ },
+ {
+  "id": "item_257_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こううんのまもり[n]運が上がるお守り[n]",
+  "en": ""
+ },
+ {
+  "id": "item_258_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "無の守り",
+  "en": ""
+ },
+ {
+  "id": "item_258_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "むのまもり[n]少しだけ力と知恵と[n]素早さが上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_259_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "攻適守",
+  "en": ""
+ },
+ {
+  "id": "item_259_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こうてきしゅ[n]力と知恵が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_260_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "走攻守",
+  "en": ""
+ },
+ {
+  "id": "item_260_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "そうこうしゅ[n]力と素早さが[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_261_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "運転守",
+  "en": ""
+ },
+ {
+  "id": "item_261_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "うんてんしゅ[n]力と運が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_262_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "走舵守",
+  "en": ""
+ },
+ {
+  "id": "item_262_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "そうだしゅ[n]知恵と素早さが[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_263_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鎧来守",
+  "en": ""
+ },
+ {
+  "id": "item_263_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "がいらいしゅ[n]知恵と運が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_264_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "遊撃守",
+  "en": ""
+ },
+ {
+  "id": "item_264_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ゆうげきしゅ[n]素早さと運が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_265_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "素撃守",
+  "en": ""
+ },
+ {
+  "id": "item_265_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "そげきしゅ[n]力と知恵と素早さが[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_266_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "容命守",
+  "en": ""
+ },
+ {
+  "id": "item_266_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ようめいしゅ[n]知恵と素早さと運が[n]上がるお守り",
+  "en": ""
+ },
+ {
+  "id": "item_267_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "花魁道中着",
+  "en": ""
+ },
+ {
+  "id": "item_267_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おいらんどうちゅうぎ[n]花魁が着る[n]きれいな着物",
+  "en": ""
+ },
+ {
+  "id": "item_268_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "金平糖",
+  "en": ""
+ },
+ {
+  "id": "item_268_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こんぺいとう[n]星の形をした[n]甘いお菓子",
+  "en": ""
+ },
+ {
+  "id": "item_269_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雑誌バクマツ",
+  "en": ""
+ },
+ {
+  "id": "item_269_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ざっしばくまつ[n]巷で話題の人気雑誌",
+  "en": ""
+ },
+ {
+  "id": "item_270_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "恋のあらい",
+  "en": ""
+ },
+ {
+  "id": "item_270_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "こいのあらい[n]食べた人をとりこに[n]するという鯉料理",
+  "en": ""
+ },
+ {
+  "id": "item_271_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "千葉の皆伝書",
+  "en": ""
+ },
+ {
+  "id": "item_271_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かいでんしょ[n]裏に「りょーま」と[n]書いてある皆伝書",
+  "en": ""
+ },
+ {
+  "id": "item_272_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "合格お守り",
+  "en": ""
+ },
+ {
+  "id": "item_272_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ごうかくおまもり[n]願いがかなうと[n]言われているお守り",
+  "en": ""
+ },
+ {
+  "id": "item_273_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "薬草",
+  "en": ""
+ },
+ {
+  "id": "item_273_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "やくそう[n]体力を少しだけ回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_274_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "回復薬",
+  "en": ""
+ },
+ {
+  "id": "item_274_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かいふくやく[n]体力をそこそこ回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_275_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "特効薬",
+  "en": ""
+ },
+ {
+  "id": "item_275_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "とっこうやく[n]体力をかなり回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_276_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "牛鍋",
+  "en": ""
+ },
+ {
+  "id": "item_276_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぎゅうなべ[n]体力をいっぱい回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_277_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "おにぎり",
+  "en": ""
+ },
+ {
+  "id": "item_277_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おにぎり　[n]技を少しだけ回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_278_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "贅沢おにぎり",
+  "en": ""
+ },
+ {
+  "id": "item_278_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ぜいたくおにぎり[n]技をかなり回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_279_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "杏仁くずもち",
+  "en": ""
+ },
+ {
+  "id": "item_279_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "あんにんくずもち[n]体力と技をそこそこ[n]回復する道具",
+  "en": ""
+ },
+ {
+  "id": "item_280_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "新鮮グミ",
+  "en": ""
+ },
+ {
+  "id": "item_280_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "しんせんぐみ[n]体力と技をかなり[n]回復する道具",
+  "en": ""
+ },
+ {
+  "id": "item_281_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒消し薬",
+  "en": ""
+ },
+ {
+  "id": "item_281_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "どくけしやく[n]毒状態から回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_282_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "気付け薬",
+  "en": ""
+ },
+ {
+  "id": "item_282_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "きつけやく[n]混乱状態から回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_283_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "解技の薬",
+  "en": ""
+ },
+ {
+  "id": "item_283_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かいぎのくすり[n]技封じ状態から回復[n]する道具",
+  "en": ""
+ },
+ {
+  "id": "item_284_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒の粉",
+  "en": ""
+ },
+ {
+  "id": "item_284_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "どくのこな[n]毒状態にする道具[n]",
+  "en": ""
+ },
+ {
+  "id": "item_285_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "麻酔の粉",
+  "en": ""
+ },
+ {
+  "id": "item_285_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ますいのこな[n]睡眠状態にする道具[n]",
+  "en": ""
+ },
+ {
+  "id": "item_286_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "封技の粉",
+  "en": ""
+ },
+ {
+  "id": "item_286_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ふうぎのこな[n]技封じ状態にする道具[n]",
+  "en": ""
+ },
+ {
+  "id": "item_287_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_287_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_288_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_288_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_289_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_289_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_290_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_290_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_291_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_291_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_292_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_292_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_293_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_293_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_294_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "お水のバラ道",
+  "en": ""
+ },
+ {
+  "id": "item_294_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "おみずのばらみち[n]接客の極意が[n]書いてある本",
+  "en": ""
+ },
+ {
+  "id": "item_295_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鴨南蛮",
+  "en": ""
+ },
+ {
+  "id": "item_295_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "かもなんばん[n]とてもおいしい鴨料理[n]鴨が苦手な人にも好評",
+  "en": ""
+ },
+ {
+  "id": "item_296_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "薬草巻物",
+  "en": ""
+ },
+ {
+  "id": "item_296_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]薬草の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_297_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "回復薬巻物",
+  "en": ""
+ },
+ {
+  "id": "item_297_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]回復薬の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_298_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "特効薬巻物",
+  "en": ""
+ },
+ {
+  "id": "item_298_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]特効薬の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_299_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "贅沢おにぎり巻物",
+  "en": ""
+ },
+ {
+  "id": "item_299_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]贅沢おにぎりの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_300_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "短剣巻物",
+  "en": ""
+ },
+ {
+  "id": "item_300_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]短剣の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_301_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雑刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_301_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]雑刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_302_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雑刀・稟巻物",
+  "en": ""
+ },
+ {
+  "id": "item_302_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]雑刀・稟の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_303_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒切巻物",
+  "en": ""
+ },
+ {
+  "id": "item_303_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]毒切の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_304_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒切・腐襲巻物",
+  "en": ""
+ },
+ {
+  "id": "item_304_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]毒切・腐襲の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_305_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "風切巻物",
+  "en": ""
+ },
+ {
+  "id": "item_305_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]風切の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_306_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "初裂風切巻物",
+  "en": ""
+ },
+ {
+  "id": "item_306_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]初裂風切の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_307_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "日本刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_307_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]日本刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_308_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "虎鉄巻物",
+  "en": ""
+ },
+ {
+  "id": "item_308_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]虎鉄の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_309_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "虎鉄・張巻物",
+  "en": ""
+ },
+ {
+  "id": "item_309_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]虎鉄・張の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_310_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "畏奇刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_310_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]畏奇刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_311_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "畏奇刀・剛巻物",
+  "en": ""
+ },
+ {
+  "id": "item_311_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]畏奇刀・剛の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_312_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "酔華割巻物",
+  "en": ""
+ },
+ {
+  "id": "item_312_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]酔華割の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_313_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "魁酎伝刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_313_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]魁酎伝刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_314_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "羽侍刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_314_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]羽侍刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_315_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "羽侍刀・封巻物",
+  "en": ""
+ },
+ {
+  "id": "item_315_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]羽侍刀・封の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_316_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_316_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]武刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_317_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武刀・覇巻物",
+  "en": ""
+ },
+ {
+  "id": "item_317_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]武刀・覇の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_318_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "砲伏絶刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_318_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]砲伏絶刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_319_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "刀・大無双巻物",
+  "en": ""
+ },
+ {
+  "id": "item_319_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]刀・大無双の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_320_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "悪戦苦刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_320_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]悪戦苦刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_321_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "力戦奮刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_321_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]力戦奮刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_322_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "妖異拾刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_322_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]妖異拾刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_323_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "怪刀乱魔巻物",
+  "en": ""
+ },
+ {
+  "id": "item_323_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]怪刀乱魔の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_324_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "善神観刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_324_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]善神観刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_325_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐本裂刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_325_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]弐本裂刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_326_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "禍鱗刀巻物",
+  "en": ""
+ },
+ {
+  "id": "item_326_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]禍鱗刀の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_327_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "刀魔巻物",
+  "en": ""
+ },
+ {
+  "id": "item_327_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]刀魔の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_328_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "聖神刀逸巻物",
+  "en": ""
+ },
+ {
+  "id": "item_328_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]聖神刀逸の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_329_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "智鎧宝剣巻物",
+  "en": ""
+ },
+ {
+  "id": "item_329_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]智鎧宝剣の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_330_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "廃犯薙剣巻物",
+  "en": ""
+ },
+ {
+  "id": "item_330_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]廃犯薙剣の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_331_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "彩蝕剣・毘巻物",
+  "en": ""
+ },
+ {
+  "id": "item_331_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]彩蝕剣・毘の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_332_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "真剣・翔武巻物",
+  "en": ""
+ },
+ {
+  "id": "item_332_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]真剣・翔武の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_333_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "雷切巻物",
+  "en": ""
+ },
+ {
+  "id": "item_333_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]雷切の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_334_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "今剣巻物",
+  "en": ""
+ },
+ {
+  "id": "item_334_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]今剣の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_335_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "布都御魂剣巻物",
+  "en": ""
+ },
+ {
+  "id": "item_335_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]布都御魂剣の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_336_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鬼夜秘命巻物",
+  "en": ""
+ },
+ {
+  "id": "item_336_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]鬼夜秘命の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_337_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_337_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_338_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "転先杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_338_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]転先杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_339_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "亜下杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_339_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]亜下杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_340_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "日杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_340_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]日杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_341_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "日杖・鎖反磁巻物",
+  "en": ""
+ },
+ {
+  "id": "item_341_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]日杖・鎖反磁の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_342_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "頑杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_342_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]頑杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_343_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大頑杖・呪巻物",
+  "en": ""
+ },
+ {
+  "id": "item_343_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]大頑杖・呪の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_344_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "呂杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_344_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]呂杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_345_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "呂杖・酎遮巻物",
+  "en": ""
+ },
+ {
+  "id": "item_345_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]呂杖・酎遮の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_346_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "獅杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_346_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]獅杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_347_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "獅杖・命麗巻物",
+  "en": ""
+ },
+ {
+  "id": "item_347_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]獅杖・命麗の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_348_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "尾命変杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_348_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]尾命変杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_349_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "異哭杖・猪巻物",
+  "en": ""
+ },
+ {
+  "id": "item_349_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]異哭杖・猪の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_350_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "壱哭壱杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_350_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]壱哭壱杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_351_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "初凝武杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_351_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]初凝武杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_352_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "士気棒巻物",
+  "en": ""
+ },
+ {
+  "id": "item_352_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]士気棒の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_353_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "棒邪紅巻物",
+  "en": ""
+ },
+ {
+  "id": "item_353_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]棒邪紅の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_354_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "棒邪紅・無神巻物",
+  "en": ""
+ },
+ {
+  "id": "item_354_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]棒邪紅・無神の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_355_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "新棒巻物",
+  "en": ""
+ },
+ {
+  "id": "item_355_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]新棒の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_356_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "新棒・珠嵐巻物",
+  "en": ""
+ },
+ {
+  "id": "item_356_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]新棒・珠嵐の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_357_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "尊棒巻物",
+  "en": ""
+ },
+ {
+  "id": "item_357_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]尊棒の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_358_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "尊棒・奇鬼巻物",
+  "en": ""
+ },
+ {
+  "id": "item_358_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]尊棒・奇鬼の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_359_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "泥蛇棒巻物",
+  "en": ""
+ },
+ {
+  "id": "item_359_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]泥蛇棒の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_360_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "悔神棒巻物",
+  "en": ""
+ },
+ {
+  "id": "item_360_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]悔神棒の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_361_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "悔神棒・蛮罪巻物",
+  "en": ""
+ },
+ {
+  "id": "item_361_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]悔神棒・蛮罪の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_362_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "姫侍杖巻物",
+  "en": ""
+ },
+ {
+  "id": "item_362_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]姫侍杖の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_363_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "短銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_363_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]短銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_364_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "優銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_364_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]優銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_365_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "優銃・不断巻物",
+  "en": ""
+ },
+ {
+  "id": "item_365_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]優銃・不断の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_366_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鋼銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_366_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]鋼銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_367_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鋼銃武致巻物",
+  "en": ""
+ },
+ {
+  "id": "item_367_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]鋼銃武致の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_368_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_368_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_369_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "風覆銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_369_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]風覆銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_370_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "命霊風覆銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_370_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]命霊風覆銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_371_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃覇巻物",
+  "en": ""
+ },
+ {
+  "id": "item_371_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]銃覇の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_372_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃覇・鼓巻物",
+  "en": ""
+ },
+ {
+  "id": "item_372_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]銃覇・鼓の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_373_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "散銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_373_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]散銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_374_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "散銃・緑刑巻物",
+  "en": ""
+ },
+ {
+  "id": "item_374_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]散銃・緑刑の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_375_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_375_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]弐銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_376_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐銃・神角巻物",
+  "en": ""
+ },
+ {
+  "id": "item_376_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]弐銃・神角の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_377_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃王武神巻物",
+  "en": ""
+ },
+ {
+  "id": "item_377_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]銃王武神の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_378_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "銃神雷牙巻物",
+  "en": ""
+ },
+ {
+  "id": "item_378_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]銃神雷牙の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_379_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "長銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_379_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]長銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_380_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "長銃・技牙巻物",
+  "en": ""
+ },
+ {
+  "id": "item_380_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]長銃・技牙の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_381_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "霞銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_381_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]霞銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_382_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "武霞銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_382_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]武霞銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_383_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "燃銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_383_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]燃銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_384_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "念殻燃銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_384_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]念殻燃銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_385_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "百銃巻物",
+  "en": ""
+ },
+ {
+  "id": "item_385_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]百銃の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_386_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_386_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_387_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "毒の弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_387_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]毒の弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_388_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "眠りの弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_388_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]眠りの弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_389_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "封技の弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_389_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]封技の弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_390_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_390_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]大弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_391_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大弾・燕巻物",
+  "en": ""
+ },
+ {
+  "id": "item_391_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]大弾・燕の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_392_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "逸致弾・血巻物",
+  "en": ""
+ },
+ {
+  "id": "item_392_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]逸致弾・血の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_393_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "一投猟弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_393_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]一投猟弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_394_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐本獣弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_394_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]弐本獣弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_395_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "弐本王弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_395_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]弐本王弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_396_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "厳護道弾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_396_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]厳護道弾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_397_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "小盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_397_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]小盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_398_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "月盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_398_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]月盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_399_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "月盾・重智巻物",
+  "en": ""
+ },
+ {
+  "id": "item_399_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]月盾・重智の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_400_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "金盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_400_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]金盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_401_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "狂金盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_401_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]狂金盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_402_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_402_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_403_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鬼盾与志巻物",
+  "en": ""
+ },
+ {
+  "id": "item_403_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]鬼盾与志の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_404_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "新鮮捕盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_404_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]新鮮捕盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_405_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "大盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_405_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]大盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_406_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾・魔奇巻物",
+  "en": ""
+ },
+ {
+  "id": "item_406_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]盾・魔奇の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_407_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾・芽鐘巻物",
+  "en": ""
+ },
+ {
+  "id": "item_407_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]盾・芽鐘の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_408_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾・雅宗巻物",
+  "en": ""
+ },
+ {
+  "id": "item_408_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]盾・雅宗の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_409_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "散怪盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_409_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]散怪盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_410_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "護界盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_410_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]護界盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_411_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "百戒盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_411_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]百戒盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_412_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "盾無の盾巻物",
+  "en": ""
+ },
+ {
+  "id": "item_412_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]盾無の盾の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_413_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "浄玻璃鏡巻物",
+  "en": ""
+ },
+ {
+  "id": "item_413_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]浄玻璃鏡の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_414_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "八咫鏡巻物",
+  "en": ""
+ },
+ {
+  "id": "item_414_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]八咫鏡の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_415_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "力の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_415_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]力の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_416_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "剛力の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_416_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]剛力の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_417_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "知の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_417_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]知の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_418_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "賢者の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_418_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]賢者の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_419_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "速の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_419_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]速の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_420_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "快速の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_420_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]快速の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_421_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "運の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_421_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]運の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_422_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "幸運の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_422_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]幸運の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_423_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "無の守り巻物",
+  "en": ""
+ },
+ {
+  "id": "item_423_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]無の守りの[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_424_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "攻適守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_424_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]攻適守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_425_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "走攻守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_425_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]走攻守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_426_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "運転守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_426_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]運転守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_427_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "走舵守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_427_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]走舵守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_428_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鎧来守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_428_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]鎧来守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_429_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "遊撃守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_429_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]遊撃守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_430_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "素撃守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_430_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]素撃守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_431_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "容命守巻物",
+  "en": ""
+ },
+ {
+  "id": "item_431_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]容命守の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_432_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "鉄巻物",
+  "en": ""
+ },
+ {
+  "id": "item_432_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]鉄の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_433_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "玉鋼巻物",
+  "en": ""
+ },
+ {
+  "id": "item_433_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]玉鋼の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_434_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "木片巻物",
+  "en": ""
+ },
+ {
+  "id": "item_434_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]木片の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_435_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "朴の木巻物",
+  "en": ""
+ },
+ {
+  "id": "item_435_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]朴の木の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_436_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "朱雀の羽巻物",
+  "en": ""
+ },
+ {
+  "id": "item_436_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]朱雀の羽の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_437_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "青龍の角巻物",
+  "en": ""
+ },
+ {
+  "id": "item_437_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]青龍の角の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_438_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "白虎の牙巻物",
+  "en": ""
+ },
+ {
+  "id": "item_438_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]白虎の牙の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_439_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "玄武の甲羅巻物",
+  "en": ""
+ },
+ {
+  "id": "item_439_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]玄武の甲羅の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_440_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "古風な袴巻物",
+  "en": ""
+ },
+ {
+  "id": "item_440_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "まきもの[n]古風な袴の[n]作り方が書いてある",
+  "en": ""
+ },
+ {
+  "id": "item_441_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_441_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_442_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_442_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_443_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_443_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_444_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_444_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ },
+ {
+  "id": "item_445_name",
+  "box": "item_name",
+  "size": 16,
+  "jp": "ダミー",
+  "en": ""
+ },
+ {
+  "id": "item_445_desc",
+  "box": "item_desc",
+  "size": 128,
+  "jp": "ダミー[n][n]",
+  "en": ""
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "help_000_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　一　依頼の受け方",
+  "en": ""
+ },
+ {
+  "id": "help_001_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　二　職業の違い",
+  "en": ""
+ },
+ {
+  "id": "help_002_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　三　ダンジョンとは",
+  "en": ""
+ },
+ {
+  "id": "help_003_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　四　基本操作",
+  "en": ""
+ },
+ {
+  "id": "help_004_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　五　遠距離攻撃",
+  "en": ""
+ },
+ {
+  "id": "help_005_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　六　足踏み",
+  "en": ""
+ },
+ {
+  "id": "help_006_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　七　冒険記録",
+  "en": ""
+ },
+ {
+  "id": "help_007_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　八　メニューウィンドウ",
+  "en": ""
+ },
+ {
+  "id": "help_008_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　九　道具",
+  "en": ""
+ },
+ {
+  "id": "help_009_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "　十　技",
+  "en": ""
+ },
+ {
+  "id": "help_010_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十一　合成",
+  "en": ""
+ },
+ {
+  "id": "help_011_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十二　協力プレイ",
+  "en": ""
+ },
+ {
+  "id": "help_012_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十三　よろず屋とは",
+  "en": ""
+ },
+ {
+  "id": "help_013_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十四　寄宿舎とは",
+  "en": ""
+ },
+ {
+  "id": "help_014_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十五　倉庫・宅配箱",
+  "en": ""
+ },
+ {
+  "id": "help_015_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十六　金庫",
+  "en": ""
+ },
+ {
+  "id": "help_016_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十七　プロフィール",
+  "en": ""
+ },
+ {
+  "id": "help_017_title",
+  "box": "help_title",
+  "size": 32,
+  "jp": "十八　状態",
+  "en": ""
+ }
+]
