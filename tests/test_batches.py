@@ -18,6 +18,11 @@ def test_english(script):
     assert batches.check_all(*script, True) == 0
 
 
+def test_polish_ticked():
+    """Every Minor of the translation reviews was fixed or waived before QA reads the text."""
+    assert "- [ ]" not in (ROOT / "docs/polish.md").read_text(encoding="utf-8")
+
+
 @pytest.mark.parametrize("id_, en, problem", [
     ("S0000_p05", "Then why not try the dojo?", "control codes"),  # its colour codes are gone
     ("eb_15a784", "Got money!", "printf"),

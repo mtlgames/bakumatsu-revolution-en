@@ -18,4 +18,5 @@ One line each: the skill file it belongs in, then the fact.
 - `references/graphics.md` §Edit and re-import: `gim.py encode` finds the nearest palette colour in pure Python (2.5 s a picture, 57 s a build); snapping the picture to the palette with numpy first took the build to 8 s.
 - `references/graphics.md` §Edit and re-import: `gim.py encode` builds a whole new palette when one pixel fits badly; anti-aliased edges trigger that. Pass `repalette=False` when the redraw uses the original's colours.
 - `references/graphics.md` §Survey: hook the game's sprite call and log source rectangles per scene; the EBOOT often holds the cut-outs as (u, v, w, h) tables, which can be rewritten so English gets wider cut-outs.
+- `references/pipeline.md` §Checks: a box group added during translation (recipe scrolls) broke the passed marker check, which nothing re-runs; re-run the marker tour's `--logs` pass after adding a group.
 - `references/translation.md`: message pieces that end in a space lose it in a TSV edited by hand (an editor or tool trims line ends); re-add them with a script and test the joined sentences.

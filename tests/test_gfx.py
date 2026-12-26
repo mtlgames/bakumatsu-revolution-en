@@ -25,6 +25,20 @@ def test_every_picture_is_english(game):
     assert gfx.check(game[0]) == []
 
 
+def test_part_redraws_are_seen(game):
+    path, entry, k = gfx.all_pictures(game[0])["info"][0]
+    old = gfx.to_image(gfx.read(game[0], path, entry), k)
+    new = Image.open(gfx.GFX / "info.png").convert("RGBA")
+    assert gfx.areas_check("info", old, new) == []
+    undone = new.copy()
+    x, y, w, h = gfx.AREAS["info"][1]
+    undone.paste(old.crop((x, y, x + w, y + h)), (x, y))
+    assert any("nothing redrawn" in p for p in gfx.areas_check("info", old, undone))
+    stray = new.copy()
+    stray.putpixel((120, 160), (255, 0, 255, 255))
+    assert any("outside" in p for p in gfx.areas_check("info", old, stray))
+
+
 def test_english_survives_the_palette(game):
     """What the game will show is what was drawn: no pixel jumps to a far colour in numbers anyone would see."""
     for name, homes in gfx.all_pictures(game[0]).items():

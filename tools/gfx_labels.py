@@ -123,7 +123,9 @@ def system_window(im):
     for r in range(119, 143):
         for c in range(43, 64):
             im.putpixel((c, r), old.getpixel((73 - c, r)))
-    write(im, (43, 120, 18, 22), "F", [(1.5, DARK, (0, 0)), (0, ((255, 222, 90, 255), (255, 170, 40, 255)), (0, 0))], size=15)
+    # "Floor" under the number (the HUD draws it at rows 122-138): the badge is widest in the middle, so it sits just below
+    write(im, (16, 139, 32, 13), "Floor", [(1.4, DARK, (0, 0)), (0, ((255, 222, 90, 255), (255, 170, 40, 255)), (0, 0))],
+          size=11.5, squeeze=0.85)
     return im
 
 
@@ -153,7 +155,8 @@ def info(im):
     label(im, (0, 64, 144, 48), "Quest\nComplete", [(2.2, (1, 1, 1, 255), (0, 0)),
                                                   (0, ((255, 232, 130, 255), (253, 160, 50, 255)), (0, 0))],
           size=21, spacing=-9)
-    label(im, (80, 224, 48, 32), "F", [(0, (255, 255, 255, 255), (0, 0))], size=27, align="l")
+    label(im, (80, 224, gfx.FLOOR_LABEL_W, 32), "Floor", [(0, (255, 255, 255, 255), (0, 0))], size=30, align="r",
+          squeeze=0.95)
     done = [(1.3, (255, 255, 255, 255), (0, 0)), (0, (10, 8, 8, 255), (0, 0))]
     fill_ellipse(im, (177, 3, 29, 21), (255, 152, 58, 255))
     write(im, (177, 2, 30, 22), "Done", done, size=12)

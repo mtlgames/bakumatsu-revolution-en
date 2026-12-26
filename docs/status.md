@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check next (phase 6, translate, done 2026-12-27). Last build: `build/bakumatsu_en.iso`, all
-  text and pictures in English, smoke passes.
+- **Phase:** 8. QA in the emulator next (phase 7 done 2026-12-27). Last build: `build/bakumatsu_en.iso`, all text and
+  pictures in English, smoke passes, marker check 0 problems.
 - **Done:** repo wired (phase 0). Recon (phase 1, `docs/re/`). Debug tool (phase 2, `docs/re/debug.md`): 134 scenes from
   cold boot. Identity build and extract (phases 3-4). Engine (phase 5, `docs/re/drawing.md`): proportional font, text of
   any length, 75 measured boxes (`docs/boxes.tsv`).
@@ -12,15 +12,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`work/review/r1`-`r9`: `review.py batches OUT since:r1,..,r9` finds no line that differs). After the harness's review
   of phase 6, all 6 story chapters were reviewed again on the final text and are `ok`: each chapter's report, text and
   verdict match (`work/qa/story/chapters`, `verdicts`; older rounds in `r1`-`r5`). `docs/polish.md` is fully ticked.
-- **Next:** phase 7. The build already inserts text and pictures and `tools/check.py` is green (lint, fits, graphics,
-  round trips). Missing: a `romdiff`-style test that only the intended files and EBOOT ranges change (compare with
-  `build.collect`), then set the phase's check. Also two Minors left from the review of phase 6:
-  - The HUD's floor badge and the result picture draw 階 as "F" (`tools/gfx_labels.py`, `system_window` and `info`); D4
-    wants "Floor", with room for the number (cut-out or placement may have to change). Check both on screen.
-  - `tools/gfx.py check` passes a picture that is only partly redrawn: list each picture's text areas and run the
-    equivalent of the skill's `rectcover.py --new` on them, exceptions with a reason.
-
-  Phase 8 follows: contact sheets of a new tour through `qa_gate.py`.
+  Insert, fit, check (phase 7): `tools/check.py` covers lint, fits, pictures (`gfx.AREAS`), round trips and what the
+  build may change (`tests/test_romdiff.py`: files, bytes in each, EBOOT words; a new code patch goes in its
+  `code_sites`). 階 now reads "Floor" on the floor card and the HUD (seen: floor card with 1 and a forced 28).
+- **Next:** phase 8. A new full tour, contact sheets through `qa_gate.py`, visual-QA verdicts by codex
+  (`review_agent.py`). `item_scroll` (recipe scrolls) is in no scene: put one in a bag or storage list and look.
 - **Seen on screen in phase 6:** full tours `work/qa/en2` and `en3` (133 scenes each, no failure); 56 of `en2`'s shots
   looked at (menus, shops, synthesis, profile, co-op lobby, dungeons, results, events). That was not the phase 8 review.
   The edits after `en3` (about 50 lines and their scrolls) had only small tours: 4 scenes, then 13 in `work/qa/en4`.

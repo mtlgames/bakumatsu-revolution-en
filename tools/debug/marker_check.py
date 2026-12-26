@@ -19,8 +19,9 @@ OUT = os.path.join(ROOT, "work", "qa", "marker")
 HERO = "あああ"
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 # groups no scene shows, measured with another text in the same place: a dash for the ailments, an empty room for the
-# room names. The keyboard is the console's own; enemy names are only part of dungeon messages.
-UNSEEN = {"ailment", "room_name", "keyboard", "enemy_name"}
+# room names. The keyboard is the console's own; enemy names are only part of dungeon messages. Recipe scrolls are
+# listed in the storage and bag columns like any item (their own group only has a wider budget), and no scene holds one.
+UNSEEN = {"ailment", "room_name", "keyboard", "enemy_name", "item_scroll"}
 
 
 def run(*cmd):

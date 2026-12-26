@@ -14,6 +14,7 @@ from PIL import Image
 
 import enc
 import gim
+import rectcover
 
 ROOT = Path(__file__).resolve().parents[1]
 GFX = ROOT / "gfx"
@@ -39,8 +40,29 @@ HINT_ORDER = ("Quit", "Back", "Page", "Show/Hide Window", "Fast-Forward", "Start
               "Synthesize")
 
 
+# The floor card (0x4C2A8) draws "1 階": the number right to left from x 221, then 階's cut-out from info.gim at x 253.
+# English reads "Floor 1": the label goes first, in a wider cut-out, and a number of two digits (36 px each) moves right
+# by one so that it doesn't run into the word. {instruction: (its number, ours)}
+FLOOR_NUMBER_X, FLOOR_LABEL_X, FLOOR_LABEL_W = 258, 184, 72
+FLOOR_CARD = {0x4C34C: (221, FLOOR_NUMBER_X), 0x4C38C: (253, FLOOR_LABEL_X), 0x4C39C: (48, FLOOR_LABEL_W)}
+FLOOR_DRAW_CALL, FLOOR_DRAW = 0x4C358, 0x3647C  # the number: $a2 = x, $t1 = the floor
+FLOOR_STUB = """
+    sltiu $t7, $t1, 10
+    bnez $t7, one
+    nop
+    addiu $a2, $a2, 36
+one:
+    j DRAW
+    nop
+"""
+
+
 def place_cutouts(elf):
     """Point the EBOOT (eboot.Eboot) at the English cut-outs."""
+    for site, (old, new) in FLOOR_CARD.items():
+        assert elf.word(site) & 0xFFFF == old, hex(site)
+        elf.put(site, elf.word(site) & 0xFFFF0000 | new)
+    elf.jal(FLOOR_DRAW_CALL, elf.asm(FLOOR_STUB, {"DRAW": FLOOR_DRAW}))
     for table, order, rects in ((HEADING_TABLE, tuple(HEADINGS), HEADINGS), (HINT_TABLE + 16 * FIRST_HINT, HINT_ORDER, HINTS)):
         for k, name in enumerate(order):
             for j, value in enumerate(rects.get(name, ())):
@@ -129,6 +151,50 @@ def originals():
     return {path.lstrip("/"): data for path, data in build.originals().items()}
 
 
+# Where each original picture has Japanese on it, (x, y, w, h), and where its English goes. A redraw changes something
+# in every area and nothing outside them, and no stroke of the Japanese runs past an area's edge.
+PLATE = [(0, 0, 128, 32)]  # a name plate is nothing but its name
+PLACE = [(160, 64, 96, 32), (0, 240, 256, 48)]  # dungeon tag, banner
+SIGNS = [(243, 63, 43, 90), (235, 18, 14, 37), (128, 82, 85, 26), (395, 201, 18, 46)]  # New Arrivals, Dango, shop, Pawn
+AREAS = {
+    "system_window": [(64, 80, 128, 32), (64, 112, 240, 32), (304, 112, 128, 32), (432, 112, 46, 32), (64, 144, 448, 32),  # headings
+                      (128, 16, 106, 16), (64, 32, 176, 16), (64, 48, 192, 16), (64, 64, 304, 16),  # button hints
+                      (192, 80, 144, 16), (192, 96, 192, 16),
+                      (200, 192, 30, 13), (209, 204, 21, 13),  # HP, SP
+                      (43, 119, 21, 24), (16, 139, 32, 13)],  # floor badge: 階, Floor
+    "charamake": [(64, 176, 144, 32), (208, 176, 96, 32), (304, 176, 144, 32), (352, 224, 80, 32), (400, 208, 48, 18),
+                  (13, 280, 38, 50), (75, 282, 44, 45), (137, 277, 46, 51), (208, 290, 34, 28)],  # stamps
+    "info": [(0, 64, 144, 48), (80, 224, FLOOR_LABEL_W, 32), (177, 2, 30, 22), (213, 2, 37, 26), (210, 227, 31, 22),
+             (163, 196, 43, 34)],  # Time
+    "number": [(144, 160, 16, 16)],
+    "title_menu": [(256, 178, 240, 30), (304, 208, 96, 32), (400, 208, 96, 32), (304, 240, 96, 32), (400, 240, 96, 32)],
+    "attention": [(20, 5, 440, 263)],
+    "bg": SIGNS, "title_shop": SIGNS,
+    "place_1": PLACE, "place_8": PLACE, "place_16": PLACE,
+} | {f"npcname_{n}": PLATE for n in PLATES}
+# (picture, area): why a stroke may cross its edge
+SPILLS = {}
+
+
+def areas_check(name, old, new):
+    """Problems of one redraw against the list above (old, new: the two pictures)."""
+    a, b = (np.asarray(x.convert("RGBA")).astype(int) for x in (old, new))
+    changed = (a != b).any(-1) & ((a[..., 3] > 0) | (b[..., 3] > 0))  # an invisible pixel may have any colour
+    inside, bad = np.zeros(changed.shape, bool), []
+    rows = [[tuple(p[:3]) if p[3] else (-999,) * 3 for p in row] for row in a.tolist()]
+    for x, y, w, h in AREAS[name]:
+        inside[y:y + h, x:x + w] = True
+        if not changed[y:y + h, x:x + w].any():
+            bad.append(f"{name}: nothing redrawn in {(x, y, w, h)}")
+        left, right, top, bottom, art = rectcover.spill(rows, (x, y, w, h), diff=40)
+        if (left or right or top or bottom) and not art and (name, (x, y, w, h)) not in SPILLS:
+            bad.append(f"{name}: text past {(x, y, w, h)}: left {left}, right {right}, top {top}, bottom {bottom}")
+    if (changed & ~inside).any():
+        ys, xs = np.nonzero(changed & ~inside)
+        bad.append(f"{name}: {len(xs)} pixels changed outside its areas, x {xs.min()}-{xs.max()}, y {ys.min()}-{ys.max()}")
+    return bad
+
+
 def export(files):
     out = ROOT / "work/gfx/orig"
     out.mkdir(parents=True, exist_ok=True)
@@ -153,8 +219,8 @@ def check(files):
         old, new = to_image(read(files, path, entry), k), Image.open(png).convert("RGBA")
         if new.size != old.size:
             bad.append(f"{name}: {new.size}, the game's is {old.size}")
-        elif new.tobytes() == old.tobytes():
-            bad.append(f"{name}: still the Japanese picture")
+        else:
+            bad += areas_check(name, old, new)
     survey = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8")
     rows = [r for r in survey.splitlines() if r.startswith("|") and re.search(r"\| *(redraw|keep|done)", r)]
     bad += [f"graphics.md still says redraw: {r[:60]}" for r in rows if re.search(r"\| *redraw", r)]

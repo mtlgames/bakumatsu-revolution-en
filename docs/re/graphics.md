@@ -38,5 +38,11 @@ Drawn with the font, not images (verified on the hero-creation screen): field la
   and `gfx.place_cutouts` writes them into the EBOOT. **Verified** in the code (0x36E04, 0x3938C) and on screen.
 - ウィンドウ非表示 (64, 32) and 外す (288, 96) are in the picture but in no table and no logged scene: unused. "Fast-Forward"
   took the first one's place; "Remove" is drawn.
+- **The floor card** (code at 0x4C2A8) draws the floor number right to left from x 221 (36 px a digit) and 階's
+  cut-out (80, 224, 48, 32 of `info.gim`) at x 253. English reads "Floor 1": `gfx.FLOOR_CARD` widens the cut-out to 72,
+  puts it first and moves the number to x 258; a stub at the number's draw call moves a two-digit floor 36 px right.
+  **Verified** on screen with floors 1 and 28 (forced). The HUD badge's "Floor" sits under the number, inside the badge.
+- `gfx.AREAS` lists where each original has Japanese: `gfx.py check` fails on an area left as it was, a pixel changed
+  outside them, or a stroke of the original running past one (`tools/rectcover.py`).
 - The boot notice's hexagon ground is an exact left-right mirror image and repeats every 240 px: hidden parts were
   copied from their twins.

@@ -26,5 +26,7 @@ D1-D9 are the owner's standing answers, given in the harness prompt on 2026-12-2
 - **Counters without an English word** (個, the を after a sum) are a single blank; 頁 in the page counter is erased.
 - **Weapon and shield puns** get a new English pun when the literal name carries none ("Fiefdom Come", "Blind Date").
 - **"White of the eye" pair:** `Hyakume's Eye White` / `Hyakume's White Eye` keep the 白目/白眼 mirror; "Sclera" loses it.
+- **階 (floor, phase 7):** the word in full (D4). The floor card reads "Floor 1" (the number and label swapped in the
+  program); the dungeon HUD has "Floor" under its two-digit number, inside the badge.
 - **Pictures:** brush lettering for headings, plates and signs, plain sans for button hints; the shop street's signs are
   English too (General Store, New Arrivals, Dango, Pawn). The logo stays Japanese (D5).
