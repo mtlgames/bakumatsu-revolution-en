@@ -1,0 +1,96 @@
+# Japanese left in the game on purpose, one "id reason" per string. batches.py lint fails on any other untranslated
+# string and on a line here that has no reason or no Japanese string; tests/test_readback.py finds no other Japanese in
+# the build. Addresses are EBOOT vaddrs. "No tour": no draw log of the 133-scene marker tour holds the string.
+
+# no relocation points at it: no code can reach it
+eb_14ec8c unreferenced: volume file error message
+eb_14eddc unreferenced: overrun message
+eb_150948 unreferenced: texture memory error message
+eb_1511a8 unreferenced: division by zero message
+eb_151cd8 unreferenced: "vibration" label of the phone original
+eb_152024 unreferenced: saving message
+eb_158924 unreferenced: network test counter
+eb_159358 unreferenced: student swap prompt
+eb_15937c unreferenced: student swap prompt
+eb_159484 unreferenced: "not made yet"
+eb_15bf28 unreferenced: copy of a file error message
+eb_15bf48 unreferenced: copy of a memory error message
+
+# passed only to 0x13649c, the debug console's printf: never on screen
+eb_150b8c debug console: wrong fade type
+eb_150c5c debug console: out of memory
+eb_15b97c debug console: out of memory
+eb_15bac4 debug console: out of memory
+eb_15bad8 debug console: out of memory
+eb_15bcf0 debug console: missing file
+eb_15bd10 debug console: out of memory
+eb_15bd6c debug console: missing file
+eb_15bd8c debug console: out of memory
+eb_15be1c debug console: missing file
+eb_15be3c debug console: out of memory
+eb_15be94 debug console: missing file
+eb_15beb4 debug console: out of memory
+eb_15bf9c debug console: out of memory
+
+# leftover screens and labels the game never shows
+eb_15032c network test screen (function 0x1d1dc, not a screen of the game); no tour
+eb_150358 network test screen (function 0x1d1dc); no tour
+eb_150374 network test screen (function 0x1d1dc); no tour
+eb_15baf8 developer screen "scrap box, pick a character" (function 0x96000); no tour
+eb_1525cc soft-key label of the phone original (function 0x4f4d8), which the PSP screen has no place for; no tour
+eb_1525d4 soft-key label of the phone original (function 0x4f4d8); no tour
+eb_1526bc dungeon record name (table 0x1982e8): the name on screen is a picture; no tour
+eb_1526d0 dungeon record name (table 0x1982e8); no tour
+eb_1526dc dungeon record name (table 0x1982e8); no tour
+eb_1526f0 dungeon record name (table 0x1982e8); no tour
+eb_152708 dungeon record name, copied into the record by function 0x53768; no tour
+
+# network module's state names (table at 0x208f68), for a debug display the game never draws; no tour
+eb_1589a8 network state name
+eb_1589bc network state name
+eb_1589e8 network state name
+eb_158a58 network state name
+eb_158a7c network state name
+eb_158aa4 network state name
+eb_158ac0 network state name
+eb_158adc network state name
+eb_158afc network state name
+eb_158b10 network state name
+eb_158b24 network state name
+eb_158b50 network state name
+eb_158b80 network state name
+eb_158b94 network state name
+eb_158bb0 network state name
+eb_158bdc network state name
+eb_158bf8 network state name
+eb_158c10 network state name
+eb_158c3c network state name
+eb_158c50 network state name
+eb_158c68 network state name
+eb_158c7c network state name
+eb_158c94 network state name
+eb_158ca8 network state name
+eb_158cc4 network state name
+eb_158cd8 network state name
+eb_158cf0 network state name
+eb_158d04 network state name
+eb_158d1c network state name
+eb_158d30 network state name
+eb_158d4c network state name
+eb_158d70 network state name
+
+# signs and number formats beside numbers, drawn in the game's own wide glyphs: nothing to translate
+eb_15037c two dashes for an empty value
+eb_151e48 percent sign
+eb_151eac plus sign
+eb_151f9c plus sign
+eb_15212c dot of the loading dots
+eb_152134 loading dots
+eb_15213c loading dots
+eb_152144 loading dots
+eb_152550 slash between two numbers
+eb_157eb8 name plus number
+eb_1593e8 empty date
+eb_159400 date
+eb_15945c colon
+eb_159bdc plus sign

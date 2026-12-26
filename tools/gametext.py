@@ -89,6 +89,7 @@ class Result:
     def __init__(self, sub):
         self.sub, self.entries, self.out, self.spans = sub, {}, {}, {}
         self.long, self.moved, self.split = [], {}, {}
+        self.writes = []  # (offset, original, new, writer) of every string written in the EBOOT
 
     def fit(self, raw, size):
         """raw, or the expansion code for it when it is longer than its field."""
@@ -278,6 +279,7 @@ def eboot(r, elf):
                 r.moved[off - EBOOT_BASE] = new
                 new = b""
             data[off:off + slot + 1] = new.ljust(slot + 1, b"\0")
+            r.writes.append((off, elf[off:off + slot + 1], new.ljust(slot + 1, b"\0"), f"eb_{off:06x}"))
         for suffix, sites in EBOOT_SPLIT.get(off, {}).items():
             own = r.text("eboot", f"eb_{off:06x}_{suffix}", jp, box, size=slot, refs=len(sites))
             if own != en:

@@ -60,7 +60,7 @@ profile_label	px	60	docs/boxes/profile_view.png	values start at a fixed x	1	1
 profile_comment	px	40	docs/boxes/profile_view.png	up to the comment's wooden board at x 106	1	1
 profile_usage	px	60	docs/boxes/profile_3.png	values start at a fixed x	1	1
 profile_record	px	220	docs/boxes/profile_2.png	the value follows directly	1	1
-profile_value	px	100	docs/boxes/profile_2.png	after profile_record	1	1
+profile_value	px	241	docs/boxes/profile_2.png	after its label (fit.PROFILE_ROWS checks each pair up to the panel's edge at x 432); digits alone take full 14 px cells	1	1
 friends_head	px	76	docs/boxes/friends.png	column titles	1	1
 friends_note	px	40	docs/boxes/friends.png	column title before the page number	1	1
 store_count	px	116	docs/boxes/store_deposit_items.png	the count follows, right-aligned	1	1

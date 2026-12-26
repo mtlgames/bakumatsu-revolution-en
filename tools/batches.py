@@ -115,8 +115,6 @@ def write_doc(path, doc):
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    if entry["box"] == "eboot_debug" or entry["id"][3:] in boxes.UNDRAWN.split() + KEPT_SYMBOLS:
-        return False  # the game never draws them, or they are punctuation the font draws as it is
     return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
 
 
@@ -135,9 +133,6 @@ def entry_key(entry):
 
 # Counters and particles English has no word for (個 twice, を after a sum): a blank
 BLANKED = ("eb_151dc0", "eb_159cec", "eb_1595e8")
-# － － as dashes, ％, ＋, ／, ：, "%s＋%d" and dates: signs beside numbers, in the game's own wide digits
-KEPT_SYMBOLS = ("15037c 151e48 151eac 151f9c 15212c 152134 15213c 152144 152550 157eb8 1593e8 159400 15945c "
-                "159bdc").split()
 _groups = None
 
 
@@ -269,6 +264,10 @@ def problems(entry, en, terms):
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
+    # a colour code acts on what follows it: the same codes in another order colour the wrong words
+    elif (order := [t for t in TOKEN.findall(jp) if t.startswith("@")]) != [t for t in TOKEN.findall(en)
+                                                                          if t.startswith("@")]:
+        out.append(f"colour codes out of order: JP {order}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
@@ -342,8 +341,8 @@ def split(size):
     index()  # reject ambiguous ids before writing any batches
     TL.mkdir(parents=True, exist_ok=True)
     (ROOT / "build").mkdir(exist_ok=True)
-    taken = {r[0] for p in existing() for r in read_tsv(p)}
-    n = max((int(p.stem[1:]) for p in existing()), default=0)
+    taken = {r[0] for p in existing() for r in read_tsv(p)} | set(kept_japanese())
+    n =max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
     for _, _, entries in docs():
         for e in entries:
@@ -432,14 +431,22 @@ def merge(new, overwrite):
     print(f"merged: {changed} entries changed")
 
 
+def kept_japanese():
+    """{id: reason} of script/keep_jp.txt: the strings that stay Japanese on purpose."""
+    path = SCRIPT / "keep_jp.txt"
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    rows = [line.split(None, 1) for line in lines if line.strip() and not line.startswith("#")]
+    return {r[0]: r[1] if len(r) > 1 else "" for r in rows}
+
+
 def check_all(entries, terms, strict):
     """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
     if strict:
-        path = SCRIPT / "keep_jp.txt"
-        rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
-        keep = {r[0] for r in rows if r and not r[0].startswith("#")}
-        bad += [f"keep_jp.txt: {r[0]}: no reason" for r in rows if len(r) == 1 and not r[0].startswith("#")]
+        keep = kept_japanese()
+        bad += [f"keep_jp.txt: {i}: no reason" for i, why in keep.items() if not why]
+        bad += [f"keep_jp.txt: {i}: no such string, or it has English now" for i in keep
+                if i not in entries or entries[i].get("en")]
         bad += [f"{i}: no English (if meant, add `{i} <reason>` to script/keep_jp.txt)" for i, e in entries.items()
                 if needs_english(e) and i not in keep and e["id"] not in keep]
     print(f"{len(entries)} entries, {len(bad)} problems")

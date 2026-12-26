@@ -126,6 +126,41 @@ def test_boxes():
         if row[0] in limits:
             assert (ROOT / row[3]).is_file(), row
     assert not fit.problems(rows, limits)
+    assert not fit.assembled(rows, limits)
+
+
+def test_numbers_are_wide():
+    """A string of digits and no letter keeps the game's full-cell glyphs, and takes its widest values."""
+    limits = fit.boxes()
+    line, = fit.lines_of("%d/%d (%d%)", "eb_159508")
+    assert line == "27/27 (100%)"
+    assert fit.width(line, "profile_value", limits) == 12 * 14
+
+
+def test_joined_texts_catch():
+    """A dungeon message or a profile row that is too long, though each piece fits."""
+    rows, limits = fit.strings(), fit.boxes()
+    for id_, message in (("eb_15a564_cured", "message {actor} 15a564_cured"), ("eb_1594e0", "eb_1594e0 + eb_1594d8")):
+        long = [(i, g, {**e, "en": "x" * 40} if i == id_ else e) for i, g, e in rows]
+        assert any(p.startswith(message) for p in fit.assembled(long, limits)), id_
+
+
+@needs_dump
+def test_hooks_are_guarded():
+    """A hook may not swallow a branch target, and a call is only retargeted from where it goes."""
+    files, elf = extract.originals()
+    patcher = eboot.Eboot(elf)
+    relocated = {site for site, _ in patcher.old_sites()}
+    for pc in range(0x1000, 0x10000, 4):
+        word = patcher.word(pc)
+        target = pc + 4 + (((word & 0xFFFF) ^ 0x8000) - 0x8000) * 4
+        if word >> 26 in (4, 5) and not {target - 4, target} & relocated and target - 4 != pc:
+            break
+    assert pc in patcher.entries(target)
+    with pytest.raises(AssertionError, match="is entered from"):
+        patcher.hook(target - 4, 0, (patcher.word(target - 4), patcher.word(target)))
+    with pytest.raises(AssertionError, match="does not call"):
+        patcher.jal(vwf.CONVERT_CALLS[0], 0, vwf.NEW_GLYPH)
 
 
 def test_boxes_catch():

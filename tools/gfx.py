@@ -38,6 +38,14 @@ HINTS = {"Quit": (128, 16, 30, 16), "Back": (160, 16, 33, 16), "Page": (194, 16,
 HINT_ORDER = ("Quit", "Back", "Page", "Show/Hide Window", "Fast-Forward", "Start Quest", "Cancel Recruiting", "Leave Room",
               "Menu", "OK", "Quantity", "Details", "Switch", "Lock/Unlock", "Edit", None, None, "Next", "Take One", "Sort",
               "Synthesize")
+# the two tables as the dump has them, row by row
+HEADINGS_WAS = ((64, 80, 48, 32), (112, 80, 80, 32), (320, 144, 80, 32), (112, 112, 64, 32), (176, 112, 48, 32),
+                (224, 112, 80, 32), (64, 144, 96, 32), (160, 144, 48, 32), (208, 144, 112, 32), (304, 112, 128, 32))
+HINTS_WAS = ((128, 16, 32, 16), (160, 16, 32, 16), (192, 16, 42, 16), (400, 144, 112, 16), (160, 32, 42, 16),
+             (64, 48, 80, 16), (144, 48, 80, 16), (64, 64, 80, 16), (144, 64, 48, 16), (192, 64, 32, 16),
+             (192, 80, 48, 16), (192, 96, 48, 16), (208, 32, 32, 16), (224, 64, 64, 16), (272, 80, 32, 16),
+             (32, 79, 16, 17), (48, 160, 16, 16), (256, 96, 32, 16), (288, 64, 80, 16), (224, 48, 32, 16),
+             (304, 80, 32, 16))
 
 
 # The floor card (0x4C2A8) draws "1 階": the number right to left from x 221, then 階's cut-out from info.gim at x 253.
@@ -61,12 +69,13 @@ def place_cutouts(elf):
     """Point the EBOOT (eboot.Eboot) at the English cut-outs."""
     for site, (old, new) in FLOOR_CARD.items():
         assert elf.word(site) & 0xFFFF == old, hex(site)
-        elf.put(site, elf.word(site) & 0xFFFF0000 | new)
-    elf.jal(FLOOR_DRAW_CALL, elf.asm(FLOOR_STUB, {"DRAW": FLOOR_DRAW}))
-    for table, order, rects in ((HEADING_TABLE, tuple(HEADINGS), HEADINGS), (HINT_TABLE + 16 * FIRST_HINT, HINT_ORDER, HINTS)):
+        elf.put(site, elf.word(site) & 0xFFFF0000 | new, "floor card")
+    elf.jal(FLOOR_DRAW_CALL, elf.asm(FLOOR_STUB, {"DRAW": FLOOR_DRAW}), FLOOR_DRAW)
+    for table, order, rects, was in ((HEADING_TABLE, tuple(HEADINGS), HEADINGS, HEADINGS_WAS),
+                                     (HINT_TABLE + 16 * FIRST_HINT, HINT_ORDER, HINTS, HINTS_WAS)):
         for k, name in enumerate(order):
             for j, value in enumerate(rects.get(name, ())):
-                elf.put(table + 16 * k + 4 * j, value)
+                elf.put(table + 16 * k + 4 * j, value, "cut-out table", was[k][j])
 
 
 def pictures():

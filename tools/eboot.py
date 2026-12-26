@@ -3,11 +3,12 @@
     elf = Eboot(plain_elf_bytes)
     at = elf.add(data)                   new bytes, returns their vaddr
     at = elf.asm(source, symbols)        new code (see asm)
-    elf.jal(site, target)                retarget an existing jal/j
-    elf.hook(site, target)               overwrite two instructions with "j target; nop"
+    elf.jal(site, target, was)           retarget an existing jal/j that goes to was
+    elf.hook(site, target, was)          overwrite the two instructions was with "j target; nop"
     elf.repoint({old: new})              every reference to the string at old now reads new
     elf.point(site, new)                 only the reference at this code site does
     blob = elf.build()
+    elf.writes + elf.header              every write into the original bytes: (offset, original, new, writer)
 
 Segment 0 grows by GROW bytes and segment 1 (.bss) moves up by as much: every pointer into it carries a relocation
 based on that segment, so the loader does the rest. Addresses are EBOOT vaddrs.
@@ -37,6 +38,7 @@ class Eboot:
         self.start = base + size  # vaddr of the new space
         self.new = bytearray()
         self.relocs = []  # (site vaddr, kind), all based on segment 0
+        self.writes, self.header = [], []
 
     # ---- reading and writing ----
     def off(self, vaddr):
@@ -45,8 +47,12 @@ class Eboot:
     def word(self, vaddr):
         return struct.unpack_from("<I", self.data, self.off(vaddr))[0]
 
-    def put(self, vaddr, word):
-        struct.pack_into("<I", self.data, self.off(vaddr), word)
+    def put(self, vaddr, word, by, was=None):
+        """One logged write. was: the word that has to be there now."""
+        assert was is None or self.word(vaddr) == was, f"{by} {vaddr:#x}: {self.word(vaddr):#x}, not {was:#x}"
+        at = self.off(vaddr)
+        self.writes.append((at, self.old[at:at + 4], struct.pack("<I", word), f"{by} {vaddr:#x}"))
+        struct.pack_into("<I", self.data, at, word)
 
     def here(self, align=4):
         self.new.extend(bytes(-(self.start + len(self.new)) % align))
@@ -99,18 +105,40 @@ class Eboot:
         self.relocs += [(at + 4 * i, kind) for i, kind in pending]
         return self.add(code)
 
-    def jal(self, site, target):
-        """Retarget a jal/j: its relocation is already there."""
+    def jal(self, site, target, was):
+        """Retarget a jal/j that now goes to was: its relocation is already there."""
         word = self.word(site)
-        assert word >> 26 in (2, 3), hex(site)
-        self.put(site, word & 0xFC000000 | target >> 2)
+        assert word >> 26 in (2, 3) and (word & 0x3FFFFFF) << 2 == was, f"{site:#x}: {word:#x} does not call {was:#x}"
+        self.put(site, word & 0xFC000000 | target >> 2, "call")
 
-    def hook(self, site, target):
+    def hook(self, site, target, was):
         taken = {s for s, _ in self.old_sites()}
         assert site not in taken and site + 4 not in taken, f"{site:#x} already carries a relocation"
-        self.put(site, 2 << 26 | target >> 2)
-        self.put(site + 4, 0)
+        enter = self.entries(site + 4)
+        assert not enter, f"{site + 4:#x}, inside the hook at {site:#x}, is entered from {[hex(x) for x in enter]}"
+        self.put(site, 2 << 26 | target >> 2, "hook", was[0])
+        self.put(site + 4, 0, "hook", was[1])
         self.relocs.append((site, R_26))
+
+    def entries(self, at):
+        """[vaddr] of what lands on the instruction at: a branch within 4 KiB, any j or jal, or a pointer."""
+        out = []
+        for pc in range(max(0, at - 0x1000), at + 0x1000, 4):
+            word = struct.unpack_from("<I", self.old, self.off(pc))[0]
+            op, rs, rt = word >> 26, word >> 21 & 31, word >> 16 & 31
+            # beq bne blez bgtz and their likely forms, bltz bgez (and link), bc1f bc1t, the VFPU's bvf bvt
+            if not (op in (4, 5, 6, 7, 20, 21, 22, 23) or op == 1 and rt in (0, 1, 2, 3, 16, 17, 18, 19)
+                    or op in (17, 18) and rs == 8):
+                continue
+            if pc + 4 + (((word & 0xFFFF) ^ 0x8000) - 0x8000) * 4 == at:
+                out.append(pc)
+        for site, (kind, base) in self.old_sites():
+            if kind == R_26:
+                word = struct.unpack_from("<I", self.old, self.off(site))[0]
+                if self.segs[base][1] + ((word & 0x3FFFFFF) << 2) == at:
+                    out.append(site)
+        out += [ref[-1] for ref in self.references().get(at, ())]
+        return out
 
     # ---- references ----
     def old_sites(self):
@@ -147,24 +175,30 @@ class Eboot:
             grown = bool(more)
         return moved
 
-    def repoint(self, moves):
-        """{old vaddr: new vaddr}: every reference follows. A lui shared by several references needs all of them
-        moved, to addresses with one upper half (also after the module is loaded at 0x08804000)."""
+    def repoint(self, moves, own=()):
+        """{old vaddr: new vaddr}: every reference follows, except those whose lower half is in own (point() writes
+        them). A lui shared by several references needs all of them moved, to addresses with one upper half (also
+        after the module is loaded at 0x08804000)."""
         refs, shared = self.references(), self.groups()
+        words = {}  # {site: word}: a lui or a lower half serves several references, and is written once
         for old, new in moves.items():
             for ref in refs.get(old, ()):
                 if ref[0] == "word":
-                    self.put(ref[1], new)
+                    words[ref[1]] = new
                     continue
                 _, luis, low = ref
+                if low in own:
+                    continue
                 hi, lo = hi_lo(new)
                 for lui in luis:
                     group = [moves.get(t) for t in shared[lui]]
                     if None in group or len({(hi_lo(t)[0], hi_lo(t + 0x4000)[0]) for t in group}) > 1:
                         raise ValueError(f"lui at {lui:#x} is shared by {[hex(t) for t in shared[lui]]}: "
                                          "move them together")
-                    self.put(lui, self.word(lui) & 0xFFFF0000 | hi)
-                self.put(low, self.word(low) & 0xFFFF0000 | lo)
+                    words[lui] = self.word(lui) & 0xFFFF0000 | hi
+                words[low] = self.word(low) & 0xFFFF0000 | lo
+        for site, word in words.items():
+            self.put(site, word, "string reference")
 
     def point(self, site, new):
         """The one reference whose lower half is at site now reads new; its luis must serve nothing else."""
@@ -174,8 +208,8 @@ class Eboot:
             raise ValueError(f"the lui of {site:#x} serves {len(users)} references")
         hi, lo = hi_lo(new)
         for lui in luis:
-            self.put(lui, self.word(lui) & 0xFFFF0000 | hi)
-        self.put(site, self.word(site) & 0xFFFF0000 | lo)
+            self.put(lui, self.word(lui) & 0xFFFF0000 | hi, "string reference")
+        self.put(site, self.word(site) & 0xFFFF0000 | lo, "string reference")
 
     # ---- output ----
     def build(self):
@@ -191,11 +225,14 @@ class Eboot:
         def moved(off):
             return off + GROW if off >= cut else off
 
-        struct.pack_into("<I", out, 0x20, moved(shoff))
         assert phnum == 2 and phoff < cut
-        struct.pack_into("<II", out, phoff + 16, self.segs[0][2] + GROW, self.segs[0][3] + GROW)
         off, vaddr = struct.unpack_from("<II", out, phoff + 32 + 4)
-        struct.pack_into("<II", out, phoff + 32 + 4, moved(off), vaddr + GROW)
+        self.header = []
+        for at, new in ((0x20, struct.pack("<I", moved(shoff))),
+                        (phoff + 16, struct.pack("<II", self.segs[0][2] + GROW, self.segs[0][3] + GROW)),
+                        (phoff + 32 + 4, struct.pack("<II", moved(off), vaddr + GROW))):
+            self.header.append((at, self.old[at:at + len(new)], new, "program header"))
+            out[at:at + len(new)] = new
         rel_text = None
         for i in range(shnum):
             at = moved(shoff) + 40 * i

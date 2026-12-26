@@ -56,3 +56,7 @@ Traps:
 `tools/fit.py` says which group each string is in (`--list ID` prints the budget) and fails on English that doesn't fit.
 Widths come from the windows and neighbours in the draw logs (`tools/debug/measure.py`), confirmed by the stress build.
 The last dialogue line has 236 px instead of 252 (a petal covers its end).
+
+A string of digits and no letter keeps the game's glyphs, and the profile and room screens ask for full cells (14 px
+at size 1), so `fit.py` counts them that way. It takes each `%d` from `fit.NUMBERS`, and measures the lines the game
+joins at run time: dungeon messages (`fit.MESSAGES`) and profile label plus value.

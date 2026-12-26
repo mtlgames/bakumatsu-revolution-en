@@ -53,8 +53,9 @@ def sign(elf):
     return signed
 
 
-def collect(sub):
-    """{ISO path: new bytes} with every string passed through sub(entry)."""
+def collect(sub, writes=None):
+    """{ISO path: new bytes} with every string passed through sub(entry). writes: a list that gets every write into
+    the original program bytes, as (offset, original, new, writer)."""
     import eboot
     import extract
     import gametext
@@ -69,6 +70,8 @@ def collect(sub):
     out = {path: data for path, data in r.out.items() if data != files[path]}
     out |= gfx.insert({**files, **out})
     out[gametext.EBOOT] = sign(patched.build())
+    if writes is not None:
+        writes += r.writes + patched.writes + patched.header
     return out
 
 

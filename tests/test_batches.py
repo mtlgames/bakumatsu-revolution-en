@@ -25,6 +25,7 @@ def test_polish_ticked():
 
 @pytest.mark.parametrize("id_, en, problem", [
     ("S0000_p05", "Then why not try the dojo?", "control codes"),  # its colour codes are gone
+    ("B10_p04", "Only, I don't have a[n]@1rSukiyaki Pot@3r...", "out of order"),
     ("eb_15a784", "Got money!", "printf"),
     ("eb_159c04", "The storage room", "px"),  # wider than the window's title
     ("quest_000_desc", "a[n]b[n]c[n]d", "4 lines"),

@@ -27,9 +27,31 @@ CODES = re.compile(r"@[0-9]r|@%%dr")
 ALSO = {f"item_{n:03}_name": ("item_orb",) for n in range(9, 13)}
 # recipe scrolls: never gear or a material, so they miss the tightest lists of item_name
 SCROLLS = {f"item_{n}_name" for n in range(296, 441)}
-# the widest value the game puts in each conversion; a %s is a name of the box NAMES says
-VALUES = [(re.compile(r"%0?\d*d"), "999"), (re.compile(r"%%"), "%")]
+# the widest value the game puts in each %d of a string, in order (a counter it may never cap gets six digits); a %s
+# is a name of the box NAMES says
+NUMBER = re.compile(r"%0?\d*d")
+COUNT = 999999
+NUMBERS = {"eb_152538": (COUNT,), "eb_159914": (COUNT,), "eb_15a784": (COUNT,), "eb_15a34c": (999,),  # money, rarity
+           "eb_1594d8": (COUNT,), "eb_1594f0": (COUNT,), "eb_159528": (COUNT,), "eb_159550": (COUNT,),  # profile
+           "eb_159574": (COUNT,), "eb_159508": (27, 27, 100),  # quests done of the 27 in ql.dat, and in percent
+           "eb_159834": (4,)}  # players in a room
 NAMES = {"log": "item_scroll", "popup_item": "element_change", "popup_job": "job_name"}
+# profile rows: the value is drawn right after its label (x 76), up to the panel's inner edge (x 432)
+PROFILE_ROOM = 432 - 76
+PROFILE_ROWS = (("eb_1594e0", "eb_1594d8"), ("eb_1594f8", "eb_1594f0"), ("eb_159518", "eb_159508"),
+                ("eb_159530", "eb_159528"), ("eb_159540", "eb_159528"), ("eb_15955c", "eb_159550"),
+                ("eb_159580", "eb_159574"), ("eb_15959c", "eb_159574"))
+# Dungeon messages the game joins from pieces at run time, one line of the log box each. {actor} is the hero, an ally
+# or an enemy; heroes use items, enemies skills.
+HERO = 6 * 14  # the name entry takes six characters, at most a full cell each
+MESSAGES = (
+    "{actor} 15a564 {ailment} 15a568", "{actor} 15a564_cured {ailment} 15a634", "{hero} 15a564_uses {item} 15a5f0",
+    "{enemy} 15a564_uses {skill} 15a5f0", "{actor} 15a5fc {number} 15a608", "{actor} 15a614 {number} 15a608",
+    "{actor} 15a61c", "{actor} 15a304", "{actor} 15a30c", "{actor} 15a320", "{actor} 15a32c", "{actor} 15a33c",
+    "{actor} 15a594", "{actor} 15a514", "{actor} 152250", "{actor} 1525f8", "{actor} td_093", "{actor} td_094",
+    "{actor} td_095", "{actor} td_096", "{actor} td_098", "{actor} td_099", "{actor} td_100", "{number} 15a2ec",
+    "{number} 15a57c", "{item} 15a5bc", "{item} 15a674", "{ailment} 15a5c8", "1522cc {number} 1522d4")
+AILMENTS = ("eb_15a2a0", "eb_15a2a4", "eb_15a2ac", "eb_15a2b4")
 LAST_LINE = {"event": 236}  # the page-turn petal sits at the end of the last of three lines
 
 # ids "td_NNN": numbers and ranges
@@ -164,18 +186,62 @@ def boxes():
     return out
 
 
-def lines_of(text):
-    """The lines as drawn: colour codes gone, conversions at their widest."""
-    text = CODES.sub("", text)
-    for pattern, value in VALUES:
-        text = pattern.sub(value, text)
-    return text.split("[n]")
+def lines_of(text, id_=None):
+    """The lines as drawn: colour codes gone, the numbers of string id_ at their widest."""
+    values = iter(NUMBERS.get(id_, ()))
+    text = NUMBER.sub(lambda m: m[0] % next(values, 999), CODES.sub("", text))
+    return text.replace("%%", "%").split("[n]")
 
 
-def width(line, group, limits):
-    """Pixels of a line from lines_of in a group's box, each %s as wide as the longest name it can hold."""
+def game_look(text):
+    """Whether the hook leaves a converted string to the game: digits and no letter (vwf.CONVERT_STUB)."""
+    return bool(re.search(r"\d", text)) and not re.search("[A-Za-z]", text)
+
+
+def width(line, group, limits, plain=None):
+    """Pixels of a line from lines_of in a group's box, each %s as wide as the longest name it can hold. plain: the
+    whole string is drawn in the game's own look, a full cell per character (the profile and room screens, the only
+    places that draw such a string, ask for full cells)."""
+    size = limits[group][2]
+    if game_look(line) if plain is None else plain:
+        return len(line) * int(latinfont.CELL_W * latinfont.SIZES[size][0])
     name = limits[NAMES[group]][0] if group in NAMES else 0
-    return latinfont.width(line.replace("%s", ""), limits[group][2]) + name * line.count("%s")
+    return latinfont.width(line.replace("%s", ""), size) + name * line.count("%s")
+
+
+def assembled(rows, limits):
+    """Problems of texts the game puts side by side: dungeon messages in the log box, profile labels and values."""
+    found = {id_: e for id_, _, e in rows if e.get("en")}
+    pixels, _, size = limits["log"]
+
+    def wide(text, id_=None):
+        return latinfont.width("".join(lines_of(text, id_)), size)
+
+    def widest(prefix, group=None):
+        return max(wide(e["en"]) for id_, g, e in rows
+                   if id_.startswith(prefix) and e.get("en") and (group is None or g == group))
+
+    enemy, hero = widest("enemy_"), HERO
+    fill = {"hero": hero, "enemy": enemy, "actor": max(hero, enemy), "item": widest("item_", "item_name"),
+            "skill": widest("skill_", "skill_name"), "number": wide("9999"),
+            "ailment": max(wide(found[i]["en"]) for i in AILMENTS)}
+    out = []
+    for message in MESSAGES:
+        total = 0
+        for part in message.split():
+            if part[0] == "{":
+                total += fill[part[1:-1]]
+            else:
+                id_ = part if part.startswith("td_") else f"eb_{part}"
+                total += wide(found[id_]["en"], id_)
+        if total > pixels:
+            out.append(f"message {message}: up to {total} px, the log box shows {pixels}")
+    for label, value in PROFILE_ROWS:
+        parts = [(i, lines_of(found[i]["en"], i)[0]) for i in (label, value)]
+        total = sum(width(line, "profile_value", limits) for _, line in parts)
+        if total > PROFILE_ROOM:
+            out.append(f"{label} + {value}: {total} px, the panel shows {PROFILE_ROOM}")
+    return out
 
 
 def problems(rows, limits):
@@ -188,13 +254,16 @@ def problems(rows, limits):
         size = len(gametext.stored(en, "utf-16le")) // 2 if entry["box"] == "textdata" else len(gametext.stored(en))
         if size > vwf.MENU_LIMIT:
             out.append(f"{id_}: {size} bytes, the game draws {vwf.MENU_LIMIT}")
-        lines = lines_of(en)
+        if (n := len(NUMBER.findall(CODES.sub("", en)))) and n !=len(NUMBERS.get(id_, ())):
+            out.append(f"{id_}: {n} numbers, fit.NUMBERS gives the widest of {len(NUMBERS.get(id_, ()))}")
+        lines = lines_of(en, id_)
+        plain = game_look("".join(lines))
         count = max(count, entry["jp"].count("[n]") + 1) if group == "popup" else count
         if len(lines) > count:
             out.append(f"{id_}: {len(lines)} lines, {group} shows {count}")
         for i, line in enumerate(lines):
             limit = min(pixels, LAST_LINE.get(group, pixels)) if i == count - 1 else pixels
-            if (wide := width(line, group, limits)) > limit:
+            if (wide := width(line, group, limits, plain)) > limit:
                 out.append(f"{id_}: {wide} px, {group} shows {limit}: {line}")
     return out
 
@@ -206,7 +275,7 @@ def write_text(rows):
         for id_, group, entry in rows:
             count[id_] = count.get(id_, 0) + 1
             name = id_ if count[id_] == 1 else f"{id_}#{count[id_]}"
-            texts = ("\\n".join(lines_of(entry.get(k) or "")).replace("\t", " ") for k in ("jp", "en"))
+            texts = ("\\n".join(lines_of(entry.get(k) or "", id_)).replace("\t", " ") for k in ("jp", "en"))
             f.write("\t".join((name, group, *texts)) + "\n")
 
 
@@ -221,7 +290,7 @@ def main():
     missing = {g for _, g, _ in rows} - limits.keys()
     if missing:
         sys.exit(f"docs/boxes.tsv has no row for {sorted(missing)}")
-    bad = problems(rows, limits)
+    bad = problems(rows, limits) + assembled(rows, limits)
     for p in bad:
         print(p)
     print(f"fit: {len(rows)} strings in {len(limits)} boxes, {len(bad)} problems")

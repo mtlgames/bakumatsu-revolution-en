@@ -15,21 +15,27 @@ import struct
 import latinfont
 
 CONVERT = 0x93C4  # (dst, src, limit): Shift-JIS to UTF-16
+STRCPY = 0x137694
 CONVERT_CALLS = (0x29C90, 0x2A71C, 0x2ADC0)  # measure, draw at x y, draw at a packed position
 NEW_GLYPH = 0x1E64  # (font library, w, h, face, character) -> glyph object
 NEW_GLYPH_CALLS = (0x2A930, 0x2AFF8)
 HOOKS = (0x2AB34, 0x2B1FC, 0x2AB84, 0x2B24C, 0x29DD4)  # glyph size x2, pen advance x2, measured advance
 LENGTH = 0xA2484  # the string class's length()
+# the two instructions each hook replaces, as the dump has them
+WAS = {0x2AB34: (0xAFC400BC, 0xAFC600C0), 0x2B1FC: (0xAFC400BC, 0xAFC600C0), 0x2AB84: (0x0216B021, 0x02809025),
+       0x2B24C: (0x02609025, 0x0216B021), 0x29DD4: (0x34040000, 0x2D4A0081), LENGTH: (0x03E00008, 0x8C82000C)}
 LENGTH_INSIDE = (0xA3B98, 0xA3BA4, 0xA3D04)  # its calls in the class itself, which index characters with it
 WIDTH = 0x2A3D4  # (size, format, ...) -> pixels
 CELL = 12  # the narrowest cell the layouts multiply a length by (size 4); 14 at size 1, where the gap gets a bit wider
 # Dialogue turns ] [ > < ) ( into colour codes: the instructions that load each to compare with. No line uses them, so
 # they load a value no byte has, and English can have its brackets.
 BRACKETS = range(0x3300C, 0x33024, 4)
+BRACKET_WORDS = (0x340A005D, 0x340B005B, 0x3402003E, 0x3403003C, 0x340C0029, 0x340D0028)  # ] [ > < ) (
 # The menus' draw method (0xA4394) copies its text into 64 bytes inside the window object, right before the colour and
 # the scroll offsets, and refuses more than 128. It keeps a pointer there instead: the length test, the strcpy, and the
 # instruction that hands the copy to print. The formatter's buffer behind it (0x7483C0) holds 512 bytes.
 MENU_TEXT = (0xA43F8, 0xA440C, 0xA4EB4)
+MENU_WORDS = {0xA43F8: 0x2AA40081, 0xA4EB4: 0x26280082}  # slti $a0, $s5, 0x81 / addiu $t0, $s1, 0x82
 MENU_LIMIT = 384
 KEEP_POINTER = """
     jr $ra
@@ -367,34 +373,37 @@ def install(elf, long_texts=(), moved=None, split=None):
     if moved:
         # strings that share a lui need addresses with one upper half, before and after loading: STRINGS is that range
         elf.add(bytes(max(0, STRINGS[0] - elf.here())))
-        elf.repoint({old: elf.add(raw + b"\0") for old, raw in elf.with_neighbours(moved).items()})
+        elf.repoint({old: elf.add(raw + b"\0") for old, raw in elf.with_neighbours(moved).items()}, split or ())
         assert elf.here() <= STRINGS[1], hex(elf.here())
     for site, raw in (split or {}).items():
         elf.point(site, elf.add(raw + b"\0"))
     for site, (old, new) in PLACES.items():
         assert elf.word(site) & 0xFFFF == old, hex(site)
-        elf.put(site, elf.word(site) & 0xFFFF0000 | new)
+        elf.put(site, elf.word(site) & 0xFFFF0000 | new, "moved column")
     names["LONG"] = elf.add(long_table(long_texts))
     convert = elf.asm(CONVERT_STUB.replace("NSIZES", str(len(latinfont.SIZES))), names)
     for site in CONVERT_CALLS:
-        elf.jal(site, convert)
+        elf.jal(site, convert, CONVERT)
     glyph = elf.asm(GLYPH_STUB, names)
     for site in NEW_GLYPH_CALLS:
-        elf.jal(site, glyph)
+        elf.jal(site, glyph, NEW_GLYPH)
+
+    def hook(site, source, symbols):
+        elf.hook(site, elf.asm(source, symbols), WAS[site])
+
     rect_xy, rect_pos, advance_xy, advance_pos, measure = HOOKS
     for site in (rect_xy, rect_pos):
-        elf.hook(site, elf.asm(RECT_STUB, {"BACK": site + 8}))
+        hook(site, RECT_STUB, {"BACK": site + 8})
     for site, pointer in ((advance_xy, "$s4"), (advance_pos, "$s3")):
-        elf.hook(site, elf.asm(ADVANCE_STUB.replace("POINTER", pointer), {**names, "BACK": site + 8}))
-    elf.hook(measure, elf.asm(MEASURE_STUB, {**names, "ADD": 0x29E0C, "BACK": measure + 8}))
-    for site in BRACKETS:
-        elf.put(site, elf.word(site) & 0xFFFF0000 | 0x7F00)
+        hook(site, ADVANCE_STUB.replace("POINTER", pointer), {**names, "BACK": site + 8})
+    hook(measure, MEASURE_STUB, {**names, "ADD": 0x29E0C, "BACK": measure + 8})
+    for site, was in zip(BRACKETS, BRACKET_WORDS, strict=True):
+        elf.put(site, was & 0xFFFF0000 | 0x7F00, "brackets", was)
     accept, copy, use = MENU_TEXT
-    elf.put(accept, elf.word(accept) & 0xFFFF0000 | MENU_LIMIT + 1)
-    elf.jal(copy, elf.asm(KEEP_POINTER))
-    elf.put(use, 0x8E280084)  # lw $t0, 0x84($s1)
+    elf.put(accept, MENU_WORDS[accept] & 0xFFFF0000 | MENU_LIMIT + 1, "menu length", MENU_WORDS[accept])
+    elf.jal(copy, elf.asm(KEEP_POINTER), STRCPY)
+    elf.put(use, 0x8E280084, "menu text", MENU_WORDS[use])  # lw $t0, 0x84($s1)
     own = elf.asm(LENGTH_ORIGINAL, {})
     for site in LENGTH_INSIDE:
-        elf.jal(site, own)
-    elf.hook(LENGTH, elf.asm(LENGTH_STUB.replace("CELL", str(CELL)),
-                             {"FORMAT": elf.add(b"%s\0"), "WIDTH": WIDTH}))
+        elf.jal(site, own, LENGTH)
+    hook(LENGTH, LENGTH_STUB.replace("CELL", str(CELL)), {"FORMAT": elf.add(b"%s\0"), "WIDTH": WIDTH})
