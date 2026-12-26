@@ -2,29 +2,32 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next (phase 4, extract, done 2026-12-27). Last build: unmodified copy.
-- **Done:** repo wired (phase 0). Recon (phase 1, `docs/re/`): text sources, formats, `.enc` unpack (`tools/enc.py`),
-  event scripts (`tools/evt.py`), EBOOT references (`tools/eboot_refs.py`), graphics survey.
-  Debug tool (phase 2, `docs/re/debug.md`): `tools/debug/scenes.py regen` reaches 122 scenes from cold boot (menus,
-  shops, dungeons, results, all 46 events) with states in `work/states/` and shots in `work/qa/shots/`;
-  `tools/debug/viewer.py` shows any string in the dialogue box.
-  Identity build (phase 3): `build.py --identity` repacks all 59 `.enc` archives (`lzo1x.compress` gives the game's
-  own bytes) and the disc comes out byte-identical (`docs/re/archives.md`).
-  Extract (phase 4): `tools/gametext.py` reads and writes every string; `tools/extract.py` keeps `script/*.json`
-  (2171 entries: `[n]` breaks, event pages grouped, `size` = field bytes), tested by `tests/test_extract.py`.
-- **Next:** phase 5, half-width/VWF hook, marker build, boxes measured (`docs/boxes.tsv`). `build.py` `collect()`
-  still returns nothing: feed it `gametext.run(..)` with the marker/English text, signing the EBOOT when changed.
-- **For phases 6-7:** fullwidth-only strings (`？？？`, `．．．`, `％`) hold no kana, so make `batches.py`'s
-  `JAPANESE` count fullwidth forms. EBOOT strings are in place only: longer ones need relocation. Some EBOOT
-  strings are sentence fragments joined with names at run time (`を合成しました`), so word order needs code or
-  rewording. `@1r`/`@5r`/`@%%dr` colour codes must survive (add them to the adapter's `TOKEN`).
-- **Debug tool limits:** RAM writes and breakpoints instead of a save editor (PSP saves are encrypted), so there
-  is no `--sav-cases`; phase 8 stress cases are more hooks or routes. Not reachable: a second player's screens,
-  DL quests, synthesis with materials in hand. The viewer uses the dialogue box only; real boxes come from scenes.
-  After text changes the route timings and `tools/debug/flags.json` may need a look (`regen --record`, then check
-  the shots).
-- **For phase 5:** ASCII renders but each character takes a full-width cell; a half-width/VWF hook is needed. The
-  opening dialogue box holds 3 lines; a long ASCII line runs past its right edge.
-- **Not tested:** keyboard input in the windowed `tools/ppsspp/` (would need the owner's desktop); headless input works.
+- **Phase:** 6. Translate next (phase 5, engine and marker build, done 2026-12-27). Last build: Japanese text with the
+  English engine in it, `build/bakumatsu_en.iso`.
+- **Done:** repo wired (phase 0). Recon (phase 1, `docs/re/`): text sources, formats, graphics survey.
+  Debug tool (phase 2, `docs/re/debug.md`): `tools/debug/scenes.py regen` reaches 134 scenes from cold boot, all 46
+  events, shops, synthesis, dungeons, results and the co-op lobby among them.
+  Identity build (phase 3) and extract (phase 4): `script/*.json`, 2169 entries.
+  Engine (phase 5, `docs/re/drawing.md`): proportional font, text of any length in every field, labels and values
+  placed by drawn width, brackets usable in dialogue. `docs/boxes.tsv` has 75 measured boxes; `tools/fit.py` checks all
+  English against them. `build.py --marker` (string ids) and `--stress` (every box full) toured all scenes.
+- **Next:** phase 6. Romanization research and `glossary.md` first, then batches: `tools/batches.py` adapter over
+  `script/*.json` (`en` fields), with `tools/fit.py` as its width check. Graphics redraws run beside it
+  (`docs/re/graphics.md` lists them).
+- **For translators:**
+  - `python -X utf8 tools/fit.py --list ID` prints a string's box, pixels, lines and text size. No box wraps text:
+    break lines with `[n]`. Dialogue: 3 lines of 252 px, the last one 236.
+  - A popup question under 150 px leaves Yes and No outside its window (fixed positions): keep it longer, or pad it.
+  - Keep `%s`, `%d`, `@5r`, `@0r`, `@%%dr` in order. Everything else, `%`, `@` and brackets included, can be typed as is.
+    Fullwidth-only strings (`？？？`, `％`) hold no kana, so `batches.py`'s `JAPANESE` must count fullwidth forms.
+  - Dungeon messages are fragments joined with a name at run time (`X` + `を合成しました`), group `log` in the list. The
+    English must read right with the name first, or it needs code.
+  - Item descriptions open with a kana reading of the name; English can use that line.
+  - Strings in no box (`UNDRAWN` in `tools/fit.py`) are never drawn: leave them empty.
+- **Not seen on screen:** ailment names in the item window, co-op room names, the dungeon log's enemy names and most
+  popup texts; their boxes were measured with other strings in the same place. Check them in phase 8.
+- **Debug tool limits:** RAM writes and breakpoints instead of a save editor (PSP saves are encrypted), so there is no
+  `--sav-cases`; phase 8 stress cases are more hooks or routes. Not reachable: a second player's screens, DL quests.
+- **Not tested:** real PSP hardware; keyboard input in the windowed `tools/ppsspp/` (would need the owner's desktop).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

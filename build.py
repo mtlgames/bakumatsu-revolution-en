@@ -1,15 +1,21 @@
 """Build build/bakumatsu_en.iso from the original dump.
 
-    python -X utf8 build.py [--identity]
+    python -X utf8 build.py [--identity | --marker | --stress] [--set ID=TEXT ...] [--out FILE]
 
-Checks the dump against rom.sha1, then patches changed files into a copy of the ISO. collect() returns
-{ISO path without leading slash: new bytes}; it is empty until the insert phases fill it in.
+Checks the dump against rom.sha1, then patches changed files into a copy of the ISO: the English of script/*.json
+(Japanese where it is still empty), the font and its hooks (tools/vwf.py), in a signed EBOOT.
 --identity writes build/identity.iso: every .enc archive unpacked and repacked, every game file put back.
 It exits 1 unless the result is byte-identical to the dump.
+--marker writes build/marker.iso: every string is its own id plus filler (tools/marker.py).
+--stress writes build/stress.iso: every string fills its box to the limit in docs/boxes.tsv.
+--set replaces single strings in any of these builds ([n] = line break), --out writes the image elsewhere.
 """
 import argparse
 import filecmp
+import json
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -22,9 +28,45 @@ ISO = ROOT / "rom" / "Bakumatsu Revolution.iso"
 OUT = ROOT / "build" / "bakumatsu_en.iso"
 
 
-def collect():
-    """Changed files of the English build."""
-    return {}
+def english():
+    """{id: English} of every translated string."""
+    out = {}
+    for path in sorted((ROOT / "script").rglob("*.json")):
+        out.update((e["id"], e["en"]) for e in json.loads(path.read_text(encoding="utf-8")) if e["en"])
+    return out
+
+
+def sign(elf):
+    """A ~PSP EBOOT of a plain ELF, checked by decrypting it again."""
+    import extract
+    import pyeboot
+
+    with tempfile.TemporaryDirectory() as tmp:
+        src, dst = Path(tmp, "eboot.elf"), Path(tmp, "EBOOT.BIN")
+        src.write_bytes(elf)
+        with extract.quiet():
+            pyeboot.sign(str(src), str(dst), "1")
+        signed = dst.read_bytes()
+    back = extract.decrypt(signed)
+    if back[:len(elf)] != elf or any(back[len(elf):]):
+        sys.exit("the signed EBOOT does not decrypt to the patched one")
+    return signed
+
+
+def collect(sub):
+    """{ISO path: new bytes} with every string passed through sub(entry)."""
+    import eboot
+    import extract
+    import gametext
+    import vwf
+
+    files, elf = extract.originals()
+    r = gametext.run(files, elf, sub)
+    patched = eboot.Eboot(r.out.pop(gametext.EBOOT))
+    vwf.install(patched, r.long, r.moved)
+    out = {path: data for path, data in r.out.items() if data != files[path]}
+    out[gametext.EBOOT] = sign(patched.build())
+    return out
 
 
 def originals():
@@ -46,15 +88,41 @@ def identity():
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true")
+    ap.add_argument("--marker", action="store_true")
+    ap.add_argument("--stress", action="store_true")
+    ap.add_argument("--set", action="append", default=[], metavar="ID=TEXT")
+    ap.add_argument("--out", type=Path)
     a = ap.parse_args()
     check_rom.check()
-    out = OUT.with_name("identity.iso") if a.identity else OUT
-    out.parent.mkdir(exist_ok=True)
-    iso9660.patch(str(ISO), str(out), identity() if a.identity else collect())
-    print(f"built {out.relative_to(ROOT)}")
+    mode = next((m for m in ("identity", "marker", "stress") if getattr(a, m)), None)
+    out = a.out or OUT.with_name(f"{mode}.iso" if mode else OUT.name)
+    out = Path(os.path.abspath(out))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if a.identity:
+        files = identity()
+    else:
+        import marker
+
+        texts = {} if a.marker or a.stress else english()
+        fill = marker.text if a.marker else marker.stress() if a.stress else lambda e: texts.get(e["id"], e["jp"])
+        chosen = dict(s.split("=", 1) for s in a.set)
+        seen = set()
+
+        def sub(entry):
+            i = entry["id"]
+            seen.add(i)
+            if i in chosen:
+                return chosen[i]
+            return fill(entry)
+
+        files = collect(sub)
+        if chosen.keys() - seen:
+            sys.exit(f"no such string: {sorted(chosen.keys() - seen)}")
+    iso9660.patch(str(ISO), str(out), files)
+    print(f"built {os.path.relpath(out, ROOT)}")
     if a.identity:
         if not filecmp.cmp(ISO, out, shallow=False):
-            sys.exit(f"{out.relative_to(ROOT)} differs from the dump")
+            sys.exit(f"{out.name} differs from the dump")
         print("byte-identical to the dump")
 
 

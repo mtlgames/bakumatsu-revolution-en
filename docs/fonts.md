@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/NotoSans.ttf` | https://github.com/google/fonts/tree/main/ofl/notosans (variable font, fetched 2026-12-27, SHA-1 e1487b2a…) | SIL OFL 1.1, `fonts/OFL.txt` | yes, as rendered glyphs | all in-game text (`tools/latinfont.py`) | rendered to 4-bit glyphs at weight 500, width 88 |

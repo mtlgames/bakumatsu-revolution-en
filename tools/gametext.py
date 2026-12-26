@@ -7,12 +7,14 @@ Returns a Result: entries (one per id, in game order), out (rewritten files; the
 EBOOT, to be signed), spans ({path: [(start, end)]} of every text field, for the coverage test).
 In script text a line break is [n]; @1r-style colour codes and printf conversions stay as they are.
 """
+import bisect
 import re
 import struct
 
 import enc
 import eboot_refs
 import evt
+import vwf
 
 CD = "PSP_GAME/USRDIR/CDImage/"
 SFO = "PSP_GAME/PARAM.SFO"
@@ -41,11 +43,13 @@ EBOOT_UNREFERENCED = (0x14EC8C, 0x14EDDC, 0x150948, 0x1511A8, 0x151C94, 0x151CD8
 EBOOT_HALFWIDTH = (0x1525BC, 0x1525C4)  # the only real strings in half-width kana (menu, map)
 # relocation targets that decode to a kanji but are table bytes
 EBOOT_JUNK = (0x152724, 0x152728, 0x1722C4, 0x172EA4, 0x172F20, 0x172F2C, 0x172F4C, 0x173264, 0x173304, 0x173308,
+              0x150DDC,  # the lone あ the game measures to size its glyph cell: must stay
               0x208B54, 0x215EA4, 0x21FCE0, 0x21FD04, 0x21FD0C, 0x21FD14, 0x21FD5C, 0x21FD60, 0x21FD64)
 # character tables (line-break rules, kana and Shift-JIS/Unicode conversion, two copies in .data): Japanese
 # characters that are data, not text
 EBOOT_NOT_TEXT = ((0x15C004, 0x169400), (0x173B44, 0x194154))
-EBOOT_DEBUG = ((0x158924, 0x158D80),)  # network state names: translated, but probably never drawn
+EBOOT_BASE = 0x74  # file offset of vaddr 0
+EBOOT_DEBUG =((0x158924, 0x158D80),)  # network state names: translated, but probably never drawn
 
 
 def field(data, start, size, codec="cp932"):
@@ -65,13 +69,31 @@ def shown(s):
     return s.replace("\n", "[n]")
 
 
+# a % that starts no conversion, an @ that starts no colour code: every string goes through printf and that parser
+PLAIN_PERCENT = re.compile(r"(?<!%)%(?!%|-?\d*[ds])")
+PLAIN_AT = re.compile(r"@(?!\dr|%%dr)")
+
+
 def stored(s, codec="cp932"):
+    s = PLAIN_AT.sub("＠", PLAIN_PERCENT.sub("％", s))
     return s.replace("[n]", "\n").encode(codec)
 
 
 class Result:
+    """long: the texts behind the expansion codes (vwf.py), by index; moved: {EBOOT vaddr: bytes} of the strings
+    that outgrew their place. build.py gives both to vwf.install."""
+
     def __init__(self, sub):
         self.sub, self.entries, self.out, self.spans = sub, {}, {}, {}
+        self.long, self.moved = [], {}
+
+    def fit(self, raw, size):
+        """raw, or the expansion code for it when it is longer than its field."""
+        if len(raw) <= size:
+            return raw
+        if raw not in self.long:
+            self.long.append(raw)
+        return vwf.long_code(self.long.index(raw))
 
     def text(self, file, id_, jp, box, **extra):
         """Record one occurrence of a string and return what goes there."""
@@ -115,7 +137,7 @@ def table(r, path, blob):
                 continue
             en = r.text(name, f"{prefix}_{i:03}_{f}", jp, f"{prefix}_{f}", size=b - a)
             if en != shown(jp):
-                put_field(data, rec + a, b - a, stored(en))
+                put_field(data, rec + a, b - a, r.fit(stored(en), b - a))
     r.out[path] = bytes(data)
 
 
@@ -137,7 +159,7 @@ def enemies(r, files):
             id_ = ids.setdefault(jp, f"enemy_{len(ids):02}")
             en = r.text("enemies", id_, jp, "enemy_name", size=b - a)
             if en != shown(jp):
-                put_field(data, rec + a, b - a, stored(en))
+                put_field(data, rec + a, b - a, r.fit(stored(en), b - a))
         r.out[path] = blob if bytes(data) == old else enc.repack(blob, {1: bytes(data)})
 
 
@@ -218,19 +240,40 @@ def eboot_strings(elf):
     return out
 
 
+def slots(elf, strings):
+    """{file offset: bytes a string may take, without its NUL}: its zero padding counts up to the next 4-byte
+    boundary, but never into data something points at (the numbers after 君主 start two bytes past its NUL)."""
+    segs = eboot_refs.segments(elf)
+    targets = sorted(filter(None, (eboot_refs.to_off(segs, v) for v in eboot_refs.refs(elf))))
+    out = {}
+    for off, raw, _ in strings:
+        nul = off + len(raw)
+        end = min((nul + 4) // 4 * 4, targets[bisect.bisect_right(targets, off)])
+        while any(elf[nul:end]):
+            end -= 1
+        out[off] = end - off - 1
+    return out
+
+
 def eboot(r, elf):
-    """In place only: a string may use its NUL padding up to the next 4-byte boundary (relocating: later phases)."""
+    """In place while the string fits its slot, else into r.moved: the old copy is blanked and vwf.install stores
+    the new one. Unreferenced strings can't move."""
     data = bytearray(elf)
-    for off, raw, refs in eboot_strings(elf):
+    strings = eboot_strings(elf)
+    room = slots(elf, strings)
+    for off, raw, refs in strings:
         jp = raw.decode("cp932")
-        slot = (off + len(raw) + 4) // 4 * 4 - off - 1
+        slot = room[off]
         box = "eboot_debug" if within(EBOOT_DEBUG, off) else "eboot"
         en = r.text("eboot", f"eb_{off:06x}", jp, box, size=slot, refs=refs, dup=shown(jp))
         r.span(EBOOT, off, off + len(raw))
         if en != shown(jp):
             new = stored(en)
             if len(new) > slot:
-                raise ValueError(f"eb_{off:06x}: {len(new)} bytes in a {slot}-byte slot: {en!r}")
+                if not refs:
+                    raise ValueError(f"eb_{off:06x}: {len(new)} bytes in a {slot}-byte slot, no reference: {en!r}")
+                r.moved[off - EBOOT_BASE] = new
+                new = b""
             data[off:off + slot + 1] = new.ljust(slot + 1, b"\0")
     r.out[EBOOT] = bytes(data)
 

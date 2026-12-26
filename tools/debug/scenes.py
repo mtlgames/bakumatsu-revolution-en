@@ -10,6 +10,7 @@ ROM: the original dump by default, env ROM_UNDER_TEST for a build.
 import concurrent.futures
 import json
 import os
+import re
 import shutil
 import struct
 import sys
@@ -31,7 +32,8 @@ EVENTS = os.path.join(ROOT, "work", "iso", "PSP_GAME", "USRDIR", "CDImage", "dat
 START_EVENT = 0x95460  # a0 = family, a1 = number
 LOAD_QUEST = 0x79964  # a1 = s3 = number of the quest data file about to load
 DUNGEON_FRAME = 0x4DAE0  # a0 = the dungeon object
-HP = 0x98FC718 - warp.LOAD  # the hero's HP in the dungeon
+HEAP = (0x9800000, 0x9A00000)  # RAM around the hero's record in the dungeon: 5, HP (1-100), 0, SP (15)
+HERO = re.compile(rb"\x05\0{3}[\x01-\x64]\0{7}\x0f\0{3}")
 SCREEN_WORDS = (0x19744C, 0x209C94)
 
 A = tap("circle", 100, 8)  # choose, then let the screen settle
@@ -48,9 +50,12 @@ def pick(n):
 MENU = tap("triangle", 100, 8)
 DORM, KAWARA, SHOP, DOJO = pick(0), pick(1), pick(2), pick(3)
 QUESTS = routes(TOWN, KAWARA, pick(0), pick(0))  # personal, normal: the request list
-ACCEPT = routes(QUESTS, A, tap("left", 20, 8), tap("circle", 120, 8))  # confirm "yes": the quest's event starts
+YES = routes(A, tap("left", 20, 8), tap("circle", 120, 8))
+ACCEPT = routes(QUESTS, YES)  # confirm "yes": the quest's event starts
 SKIP_EVENT = routes(*[tap("circle", 40, 8)] * 38)
 DUNGEON = routes(ACCEPT, SKIP_EVENT)
+# from the first dungeon's entrance onto its first chest: the dungeon's message box
+TO_CHEST = "8 right;40 -;8 right;40 -;8 right;70 -;8 right;30 -;8 down;30 -;8 left;30 -;8 down;16 -"
 UP = tap("up", 20, 8)  # town menus remember the cursor
 BUY = routes(TOWN, SHOP, pick(1), A, A, B, B)  # buy one medicine, back to town (cursor on the shop)
 DEPOSIT = routes(BUY, UP, UP, A, pick(0), pick(0))  # dorm > warehouse > deposit: the bag's list
@@ -112,10 +117,10 @@ def state(n):
 
 # ---- scenes ----
 class Scene:
-    """play(route) from a cold boot; then(g) continues (hooks installed late, extra input)."""
+    """play(route) from a cold boot; then(g) continues (hooks installed late, extra input). net: warp.Game's."""
 
-    def __init__(self, name, route, hooks=(), then=None, proof=None):
-        self.name, self.route, self.hooks, self.then, self.proof = name, route, hooks, then, proof
+    def __init__(self, name, route, hooks=(), then=None, proof=None, net=False):
+        self.name, self.route, self.hooks, self.then, self.proof, self.net = name, route, hooks, then, proof, net
 
 
 def late(hook, route):
@@ -127,10 +132,11 @@ def late(hook, route):
 
 
 def die(g):
-    hp = g.word(HP)
-    if not 0 < hp <= 100:
-        raise RuntimeError(f"no HP at the expected address (read {hp})")
-    g.write(HP, struct.pack("<I", 1))
+    """HP to 1, then into an enemy. The hero's record is on the heap, at an address that depends on the build's text."""
+    found = [HEAP[0] + m.start() + 4 for m in HERO.finditer(g.ws.mem(HEAP[0], HEAP[1] - HEAP[0]))]
+    if len(found) != 1:
+        raise RuntimeError(f"the hero's record was found {len(found)} times")
+    g.write(found[0] - warp.LOAD, struct.pack("<I", 1))
     g.play("40 down;8 -;8 circle;60 -;8 circle;60 -")
 
 
@@ -218,6 +224,19 @@ def scenes():
         Scene("status_equipped", routes(EQUIPPED, B, pick(3))),
         Scene("skills", routes(EQUIPPED, B, pick(1))),
         Scene("record", routes(TOWN, MENU, pick(4))),
+        Scene("profile_2", routes(TOWN, DORM, pick(2), pick(0), RIGHT)),
+        Scene("profile_3", routes(TOWN, DORM, pick(2), pick(0), RIGHT, RIGHT)),
+        Scene("profile_comment", routes(TOWN, DORM, pick(2), pick(0), tap("square", 150, 8))),
+        Scene("friends", routes(TOWN, DORM, pick(2), pick(1))),
+        # any item in the bag opens synthesis: a staff in the pot, then its strengthening and attributes
+        Scene("synth_mix", routes(STAFF, MENU, pick(2), pick(0), pick(0), A)),
+        Scene("synth_strengthen", routes(STAFF, MENU, pick(2), pick(0), pick(1))),
+        Scene("synth_attribute", routes(STAFF, MENU, pick(2), pick(0), pick(2), A)),
+        Scene("synth_quantity", routes(BUY, MENU, pick(2), pick(0), pick(0), A)),
+        Scene("shop_quantity", routes(BUY, A, pick(1), MENU)),  # triangle is "quantity" here
+        Scene("coop_lobby", routes(TOWN, KAWARA, pick(1), pick(0), pick(0), YES, *[tap("circle", 40, 8)] * 13, "300 -"),
+              net=True),
+        Scene("coop_rooms", routes(TOWN, KAWARA, pick(1), pick(1), "400 -"), net=True),
     ]
     # 18 dojo tutorials, ten to a page
     for i in range(18):
@@ -234,6 +253,7 @@ def scenes():
         Scene("exchange", DUNGEON, then=late(dungeon([state(7)]), "120 -")),
         Scene("quest_clear", DUNGEON, then=late(dungeon([state(3), (0x1CC, b"\1")], True), "150 -")),
         Scene("go_home", DUNGEON, then=late(dungeon([state(3)]), "30 -")),
+        Scene("chest", DUNGEON, then=lambda g: g.play(TO_CHEST)),
         Scene("game_over", DUNGEON, then=die),
         Scene("viewer", "", then=lambda g: None, proof=("viewer",)),
     ]
@@ -258,7 +278,7 @@ def run(scene, iso, flags, record):
         shots = viewer.show(out, ["ビューア確認"], iso=iso, state_path=state_path)
         shutil.copy(shots[0], shot_path)
         return None
-    g = warp.Game(out, iso=iso)
+    g = warp.Game(out, iso=iso, net=scene.net)
     try:
         for install in scene.hooks:
             install(g)
@@ -276,7 +296,8 @@ def run(scene, iso, flags, record):
             got = screen(g)
             if not record and got != flags.get(scene.name):
                 raise RuntimeError(f"screen words {got}, expected {flags.get(scene.name)}")
-        g.save_state(state_path)
+        if not scene.net:  # PPSSPP saves no states while networked
+            g.save_state(state_path)
         return got
     finally:
         g.close()

@@ -1,0 +1,78 @@
+# Text boxes, measured in game with the marker build (tools/debug/visit.py, then measure.py). tools/fit.py checks them.
+# line_max: pixels of a line at the group's text size (tools/latinfont.py width). No box wraps text by itself.
+# group	wrap	line_max	shot	note	lines	size
+event	px	252	docs/boxes/event_B1.png	dialogue, x 134 to the fan at 388, y 198/214/230; the last line stops at 236 px, before the page-turn petal (fit.py LAST_LINE)	3	1
+item_name	px	122	docs/boxes/synth_strengthen.png	tightest of bag, shop, status and synthesis lists (the count or price follows)	1	1
+item_orb	px	112	docs/boxes/synth_attribute.png	the four orbs, x 285 to their count at 402	1	1
+item_desc	px	136	docs/boxes/shop_items.png	first line is the kana reading in Japanese, free to use in English	3	4
+skill_name	px	170	docs/boxes/skills.png	the skill's cost follows	1	1
+skill_desc	px	208	docs/boxes/skills.png	centred by the game	2	1
+quest_title	px	176	docs/boxes/quest_list.png	also on the quest-complete window	1	1
+quest_desc	px	208	docs/boxes/quest_list.png		3	1
+quest_goal	px	137	docs/boxes/quest_list.png	also in the dungeon menu	1	1
+quest_place	px	137	docs/boxes/quest_list.png	also in the dungeon menu	1	1
+help_title	px	176	docs/boxes/dojo.png	dojo list	1	1
+enemy_name	px	120	docs/boxes/chest.png	only inside dungeon messages, with a verb after it: name and message share the log box's 256 px	1	1
+log	px	256	docs/boxes/chest.png	dungeon message box, two messages high; pieces are joined with item, enemy and player names, so keep them short	1	1
+menu	px	92	docs/boxes/town.png	list windows with a cursor, x 44 to 136	1	1
+action	px	66	docs/boxes/menu_item_use.png	what to do with an item	1	1
+menu_hint	px	170	docs/boxes/town.png	window under a menu	2	1
+title	px	66	docs/boxes/menu_items.png	window title before the page number	1	1
+title_shop	px	100	docs/boxes/shop_items.png	window title before the page number	1	1
+title_dojo	px	130	docs/boxes/dojo.png	window title before the page number	1	1
+title_rooms	px	74	docs/boxes/coop_rooms.png	window title before the hint	1	1
+heading	px	140	docs/boxes/status.png	window title alone on its row	1	1
+head_material	px	46	docs/boxes/synth_mix.png	shares the row with success and the percentage, right-aligned	1	1
+success	px	56	docs/boxes/synth_mix.png	between the title and the percentage	1	1
+head_cost	px	56	docs/boxes/skills.png	right end of the skill window's title row	1	1
+head_count	px	32	docs/boxes/menu_items.png	right-aligned after the page number	1	1
+item_stat	px	36	docs/boxes/equip_choice.png	a number of up to three digits follows, then the next column 70 px on	1	4
+item_line	px	84	docs/boxes/equip_choice.png	the ailment or the three job letters follow	1	4
+item_element	px	36	docs/boxes/menu_items.png	the element follows, then the next column 70 px on	1	4
+element	px	28	docs/boxes/equip_choice.png	after item_element	1	4
+ailment	px	44	docs/boxes/equip_choice.png	after the first item_line	1	4
+job_letter	px	10	docs/boxes/equip_choice.png	one letter per job, 12 px apart	1	4
+element_label	px	24	docs/boxes/synth_attribute.png	then the element in brackets; the game places both, twice on the row	1	1
+element_change	px	20	docs/boxes/synth_attribute.png	inside the brackets; the second pair ends at the window's edge	1	1
+money	px	76	docs/boxes/shop_items.png	the sum is right-aligned on the row	1	4
+unit	px	24	docs/boxes/synth_mix.png	after a sum of money; right-aligned sums count its width twice	1	1
+unit_price	px	16	docs/boxes/shop_items.png	after a price, against the window's edge	1	1
+cost	px	106	docs/boxes/synth_mix.png	a sum follows	1	1
+status_label	px	30	docs/boxes/status.png	values start at a fixed x	1	1
+status_stat	px	50	docs/boxes/status.png	values start at a fixed x	1	1
+yes	px	80	docs/boxes/shop_confirm.png	x 170 in every question, the cursor of the next choice at 258	1	1
+no	px	60	docs/boxes/shop_confirm.png	x 275 in every question	1	1
+quest_head	px	66	docs/boxes/quest_list.png	the difficulty follows; also a menu entry	1	1
+quest_rank	px	48	docs/boxes/quest_list.png	the stars follow	1	1
+quest_label	px	62	docs/boxes/quest_list.png	values start at a fixed x	1	1
+result_label	px	72	docs/boxes/quest_clear.png	values start at a fixed x	1	1
+create_label	px	76	docs/boxes/create.png	the centred value follows	1	1
+create_value	px	96	docs/boxes/create.png	centred at x 204	1	1
+create_hint	px	300	docs/boxes/create.png	centred in the bottom window	1	1
+keyboard	px	300	docs/boxes/profile_comment.png	the console's own keyboard, in the console's font	1	1
+job_name	px	46	docs/boxes/profile_3.png	in brackets in the job window, up to its edge	1	1
+profile_job	px	36	docs/boxes/profile_3.png	the three playable jobs in brackets, x 140 to the icon at 191: move one of them in code before giving a job a longer name	1	1
+job_stat	px	40	docs/boxes/job.png	colon and value at a fixed x	1	1
+job_hint	px	226	docs/boxes/job.png		2	1
+profile_label	px	60	docs/boxes/profile_view.png	values start at a fixed x	1	1
+profile_comment	px	40	docs/boxes/profile_view.png	up to the comment's wooden board at x 106	1	1
+profile_usage	px	60	docs/boxes/profile_3.png	values start at a fixed x	1	1
+profile_record	px	220	docs/boxes/profile_2.png	the value follows directly	1	1
+profile_value	px	100	docs/boxes/profile_2.png	after profile_record	1	1
+friends_head	px	76	docs/boxes/friends.png	column titles	1	1
+friends_note	px	40	docs/boxes/friends.png	column title before the page number	1	1
+store_count	px	116	docs/boxes/store_deposit_items.png	the count follows, right-aligned	1	1
+room_hint	px	340	docs/boxes/coop_rooms.png		1	2
+room_label	px	100	docs/boxes/coop_rooms.png	the room's name follows	1	1
+room_name	px	100	docs/boxes/coop_rooms.png	after room_label; an open room needs a second console, so only its row was seen	1	1
+room_empty	px	380	docs/boxes/coop_rooms.png	fills the row with dashes	1	2
+room_members	px	90	docs/boxes/coop_lobby.png		1	1
+room_left	px	190	docs/boxes/coop_lobby.png	room_count is drawn over it at x 166: leave a gap 32 px in	1	2
+room_count	px	24	docs/boxes/coop_lobby.png	in the gap of room_left	1	2
+room_message	px	300	docs/boxes/coop_lobby.png	window that slides in at the bottom right	1	1
+quantity	px	190	docs/boxes/shop_quantity.png	centred	1	1
+quantity_unit	px	90	docs/boxes/shop_quantity.png	after the digits	1	1
+create_confirm	px	260	docs/boxes/create_confirm.png	the question under the hero creation, x 155 to the window's edge	1	1
+popup	px	370	docs/boxes/quest_confirm.png	window as wide as its text plus 50 px (90 for a notice without Yes and No), as many lines as the Japanese; a question under 150 px leaves Yes and No outside the window	1	1
+popup_item	px	240	docs/boxes/shop_confirm.png	fixed window, the item on the line above; the text sits 24 px left of the centre	1	1
+popup_job	px	290	docs/boxes/job_confirm.png	fixed window; a job name is part of the second line	2	1

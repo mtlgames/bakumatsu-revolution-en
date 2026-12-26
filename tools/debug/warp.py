@@ -14,6 +14,7 @@ from skill import SCRIPTS  # noqa: E402
 sys.path.append(SCRIPTS)
 import psp  # noqa: E402
 
+ADHOC_INI = os.path.join(ROOT, "tools", "debug", "adhoc.ini")
 LOAD = 0x08804000  # where the PSP loads the module: runtime address = LOAD + EBOOT vaddr
 ISO = os.path.join(ROOT, "rom", "Bakumatsu Revolution.iso")
 
@@ -42,15 +43,20 @@ TOWN = routes(NEW_GAME, *[tap("circle", 40, 8)] * 45, "200 -", tap("cross", 100,
 
 
 class Game:
-    def __init__(self, out, iso=ISO, state=None):
+    def __init__(self, out, iso=ISO, state=None, memstick=None, net=False):
+        """memstick: a folder to start from (that of the run which made the state); default none, a new console.
+        net: wireless on, with an ad hoc server on this machine only."""
         import shutil
 
-        shutil.rmtree(os.path.join(out, "memstick"), ignore_errors=True)  # a new console: no saves
+        shutil.rmtree(os.path.join(out, "memstick"), ignore_errors=True)
+        if memstick:
+            shutil.copytree(memstick, os.path.join(out, "memstick"))
         self.out, self.iso = out, iso
+        self.extra = [f"--appendconfig={ADHOC_INI}"] if net else []
         self._start(state)
 
     def _start(self, state=None):
-        self.run = psp.Run(psp.find_emu(None), self.iso, self.out, state=state)
+        self.run = psp.Run(psp.find_emu(None), self.iso, self.out, state=state, extra=self.extra)
         self.ws = self.run.ws
         self.hooks = {}
         self.at = 0  # frame reached

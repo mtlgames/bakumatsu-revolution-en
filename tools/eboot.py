@@ -1,0 +1,200 @@
+"""Grow and patch the decrypted EBOOT: new space at the end of segment 0, new code with relocations (docs/re/eboot.md).
+
+    elf = Eboot(plain_elf_bytes)
+    at = elf.add(data)                   new bytes, returns their vaddr
+    at = elf.asm(source, symbols)        new code (see asm)
+    elf.jal(site, target)                retarget an existing jal/j
+    elf.hook(site, target)               overwrite two instructions with "j target; nop"
+    elf.repoint({old: new})              every reference to the string at old now reads new
+    blob = elf.build()
+
+Segment 0 grows by GROW bytes and segment 1 (.bss) moves up by as much: every pointer into it carries a relocation
+based on that segment, so the loader does the rest. Addresses are EBOOT vaddrs.
+"""
+import collections
+import struct
+
+import keystone
+
+import eboot_refs
+
+GROW = 0x20000 # bytes of new space: 0x2228F0.. ; a multiple of the .bss alignment
+R_32, R_26, R_HI16, R_LO16 = 2, 4, 5, 6
+
+
+def hi_lo(vaddr):
+    return (vaddr + 0x8000) >> 16, vaddr & 0xFFFF
+
+
+class Eboot:
+    def __init__(self, elf):
+        self.old = elf
+        self.data = bytearray(elf)
+        self.segs = eboot_refs.segments(elf)
+        off, base, size, mem = self.segs[0]
+        assert size == mem and base + size == self.segs[1][1]
+        self.start = base + size  # vaddr of the new space
+        self.new = bytearray()
+        self.relocs = []  # (site vaddr, kind), all based on segment 0
+
+    # ---- reading and writing ----
+    def off(self, vaddr):
+        return eboot_refs.to_off(self.segs[:1], vaddr)
+
+    def word(self, vaddr):
+        return struct.unpack_from("<I", self.data, self.off(vaddr))[0]
+
+    def put(self, vaddr, word):
+        struct.pack_into("<I", self.data, self.off(vaddr), word)
+
+    def here(self, align=4):
+        self.new.extend(bytes(-(self.start + len(self.new)) % align))
+        return self.start + len(self.new)
+
+    def add(self, data, align=4):
+        at = self.here(align)
+        self.new.extend(data)
+        if len(self.new) > GROW:
+            raise ValueError(f"{len(self.new):#x} bytes of new data, GROW is {GROW:#x}")
+        return at
+
+    # ---- code ----
+    def asm(self, source, symbols=()):
+        """One instruction per line; "label:" lines and # comments allowed. Extra forms, which get relocations:
+        "la $reg, SYM" (two instructions), "j SYM", "jal SYM", SYM a key of symbols or a hex vaddr."""
+        symbols = dict(symbols)
+        at = self.here(4)
+
+        def value(name):
+            return symbols[name] if name in symbols else int(name, 16)
+
+        lines, pending = [], []  # pending: (instruction index, kind)
+        count = 0
+        for raw in source.splitlines():
+            line = raw.split("#")[0].strip()
+            if not line or line.endswith(":"):
+                lines.append(line)
+                continue
+            op, _, args = line.partition(" ")
+            if op == "la":
+                reg, sym = (x.strip() for x in args.split(","))
+                hi, lo = hi_lo(value(sym))
+                low = lo - ((lo & 0x8000) << 1)
+                lines += [f"lui {reg}, {hi}", f"addiu {reg}, {reg}, {low}"]
+                pending += [(count, R_HI16), (count + 1, R_LO16)]
+                count += 2
+                continue
+            if op in ("j", "jal"):
+                word = (2 if op == "j" else 3) << 26 | value(args.strip()) >> 2
+                lines.append(f".word {word:#x}")
+                pending.append((count, R_26))
+            else:
+                lines.append(line)
+            count += 1
+        ks = keystone.Ks(keystone.KS_ARCH_MIPS, keystone.KS_MODE_MIPS32 + keystone.KS_MODE_LITTLE_ENDIAN)
+        code = bytes(ks.asm("\n".join([".set noreorder", ".set noat", *lines]), at)[0])
+        if len(code) != 4 * count:
+            raise ValueError(f"{len(code) // 4} instructions assembled from {count}")
+        self.relocs += [(at + 4 * i, kind) for i, kind in pending]
+        return self.add(code)
+
+    def jal(self, site, target):
+        """Retarget a jal/j: its relocation is already there."""
+        word = self.word(site)
+        assert word >> 26 in (2, 3), hex(site)
+        self.put(site, word & 0xFC000000 | target >> 2)
+
+    def hook(self, site, target):
+        taken = {s for s, _ in self.old_sites()}
+        assert site not in taken and site + 4 not in taken, f"{site:#x} already carries a relocation"
+        self.put(site, 2 << 26 | target >> 2)
+        self.put(site + 4, 0)
+        self.relocs.append((site, R_26))
+
+    # ---- references ----
+    def old_sites(self):
+        """[(site vaddr, kind, base segment)] of the original relocations."""
+        if not hasattr(self, "_sites"):
+            self._sites = [(self.segs[i >> 8 & 0xFF][1] + w, (i & 0xFF, i >> 16 & 0xFF))
+                           for w, i in eboot_refs.relocations(self.old)]
+        return self._sites
+
+    def references(self):
+        """eboot_refs.refs of the file as it was given."""
+        if not hasattr(self, "_refs"):
+            self._refs = eboot_refs.refs(self.old)
+        return self._refs
+
+    def groups(self):
+        """{lui site: the targets its references read}."""
+        shared = collections.defaultdict(set)
+        for target, sites in self.references().items():
+            for ref in sites:
+                for lui in ref[1] if ref[0] == "code" else ():
+                    shared[lui].add(target)
+        return shared
+
+    def with_neighbours(self, moved):
+        """moved ({vaddr: bytes}) plus the strings that share a lui with one of them, at their present text."""
+        moved, groups = dict(moved), self.groups()
+        grown = True
+        while grown:
+            more = {t for g in groups.values() if g & moved.keys() for t in g} - moved.keys()
+            for t in more:
+                at = self.off(t)
+                moved[t] = bytes(self.data[at:self.data.index(b"\0", at)])
+            grown = bool(more)
+        return moved
+
+    def repoint(self, moves):
+        """{old vaddr: new vaddr}: every reference follows. A lui shared by several references needs all of them
+        moved, to addresses with one upper half (also after the module is loaded at 0x08804000)."""
+        refs, shared = self.references(), self.groups()
+        for old, new in moves.items():
+            for ref in refs.get(old, ()):
+                if ref[0] == "word":
+                    self.put(ref[1], new)
+                    continue
+                _, luis, low = ref
+                hi, lo = hi_lo(new)
+                for lui in luis:
+                    group = [moves.get(t) for t in shared[lui]]
+                    if None in group or len({(hi_lo(t)[0], hi_lo(t + 0x4000)[0]) for t in group}) > 1:
+                        raise ValueError(f"lui at {lui:#x} is shared by {[hex(t) for t in shared[lui]]}: "
+                                         "move them together")
+                    self.put(lui, self.word(lui) & 0xFFFF0000 | hi)
+                self.put(low, self.word(low) & 0xFFFF0000 | lo)
+
+    # ---- output ----
+    def build(self):
+        """The grown ELF. The new bytes go in at the end of segment 0; everything after them moves by GROW, except
+        .rel.text, which moves to the end of the file with the new relocations added."""
+        data = self.data
+        cut = self.segs[0][0] + self.segs[0][2]
+        shoff, = struct.unpack_from("<I", data, 0x20)
+        phoff, = struct.unpack_from("<I", data, 0x1C)
+        phnum, shnum = struct.unpack_from("<H", data, 0x2C)[0], struct.unpack_from("<H", data, 0x30)[0]
+        out = bytearray(data[:cut]) + self.new.ljust(GROW, b"\0") + data[cut:]
+
+        def moved(off):
+            return off + GROW if off >= cut else off
+
+        struct.pack_into("<I", out, 0x20, moved(shoff))
+        assert phnum == 2 and phoff < cut
+        struct.pack_into("<II", out, phoff + 16, self.segs[0][2] + GROW, self.segs[0][3] + GROW)
+        off, vaddr = struct.unpack_from("<II", out, phoff + 32 + 4)
+        struct.pack_into("<II", out, phoff + 32 + 4, moved(off), vaddr + GROW)
+        rel_text = None
+        for i in range(shnum):
+            at = moved(shoff) + 40 * i
+            kind, flags, addr, offset, size = struct.unpack_from("<5I", out, at + 4)
+            if addr >= self.start:
+                addr += GROW
+            struct.pack_into("<II", out, at + 12, addr, moved(offset))
+            if kind == eboot_refs.SHT_PSP_REL and rel_text is None:
+                rel_text = (at, moved(offset), size)  # the first one, .rel.text
+        at, offset, size = rel_text
+        extra = b"".join(struct.pack("<II", site, kind) for site, kind in self.relocs)
+        out.extend(bytes(-len(out) % 4))
+        struct.pack_into("<II", out, at + 16, len(out), size + len(extra))
+        return bytes(out + out[offset:offset + size] + extra)

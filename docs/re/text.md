@@ -27,16 +27,18 @@ code excluded by range).
 Field bytes (verified by the data: bytes after them are numbers): item name 16 at +4 (unterminated when full),
 item description 128 at +0x3E; skill name 16 at +2, description 50 at +0x22; quest title 32, description 128,
 place 32, goal 32; help title 32 (bodies are empty: the help pages are the terminal events `T01`-`T18`, guess);
-enemy name 16 at +4. Bytes after a NUL are authoring residue and are kept. EBOOT strings are written in place
-within their 4-byte slot; longer English needs relocation (phase 5).
+enemy name 16 at +4. Bytes after a NUL are authoring residue and are kept. English longer than its field or slot is
+stored elsewhere (`drawing.md`), so field bytes don't limit it; pixels do (`tools/fit.py`).
 
-Item descriptions start with the name's kana reading on their own line (e.g. `こんごうせき\n合成素材として…`); check
-on screen whether that line is shown or only used for sorting.
+Item descriptions start with the name's kana reading on their own line (e.g. `こんごうせき\n合成素材として…`). It is
+drawn like the rest (verified: `docs/boxes/shop_items.png`), so English can use all three lines.
 
 ## Control codes
 - `\n` line break (verified: on-screen layouts).
 - printf formats `%s %d %4d %3d` in EBOOT and TextData: keep their count and order.
-- `@Nr` (`@0r`, `@5r`, ...) inline, e.g. `@5r%s@%%drを手に入れた！`: colour change (guess).
+- `@Nr` (`@0r`, `@5r`, ...) inline, e.g. `@5r%s@%%drを手に入れた！`: colour change (verified on screen; `@%%dr` gets its
+  number from a second printf).
+- `[ < (` and `] > )` were colour codes in dialogue; the English build disables that (`drawing.md`).
 - Full-width spaces (U+3000) pad and centre many strings.
 
 ## Name entry

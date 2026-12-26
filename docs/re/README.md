@@ -11,7 +11,8 @@ re-proves the structural claims against the dump.
 
 | File | Covers | State |
 |---|---|---|
-| `eboot.md` | decrypting and signing EBOOT.BIN, string references, font drawing, free space | verified, buffer limits guessed |
+| `eboot.md` | decrypting and signing EBOOT.BIN, string references | verified |
+| `drawing.md` | how text is drawn and placed, the font and layout hooks, growing the EBOOT, boxes | verified by marker, stress and torture builds |
 | `text.md` | encodings, control codes, every data file that holds text, record layouts | verified, control codes partly guessed |
 | `archives.md` | `.enc` archives (LZO1X) | verified (unpack and byte-identical repack) |
 | `events.md` | `.evt` event scripts | verified (parse), loader limits guessed |

@@ -6,6 +6,7 @@
 One entry per string: id, box (its column or window), speaker (event pages), size (bytes its field holds),
 jp, en. Line breaks are [n].
 """
+import contextlib
 import io
 import json
 import os
@@ -26,20 +27,27 @@ import gametext  # noqa: E402
 SCRIPT = ROOT / "script"
 
 
+@contextlib.contextmanager
+def quiet():
+    """pyeboot prints from C: park fd 1 while it runs."""
+    sys.stdout.flush()
+    saved = os.dup(1)
+    with open(os.devnull, "w") as null:
+        os.dup2(null.fileno(), 1)
+    try:
+        yield
+    finally:
+        os.dup2(saved, 1)
+        os.close(saved)
+
+
 def decrypt(blob):
-    """The plain ELF of a ~PSP EBOOT. pyeboot takes paths and prints from C, so fd 1 is parked."""
+    """The plain ELF of a ~PSP EBOOT (pyeboot takes paths)."""
     with tempfile.TemporaryDirectory() as tmp:
         src, dst = Path(tmp, "EBOOT.BIN"), Path(tmp, "eboot.elf")
         src.write_bytes(blob)
-        sys.stdout.flush()
-        saved = os.dup(1)
-        with open(os.devnull, "w") as null:
-            os.dup2(null.fileno(), 1)
-        try:
+        with quiet():
             pyeboot.decrypt(str(src), str(dst))
-        finally:
-            os.dup2(saved, 1)
-            os.close(saved)
         return dst.read_bytes()
 
 

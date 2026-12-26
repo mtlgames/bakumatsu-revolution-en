@@ -2,7 +2,8 @@
 
     python -X utf8 tools/eboot_refs.py work/recon/eboot.elf
 
-Library: segments(elf), refs(elf) -> {target vaddr: [(kind, site vaddr)]}, to_off(segments, vaddr).
+Library: segments(elf), refs(elf) -> {target vaddr: [("word", site) or ("code", lui sites, lower-half site)]},
+to_off(segments, vaddr).
 """
 import collections
 import struct
@@ -40,32 +41,35 @@ def relocations(elf):
 
 
 def refs(elf):
-    """{target vaddr: [(kind, site vaddr)]} for data words and lui/addiu(or lw) pairs."""
+    """{target vaddr: [("word", site) or ("code", (lui site, ...), lower-half site)]}. Several luis share one lower
+    half where code paths join: the table lists them all before it. A lower half without its own entry there belongs
+    to the nearest lui above that sets its base register, and to the luis listed with that one."""
     segs = segments(elf)
+    table = [(segs[info >> 8 & 0xFF][1] + where, info & 0xFF, segs[info >> 16 & 0xFF][1])
+             for where, info in relocations(elf)]
+    word = {site: struct.unpack_from("<I", elf, to_off(segs, site))[0] for site, _, _ in table}
+    luis = {site: word[site] >> 16 & 31 for site, kind, _ in table if kind == R_HI16}
+    listed, waiting = {}, []  # lui: the luis of its register listed with it
     out = collections.defaultdict(list)
-    hi = []  # HI16 sites waiting for their LO16
-    for where, info in relocations(elf):
-        kind = info & 0xFF
-        site = segs[info >> 8 & 0xFF][1] + where
-        base = segs[info >> 16 & 0xFF][1]
-        off = to_off(segs, site)
-        word = struct.unpack_from("<I", elf, off)[0]
+    lone = []
+    for site, kind, base in table:
         if kind == R_32:
-            out[(base + word) & 0xFFFFFFFF].append(("word", site))
+            out[(base + word[site]) & 0xFFFFFFFF].append(("word", site))
         elif kind == R_HI16:
-            hi.append((site, word, base))
+            waiting.append(site)
         elif kind == R_LO16:
-            low = (word & 0xFFFF) - ((word & 0x8000) << 1)
-            for hsite, hword, hbase in hi:
-                out[(hbase + ((hword & 0xFFFF) << 16) + low) & 0xFFFFFFFF].append(("hi/lo", hsite))
-            if not hi:
-                last = out.get("last")
-                if last:
-                    out[(base + (last << 16) + low) & 0xFFFFFFFF].append(("lo", site))
-            else:
-                out["last"] = hi[-1][1] & 0xFFFF
-            hi = []
-    out.pop("last", None)
+            for lui in waiting:
+                listed[lui] = tuple(x for x in waiting if luis[x] == luis[lui] and word[x] == word[lui])
+            own = [x for x in waiting if luis[x] == word[site] >> 21 & 31]
+            waiting = []
+            lone.append((site, base, own[-1] if own else None))
+    for site, base, lui in lone:
+        if lui is None:
+            lui = site - 4
+            while luis.get(lui) != word[site] >> 21 & 31:
+                lui -= 4
+        low = (word[site] & 0xFFFF) - ((word[site] & 0x8000) << 1)
+        out[(base + ((word[lui] & 0xFFFF) << 16) + low) & 0xFFFFFFFF].append(("code", listed[lui], site))
     return out
 
 
@@ -75,7 +79,7 @@ def main():
     for s in segs:
         print("segment off=%#x vaddr=%#x filesz=%#x memsz=%#x" % s)
     r = refs(elf)
-    kinds = collections.Counter(k for v in r.values() for k, _ in v)
+    kinds = collections.Counter(x[0] for v in r.values() for x in v)
     print(len(r), "targets", dict(kinds))
 
 

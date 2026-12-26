@@ -1,11 +1,23 @@
 {
+ "chest": [
+  148,
+  19
+ ],
  "coop": [
   14,
   27
  ],
+ "coop_lobby": [
+  141,
+  5
+ ],
  "coop_normal": [
   18,
   21
+ ],
+ "coop_rooms": [
+  22,
+  24
  ],
  "create": [
   85,
@@ -131,6 +143,10 @@
   130,
   2
  ],
+ "friends": [
+  41,
+  5
+ ],
  "game_over": [
   142,
   15
@@ -183,6 +199,18 @@
   18,
   27
  ],
+ "profile_2": [
+  61,
+  15
+ ],
+ "profile_3": [
+  86,
+  9
+ ],
+ "profile_comment": [
+  41,
+  10
+ ],
  "profile_view": [
   38,
   21
@@ -214,6 +242,10 @@
  "shop_items": [
   58,
   11
+ ],
+ "shop_quantity": [
+  67,
+  13
  ],
  "shop_sell": [
   41,
@@ -275,6 +307,10 @@
   70,
   27
  ],
+ "synth_attribute": [
+  83,
+  30
+ ],
  "synth_howto": [
   71,
   19
@@ -282,6 +318,18 @@
  "synth_howto_weapons": [
   87,
   13
+ ],
+ "synth_mix": [
+  85,
+  2
+ ],
+ "synth_quantity": [
+  96,
+  15
+ ],
+ "synth_strengthen": [
+  77,
+  22
  ],
  "title_menu": [
   69,
