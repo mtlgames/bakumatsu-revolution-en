@@ -13,7 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def run(cmd):
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    # stdin=DEVNULL: a harness may start this with no valid stdin handle, which capture_output can't inherit (WinError 6)
+    r = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace")
     return cmd[-1], r.returncode, (r.stdout + r.stderr).strip()
 
 
