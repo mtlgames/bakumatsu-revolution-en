@@ -35,6 +35,16 @@ KEEP_POINTER = """
     jr $ra
     sw $a1, 2($a0)              # a0 = window + 0x82
 """
+# x positions moved to make room for whole words: {instruction: (its number, ours)}
+PLACES = {0x72BF8: (0x8C, 0x7E),  # profile page 3: the job names, further from the icons
+          0x3E0D0: (0x1E, 0x02),  # attribute window: the new element right after the arrow
+          # goal, place and reward of a quest, nearer their labels: newsstand (three rows), co-op room, dungeon menu
+          0x7AB74: (0x142, 0x132), 0x7ABA4: (0x142, 0x132), 0x7AC10: (0x142, 0x132),
+          0x78218: (0x13D, 0x12D), 0x4EAFC: (0x137, 0x127),
+          0x7A740: (0x2A, 0x22), 0x7A760: (0x74, 0x70),  # quest list: Solo/Co-op Quest, and the word Difficulty
+          0x7C354: (0x11E, 0x11A),  # shop: the price column, so that "ryo" stays inside the window
+          # dojo lessons: R Fast-Forward and the square's Show/Hide Window, ending at x 475 like in the other scenes
+          0x6EEC8: (433, 398), 0x6EEE4: (417, 382), 0x6EF00: (305, 270), 0x6EF1C: (289, 254)}
 SCALES = 0x197410
 STRINGS = (0x228000, 0x234000)
 
@@ -345,9 +355,10 @@ def long_table(texts):
     return struct.pack(f"<{len(out)}I", *out) + bytes(strings)
 
 
-def install(elf, long_texts=(), moved=None):
+def install(elf, long_texts=(), moved=None, split=None):
     """Add the font, the hooks and the strings to an eboot.Eboot. long_texts: the strings behind the expansion
-    codes, by index. moved: {vaddr of an EBOOT string: its new bytes}, the ones that outgrew their place."""
+    codes, by index. moved: {vaddr of an EBOOT string: its new bytes}, the ones that outgrew their place.
+    split: {code site: bytes}, references that get a text of their own."""
     advances, offsets, glyphs = latinfont.blob()
     special = struct.pack(f"<{len(latinfont.SPECIAL) + 1}H", *map(ord, latinfont.SPECIAL), 0)
     names = {"CONVERT": CONVERT, "NEW_GLYPH": NEW_GLYPH, "SCALES": SCALES,
@@ -358,6 +369,11 @@ def install(elf, long_texts=(), moved=None):
         elf.add(bytes(max(0, STRINGS[0] - elf.here())))
         elf.repoint({old: elf.add(raw + b"\0") for old, raw in elf.with_neighbours(moved).items()})
         assert elf.here() <= STRINGS[1], hex(elf.here())
+    for site, raw in (split or {}).items():
+        elf.point(site, elf.add(raw + b"\0"))
+    for site, (old, new) in PLACES.items():
+        assert elf.word(site) & 0xFFFF == old, hex(site)
+        elf.put(site, elf.word(site) & 0xFFFF0000 | new)
     names["LONG"] = elf.add(long_table(long_texts))
     convert = elf.asm(CONVERT_STUB.replace("NSIZES", str(len(latinfont.SIZES))), names)
     for site in CONVERT_CALLS:

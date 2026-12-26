@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "ダンジョン内では@3r方向キー@1rで移動、[n]@3r○ボタン@1rで攻撃、@3r△ボタン@1rで[n]メニューウィンドウを開くんだよ。",
-  "en": ""
+  "en": "In a dungeon, you move with the[n]@3rdirectional buttons@1r, attack with @3r○@1r[n]and open the menu window with @3r△@1r."
  },
  {
   "id": "T04_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rＲボタン@1rを押しながら@3r方向キー@1rで[n]簡単に斜め移動ができるよ。",
-  "en": ""
+  "en": "Hold down @3rR@1r and press the[n]@3rdirectional buttons@1r to move[n]diagonally. Easy!"
  },
  {
   "id": "T04_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "敵と隣接している場合は[n]敵がいる方向を押しても攻撃するんだ！",
-  "en": ""
+  "en": "If an enemy's right next to you,[n]just press toward it to attack!"
  },
  {
   "id": "T04_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "きみが行動すると[n]敵も行動するんだよ。",
-  "en": ""
+  "en": "When you do something,[n]the enemies do something, too."
  },
  {
   "id": "T04_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "だから無駄な行動はしちゃダメっ！[n]一瞬の油断が命とりなんだよっ！",
-  "en": ""
+  "en": "So no wasting moves, okay!?[n]Let your guard down for one second[n]and you're done for!"
  },
  {
   "id": "T04_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "だけど、@3r□ボタン@1rを押しながら[n]@3r方向キー@1rでの方向転換は[n]行動にはカウントされないからね。",
-  "en": ""
+  "en": "But turning around by holding @3r□@1r[n]and pressing the @3rdirectional buttons@1r[n]doesn't count as a move."
  }
 ]

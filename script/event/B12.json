@@ -4,83 +4,83 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "ね～　ね～　それなに？",
-  "en": ""
+  "en": "Heeey, heeey, what's that?"
  },
  {
   "id": "B12_p01",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ん！？　なんだ？　おまえ？[n]これか？[n]ちょこれいとだよ。",
-  "en": ""
+  "en": "Hm!? What's up, kid?[n]This here?[n]It's called chocolate."
  },
  {
   "id": "B12_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "ちょこれいと？[n]それっておいしいの？",
-  "en": ""
+  "en": "Choc-o-late?[n]Is it yummy?"
  },
  {
   "id": "B12_p03",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ん？　あぁ、[n]ほらよ、好きなだけ食いな。",
-  "en": ""
+  "en": "Hm? Yeah.[n]Here, eat as much as you want."
  },
  {
   "id": "B12_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "わ～い、わ～い、[n]ありがとう♪[n]おにいちゃん、優しいね♪",
-  "en": ""
+  "en": "Yaaay, yaaay![n]Thank you♪[n]You're so nice, mister♪"
  },
  {
   "id": "B12_p05",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ははは、ありがとよ。[n]はぁ、まいったなぁ、[n]子供は苦手なんだけど・・・",
-  "en": ""
+  "en": "Hahaha, why, thanks.[n](Sigh) Oh, boy.[n]I'm no good with kids..."
  },
  {
   "id": "B12_p06",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "そうだ、@3r金平糖@1r、も食うか？",
-  "en": ""
+  "en": "Hey, want some @3rKonpeito@1r, too?"
  },
  {
   "id": "B12_p07",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r金平糖@1r？",
-  "en": ""
+  "en": "@3rKonpeito@1r?"
  },
  {
   "id": "B12_p08",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "あぁ、これも、甘くて[n]おいしぃ・・・って、[n]あれ、どこいっちまったかなぁ・・・",
-  "en": ""
+  "en": "Yeah, these are sweet and tasty too...[n]Huh? Hang on.[n]Now where'd I leave 'em..."
  },
  {
   "id": "B12_p09",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r金平糖@1r♪[n]食べたい、食べたい、食べたい♪",
-  "en": ""
+  "en": "@3rKonpeito@1r♪[n]I want some, I want some,[n]I want some♪"
  },
  {
   "id": "B12_p10",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "あぁ、わかったわかったよ。[n]ちょっと待ってろよ、[n]すぐに持ってくるからな。",
-  "en": ""
+  "en": "Okay, okay, I got it.[n]Just hang on.[n]I'll be right back with some."
  },
  {
   "id": "B12_p11",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "はぁ、[n]だから子供は苦手なんだよ。[n]よし、お前、行くぞ！",
-  "en": ""
+  "en": "(Sigh)[n]This is why I'm no good with kids.[n]All right, you, let's go!"
  }
 ]

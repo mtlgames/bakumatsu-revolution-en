@@ -33,7 +33,7 @@ def grown():
 
     r = gametext.run(files, elf, longest)
     patcher = eboot.Eboot(r.out[gametext.EBOOT])
-    vwf.install(patcher, r.long, r.moved)
+    vwf.install(patcher, r.long, r.moved, r.split)
     return elf, r, patcher, patcher.build()
 
 
@@ -65,7 +65,8 @@ def test_moved_strings(grown):
         assert refs[vaddr], hex(vaddr)
         for ref in refs[vaddr]:
             for address in targets(ref):
-                assert string(new, address) == raw, (hex(vaddr), ref)
+                assert string(new, address) == r.split.get(ref[-1], raw), (hex(vaddr), ref)
+    assert len(r.split) == 3
     assert all(len(x) == 1 for x in uppers.values())
 
 

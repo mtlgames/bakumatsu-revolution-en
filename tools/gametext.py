@@ -48,6 +48,8 @@ EBOOT_JUNK = (0x152724, 0x152728, 0x1722C4, 0x172EA4, 0x172F20, 0x172F2C, 0x172F
 # character tables (line-break rules, kana and Shift-JIS/Unicode conversion, two copies in .data): Japanese
 # characters that are data, not text
 EBOOT_NOT_TEXT = ((0x15C004, 0x169400), (0x173B44, 0x194154))
+# one particle used in several sentences: {file offset: {id suffix: the lower-half sites that get their own English}}
+EBOOT_SPLIT = {0x15A564: {"uses": (0x8CD9C,), "cured": (0x8D578, 0x8D70C)}}  # は: X uses Y / X recovers from Y
 EBOOT_BASE = 0x74  # file offset of vaddr 0
 EBOOT_DEBUG =((0x158924, 0x158D80),)  # network state names: translated, but probably never drawn
 
@@ -81,11 +83,12 @@ def stored(s, codec="cp932"):
 
 class Result:
     """long: the texts behind the expansion codes (vwf.py), by index; moved: {EBOOT vaddr: bytes} of the strings
-    that outgrew their place. build.py gives both to vwf.install."""
+    that outgrew their place; split: {code site: bytes} of the EBOOT_SPLIT strings. build.py gives all to
+    vwf.install."""
 
     def __init__(self, sub):
         self.sub, self.entries, self.out, self.spans = sub, {}, {}, {}
-        self.long, self.moved = [], {}
+        self.long, self.moved, self.split = [], {}, {}
 
     def fit(self, raw, size):
         """raw, or the expansion code for it when it is longer than its field."""
@@ -275,6 +278,10 @@ def eboot(r, elf):
                 r.moved[off - EBOOT_BASE] = new
                 new = b""
             data[off:off + slot + 1] = new.ljust(slot + 1, b"\0")
+        for suffix, sites in EBOOT_SPLIT.get(off, {}).items():
+            own = r.text("eboot", f"eb_{off:06x}_{suffix}", jp, box, size=slot, refs=len(sites))
+            if own != en:
+                r.split.update(dict.fromkeys(sites, stored(own)))
     r.out[EBOOT] = bytes(data)
 
 

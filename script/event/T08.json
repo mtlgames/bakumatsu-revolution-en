@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "町でもダンジョンでも[n]@3r△ボタン@1rを押すと[n]@3rメニューウィンドウ@1rが開くんだ。",
-  "en": ""
+  "en": "In town or in a dungeon,[n]pressing @3r△@1r opens the[n]@3rmenu window@1r."
  },
  {
   "id": "T08_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "特にダンジョンでは[n]メニューウィンドウの操作を知らないと[n]敵の餌食になってしまうからね。",
-  "en": ""
+  "en": "In a dungeon most of all, if you[n]don't know how the menu window[n]works, the enemies'll eat you up!"
  },
  {
   "id": "T08_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "だからしっかりと覚えておくの！[n]@3r△ボタン@1rで@3rメニューウィンドウ@1r、[n]@3r△ボタン@1rで@3rメニューウィンドウ@1rだよ。",
-  "en": ""
+  "en": "So learn it good and proper![n]@3r△@1r for the @3rmenu window@1r,[n]@3r△@1r for the @3rmenu window@1r."
  },
  {
   "id": "T08_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "大事なことだから二回言ったよ！",
-  "en": ""
+  "en": "It's important, so I said it twice!"
  },
  {
   "id": "T08_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "メニューウィンドウでは[n]@3r道具@1r、@3r技@1r、@3r合成@1r、@3r状態@1r、@3r冒険記録@1r、[n]を選べるんだ。",
-  "en": ""
+  "en": "In the menu window you can pick[n]@3rItems@1r, @3rSkills@1r, @3rSynthesis@1r, @3rStatus@1r[n]or @3rAdventure Log@1r."
  },
  {
   "id": "T08_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "それぞれの内容は別で説明するから[n]そっちを確認してね！",
-  "en": ""
+  "en": "Each one has its own lesson,[n]so go and check those, too!"
  }
 ]

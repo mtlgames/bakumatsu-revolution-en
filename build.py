@@ -58,13 +58,16 @@ def collect(sub):
     import eboot
     import extract
     import gametext
+    import gfx
     import vwf
 
     files, elf = extract.originals()
     r = gametext.run(files, elf, sub)
     patched = eboot.Eboot(r.out.pop(gametext.EBOOT))
-    vwf.install(patched, r.long, r.moved)
+    vwf.install(patched, r.long, r.moved, r.split)
+    gfx.place_cutouts(patched)
     out = {path: data for path, data in r.out.items() if data != files[path]}
+    out |= gfx.insert({**files, **out})
     out[gametext.EBOOT] = sign(patched.build())
     return out
 

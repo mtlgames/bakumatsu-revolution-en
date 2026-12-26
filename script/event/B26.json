@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "今回の依頼は奥深き山道の[n]近くに住む主婦からだ。",
-  "en": ""
+  "en": "This quest comes from a housewife[n]who lives near the[n]Deep Mountain Path."
  },
  {
   "id": "B26_p01",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "なんでも、そのご婦人が見た妖怪は[n]目の数が一つだったそうなんだ。",
-  "en": ""
+  "en": "The way she tells it, the yokai[n]she saw had just one eye."
  },
  {
   "id": "B26_p02",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "だけど、そのご主人が見た妖怪は[n]目が多かったらしいんだ。",
-  "en": ""
+  "en": "But the yokai her husband saw[n]had lots of eyes, it seems."
  },
  {
   "id": "B26_p03",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "それで、やれ妖怪の目は多いだの、[n]いや目は少ないだので[n]夫婦喧嘩になってしまったそうでな。",
-  "en": ""
+  "en": "So it was \"Yokai have lots of eyes!\"[n]and \"No, hardly any!\" until they had[n]a full-blown marital spat."
  },
  {
   "id": "B26_p04",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "夫婦喧嘩は犬も食わないって言うから[n]本当は放置の方がいいんだけど[n]こうして依頼が来ちまったからなぁ。",
-  "en": ""
+  "en": "Only a fool gets in the middle of[n]a couple's quarrel, so I'd leave[n]it be... but here's their request."
  },
  {
   "id": "B26_p05",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "そういうわけなんで、[n]ちょっと調べに行ってくれよ。",
-  "en": ""
+  "en": "And there you have it.[n]Go take a look for them, will you?"
  }
 ]

@@ -4,90 +4,90 @@
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "よぉ、ママ。[n]どうだい、調子は？",
-  "en": ""
+  "en": "Yo, Mama.[n]How's business?"
  },
  {
   "id": "B17_p01",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "いらっしゃいませ～[n]ってまた、あんたなの？",
-  "en": ""
+  "en": "Welcome, come right iiin![n]...Oh, please. You again?"
  },
  {
   "id": "B17_p02",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "まぁ、おかげさまで、[n]あの子が来てからお客さんも、[n]どんどん増えちゃって・・・",
-  "en": ""
+  "en": "Well, thanks to you, we've had more[n]and more customers ever since[n]that girl came..."
  },
  {
   "id": "B17_p03",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "へぇ～、そりゃあよかった。",
-  "en": ""
+  "en": "Heh, glad to hear it."
  },
  {
   "id": "B17_p04",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "今、ちょっと買い物に、[n]出てもらっているんだけどね。",
-  "en": ""
+  "en": "She's just out doing a little[n]shopping for me right now."
  },
  {
   "id": "B17_p05",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "あ！　そうだ！[n]ねぇ、[n]ちょっと頼みごとがあるんだけど。",
-  "en": ""
+  "en": "Oh! That's right![n]Say,[n]I have a little favor to ask."
  },
  {
   "id": "B17_p06",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "頼みごと？",
-  "en": ""
+  "en": "A favor?"
  },
  {
   "id": "B17_p07",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "あたしのね、@3r昔の写真@1r、をね、[n]どこかに落としちゃったみたいなのよ。[n]それを探してきてくれないかしら？",
-  "en": ""
+  "en": "You see, I seem to have dropped an[n]@3rold photo@1r of myself somewhere.[n]You'll go and find it, won't you?"
  },
  {
   "id": "B17_p08",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "まぁ、ママの頼みごとじゃあ、[n]断るわけにはいかないか。",
-  "en": ""
+  "en": "Well, if it's Mama asking,[n]guess I can't say no."
  },
  {
   "id": "B17_p09",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "それにしても・・・[n]ママの@3r昔の写真@1r？",
-  "en": ""
+  "en": "Still...[n]An @3rold photo@1r of Mama?"
  },
  {
   "id": "B17_p10",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "拾ったやつのほうが心配だ・・・",
-  "en": ""
+  "en": "I'm more worried about whoever[n]picked it up..."
  },
  {
   "id": "B17_p11",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "な、なんですって！！！",
-  "en": ""
+  "en": "Wh-What did you say!!!"
  },
  {
   "id": "B17_p12",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ははは、[n]さぁ、さっさと探しに行くか！",
-  "en": ""
+  "en": "Hahaha![n]Come on, let's hurry up and find it!"
  }
 ]

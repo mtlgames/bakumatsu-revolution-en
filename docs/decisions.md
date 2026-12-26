@@ -15,5 +15,16 @@ D1-D9 are the owner's standing answers, given in the harness prompt on 2026-12-2
 | D5 | 2026-12-27 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the Japanese logo only if it has no official English version |
 | D6 | 2026-12-27 | Specs and plans | need approval, pre-approved | Pre-approved, every checkpoint included |
 | D7 | 2026-12-27 | Existing saves | given, none | None: build the debug tool as usual |
-| D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
+| D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` (`tools/review.py`; model: see below) |
 | D9 | 2026-12-27 | Publishing | release, stop at the zip | Never run `gh release create` or change the repo's visibility; the run ends at a built and verified release zip |
+
+## Choices made while translating (phase 6, 2026-12-27, pre-approved run; the owner can change any of them)
+
+- **Review model:** plain `codex`, with the CLI's own default model. `codex:gpt-5.5` is refused on this account ("not
+  supported when using Codex with a ChatGPT account").
+- **Job names are gender-neutral** (Blade, Monk, Gunner, Ascetic, Ruler...): a hero of either sex can take any job.
+- **Counters without an English word** (個, the を after a sum) are a single blank; 頁 in the page counter is erased.
+- **Weapon and shield puns** get a new English pun when the literal name carries none ("Fiefdom Come", "Blind Date").
+- **"White of the eye" pair:** `Hyakume's Eye White` / `Hyakume's White Eye` keep the 白目/白眼 mirror; "Sclera" loses it.
+- **Pictures:** brush lettering for headings, plates and signs, plain sans for button hints; the shop street's signs are
+  English too (General Store, New Arrivals, Dango, Pawn). The logo stays Japanese (D5).

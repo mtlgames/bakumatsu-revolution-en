@@ -4,27 +4,27 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "あのね、@3r寄宿舎@1rっていうのは[n]きみがお世話になってる所なんだよ。",
-  "en": ""
+  "en": "So, you know the @3rLodgings@1r?[n]That's where you're staying!"
  },
  {
   "id": "T14_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "きみの拠点になる場所なんだよ。[n]そこではいろんなことができるんだ。",
-  "en": ""
+  "en": "It's your very own home base![n]You can do all sorts of things there."
  },
  {
   "id": "T14_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "寄宿舎では[n]@3r倉庫@1r、@3r金庫@1r、@3rプロフィール@1r、@3r職業変更@1r、[n]を選べるんだ。",
-  "en": ""
+  "en": "At the Lodgings you can pick[n]@3rStorage@1r, @3rVault@1r, @3rProfile@1r[n]or @3rChange Job@1r."
  },
  {
   "id": "T14_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "それぞれの内容は別で説明するから[n]そっちを確認してね！",
-  "en": ""
+  "en": "Each one has its own lesson,[n]so go and check those, too!"
  }
 ]

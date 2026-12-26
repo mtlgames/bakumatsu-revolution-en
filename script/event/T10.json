@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rメニューウィンドウ@1rから選べる[n]@3r技@1rは@3r技ポイント@1rを消費して[n]使用することができるよ。",
-  "en": ""
+  "en": "The @3rSkills@1r you pick in the[n]@3rmenu window@1r[n]use up @3rSP@1r."
  },
  {
   "id": "T10_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rメニューウィンドウ@1rは[n]@3r△ボタン@1rを押すと[n]開くことができるからね。",
-  "en": ""
+  "en": "You can open the @3rmenu window@1r[n]by pressing @3r△@1r, okay?"
  },
  {
   "id": "T10_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r技@1rは@3r武器@1rや@3r防具@1rに[n]固定でついてるんだ。",
-  "en": ""
+  "en": "The @3rSkills@1r on a @3rweapon@1r[n]or a @3rshield@1r are fixed.[n]You can't change them."
  },
  {
   "id": "T10_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r法僧@1rの@3r法力@1rも技だから[n]ここから使用するんだよ。",
-  "en": ""
+  "en": "The @3rMonk@1r's @3rholy magic@1r is a skill, too,[n]so this is where you use it."
  },
  {
   "id": "T10_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "技は威力がとても強かったりするよ。[n]使うタイミングによっては[n]危機から脱出できるんだ。",
-  "en": ""
+  "en": "Some skills are super powerful.[n]Use one at the right time, and it[n]can get you out of a tight spot!"
  },
  {
   "id": "T10_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "だから技をいつ使うか[n]回復させる道具を持ち込むかとか[n]いろいろと考えなきゃいけないんだよ。",
-  "en": ""
+  "en": "So when should you use a skill?[n]Should you bring items to get SP[n]back? There's lots to think about!"
  }
 ]

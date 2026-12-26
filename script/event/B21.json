@@ -4,34 +4,34 @@
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "おう、どうした。[n]何をしたらいいか困ってるって顔だな。",
-  "en": ""
+  "en": "Hey, what's the matter?[n]You look like you don't know[n]what to do with yourself."
  },
  {
   "id": "B21_p01",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "そういう時はこれだな。",
-  "en": ""
+  "en": "This is just the thing for that."
  },
  {
   "id": "B21_p02",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "予習、復習、自習に改宗・・・[n]いや、改宗はできなかったか。",
-  "en": ""
+  "en": "Review, preview, self-study,[n]conversion...[n]No, wait, you can't convert here."
  },
  {
   "id": "B21_p03",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "まあ、なんだ。[n]この依頼はいろいろ試すには[n]もってこいだぞ。",
-  "en": ""
+  "en": "Well, anyway.[n]This quest is just right[n]for trying things out."
  },
  {
   "id": "B21_p04",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "さ、行ってこい！",
-  "en": ""
+  "en": "Go on, off you go!"
  }
 ]

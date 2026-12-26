@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "よぉ、元気か？",
-  "en": ""
+  "en": "Yo. How's it goin'?"
  },
  {
   "id": "B13_p01",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ちょっと頼みたいことがあるんだ。",
-  "en": ""
+  "en": "Got a little favor to ask you."
  },
  {
   "id": "B13_p02",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "この前、出かけた時に、[n]昔、千葉道場でもらった、[n]@3r皆伝書@1rを落としちまったみたいなんだ。",
-  "en": ""
+  "en": "Last time I went out, I think I dropped[n]my @3rMastery Certificate@1r, the one[n]I got way back at the Chiba Dojo."
  },
  {
   "id": "B13_p03",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "いや、別にもう必要ないんだけどな。[n]昔のダチとの思い出の品でね。",
-  "en": ""
+  "en": "Nah, it's not like I need it anymore.[n]It's just a memento of some old pals."
  },
  {
   "id": "B13_p04",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ん？　ダチか？[n]タケチとイゾーってんだが・・・[n]知ってるのか？",
-  "en": ""
+  "en": "Hm? My pals?[n]They're called Takechi and Izo...[n]What, you know 'em?"
  },
  {
   "id": "B13_p05",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ふ～ん、そっか。[n]まぁ、いいや、頼んだぜ！",
-  "en": ""
+  "en": "Huh. That so?[n]Well, whatever. I'm counting on you!"
  }
 ]

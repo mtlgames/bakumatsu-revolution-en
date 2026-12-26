@@ -25,9 +25,11 @@ TEXT = os.path.join(ROOT, "work", "TEXT.tsv")
 CODES = re.compile(r"@[0-9]r|@%%dr")
 # data strings with a second, tighter box: the four orbs of the attribute screen
 ALSO = {f"item_{n:03}_name": ("item_orb",) for n in range(9, 13)}
+# recipe scrolls: never gear or a material, so they miss the tightest lists of item_name
+SCROLLS = {f"item_{n}_name" for n in range(296, 441)}
 # the widest value the game puts in each conversion; a %s is a name of the box NAMES says
 VALUES = [(re.compile(r"%0?\d*d"), "999"), (re.compile(r"%%"), "%")]
-NAMES = {"log": "item_name", "popup_item": "element_change", "popup_job": "job_name"}
+NAMES = {"log": "item_scroll", "popup_item": "element_change", "popup_job": "job_name"}
 LAST_LINE = {"event": 236}  # the page-turn petal sits at the end of the last of three lines
 
 # ids "td_NNN": numbers and ranges
@@ -52,7 +54,7 @@ EBOOT = {
     "item_line": "151d38 151d44", "item_element": "151d8c", "job_letter": "151d50 151d54 151d58",
     "element": "151cf8 151cfc 151d00 151d04 151d08 151d0c", "ailment": "151bc0 151bc8 151bcc 151bd4 151bdc 151d10",
     "element_change": "157dcc 157dd0 157dd4 157dd8 157ddc", "element_label": "151e80",
-    "money": "151c10", "unit": "151c18 151e50 152538 152558 159a14 159914", "unit_price": "159b10",
+    "money": "151c10", "unit": "151c18 151e50 152558 159a14", "reward": "152538 159914", "unit_price": "159b10",
     "status_label": "1520a8 1520b0 1520b8", "status_stat": "1520c0 1520c4 1520cc 1520d4 1520dc 1520e0",
     "yes": "15211c 151220 1598d4", "no": "152124 151228 1598dc",
     "quest_head": "159944 159950", "quest_rank": "1599a0",
@@ -74,17 +76,17 @@ EBOOT = {
     "quantity": "151da4", "quantity_unit": "151dc0 159cec",
     "create_confirm": "159194", "popup": "151bf8 1591c8 1591e8 159204 15989c 1598c4 159978 1599c0 1599d8 159a18 159b14 159b34 159b48 "
              "159b6c 159b90 159c54 159c6c 159c80 159c94 159ca4 159cbc 159d00 159d24 159d60 159ee8 159f34",
-    "popup_item": "151e64 151eb0 151ecc 151ef4 151f88 151fa0 151fb8 151fd8 159bb0 159bc4",
+    "popup_item": "151e64 151ea8 1595e8 151eb0 151ecc 151ef4 151f88 151fa0 151fb8 151fd8 159bb0 159bc4",
     "log": "152250 15225c 152278 15228c 15229c 1522b4 1522cc 1522d4 1522e4 1523dc 1523f8 1525e0 1525f8 15a2a0 15a2a4 "
            "15a2ac 15a2b4 15a2ec 15a304 15a30c 15a320 15a32c 15a33c 15a34c 15a35c 15a378 15a388 15a39c 15a3bc 15a3d4 "
            "15a3ec 15a404 15a420 15a438 15a450 15a468 15a484 15a49c 15a4b8 15a4d0 15a4e8 15a4fc 15a514 15a52c 15a544 "
-           "15a554 15a564 15a568 15a57c 15a594 15a5a0 15a5bc 15a5c8 15a5dc 15a5f0 15a5fc 15a608 15a614 15a61c 15a634 "
+           "15a554 15a564 15a564_uses 15a564_cured 15a568 15a57c 15a594 15a5a0 15a5bc 15a5c8 15a5dc 15a5f0 15a5fc 15a608 15a614 15a61c 15a634 "
            "15a644 15a65c 15a674 15a784",
 }
-# Punctuation, digits and conversions with nothing to translate
+# Punctuation, digits and conversions with nothing to translate, and the numerals of the room list
 SYMBOLS = ("15037c 151e48 151e94 151eac 151ee0 151f9c 15212c 152134 15213c 152144 152550 157eb8 1593e8 159400 15945c "
            "159bdc 159624 15962c 159634 15963c 159644 15964c 159654 15965c 159664 15966c 159674 159680 15968c 159698 "
-           "1596a4 1596b0 1596bc 1596c8 1596d4 1596e0 151ea8 1595e8")
+           "1596a4 1596b0 1596bc 1596c8 1596d4 1596e0")
 # Never drawn by the game: no code refers to them, they go to the debug log, their screen has no caller, or they name
 # a dungeon record (no dungeon scene's draw log has them: the name on screen is a picture)
 UNDRAWN = ("14ec8c 14eddc 15032c 150358 150374 150948 150b8c 150c5c 1511a8 151cd8 152024 159358 15937c 159484 15b97c "
@@ -118,6 +120,13 @@ def groups_of():
     return out
 
 
+def data_groups(entry):
+    """The groups of an entry of the data tables, whose "box" field names its group."""
+    if entry["id"] in SCROLLS:
+        return ["item_scroll"]
+    return [entry["box"], *ALSO.get(entry["id"], ())]
+
+
 def entries():
     for path in sorted(glob.glob(os.path.join(ROOT, "script", "**", "*.json"), recursive=True)):
         with open(path, encoding="utf-8") as f:
@@ -137,7 +146,7 @@ def strings():
             used.add(entry["id"])
             groups = known[entry["id"]]
         else:
-            groups = [entry["box"], *ALSO.get(entry["id"], ())]
+            groups = data_groups(entry)
         out += [(entry["id"], group, entry) for group in groups]
     if lost or known.keys() - used:
         sys.exit(f"tools/fit.py: strings in no group: {lost}; ids that don't exist: {sorted(known.keys() - used)}")
@@ -176,7 +185,8 @@ def problems(rows, limits):
         if not en:
             continue
         pixels, count, _ = limits[group]
-        if (size := len(gametext.stored(en))) > vwf.MENU_LIMIT:
+        size = len(gametext.stored(en, "utf-16le")) // 2 if entry["box"] == "textdata" else len(gametext.stored(en))
+        if size > vwf.MENU_LIMIT:
             out.append(f"{id_}: {size} bytes, the game draws {vwf.MENU_LIMIT}")
         lines = lines_of(en)
         count = max(count, entry["jp"].count("[n]") + 1) if group == "popup" else count

@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "・・・　ん？[n]お前さん、しろ～とだな。[n]ま、最初はだれでもそんなもんだ。",
-  "en": ""
+  "en": "...Hm? You're green as grass,[n]aren't you, friend? Well, everybody[n]starts out that way."
  },
  {
   "id": "B1_p01",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "まずは、この依頼を、[n]一人前に、こなせるようになってから、[n]次に進むといい。",
-  "en": ""
+  "en": "Start with this quest here. Once you[n]can pull it off like a proper pro,[n]you can move on to the next."
  },
  {
   "id": "B1_p02",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "ん？　ありゃ・・・",
-  "en": ""
+  "en": "Hm? Well, would you look at that..."
  },
  {
   "id": "B1_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "らんら、らんら、ら～ん♪",
-  "en": ""
+  "en": "La-la-la, la-la-la, laaa♪"
  },
  {
   "id": "B1_p04",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "ははは、[n]相変わらず元気だねぇ～",
-  "en": ""
+  "en": "Hahaha![n]Full of beans as always, that one."
  },
  {
   "id": "B1_p05",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "おっと、さぁさぁ、早くいってきな。",
-  "en": ""
+  "en": "Oops, look at me, chatting away.[n]Go on, off you go!"
  }
 ]

@@ -4,62 +4,62 @@
   "box": "event",
   "speaker": "土方歳三",
   "jp": "食べた人をとりこにするという、[n]@3r恋のあらい@1r。",
-  "en": ""
+  "en": "They say one bite of[n]@3rLovestruck Koi@1r and you're hooked."
  },
  {
   "id": "B9_p01",
   "box": "event",
   "speaker": "土方歳三",
   "jp": "・・・それがあれば・・・",
-  "en": ""
+  "en": "...If only I had that..."
  },
  {
   "id": "B9_p02",
   "box": "event",
   "speaker": "近藤勇",
   "jp": "ふふふ、[n]沖田くん、喜ぶだろうなぁ。",
-  "en": ""
+  "en": "Heh heh heh.[n]Oh, how happy it would make[n]Okita-kun."
  },
  {
   "id": "B9_p03",
   "box": "event",
   "speaker": "土方歳三",
   "jp": "！[n]・・・また盗み見か・・・",
-  "en": ""
+  "en": "![n]...Spying on me again, are you..."
  },
  {
   "id": "B9_p04",
   "box": "event",
   "speaker": "近藤勇",
   "jp": "まぁまぁ、[n]そんな怖い顔しないで下さいよ。",
-  "en": ""
+  "en": "Now, now.[n]There's no need to glare at me[n]like that."
  },
  {
   "id": "B9_p05",
   "box": "event",
   "speaker": "近藤勇",
   "jp": "@3r恋のあらい@1r、のある場所、[n]お教えしますから。[n]その場所はですね・・・",
-  "en": ""
+  "en": "I'll even tell you where to find the[n]@3rLovestruck Koi@1r. The place is..."
  },
  {
   "id": "B9_p06",
   "box": "event",
   "speaker": "土方歳三",
   "jp": "！",
-  "en": ""
+  "en": "!"
  },
  {
   "id": "B9_p07",
   "box": "event",
   "speaker": "近藤勇",
   "jp": "ふふふ、[n]では、私は失礼いたします。",
-  "en": ""
+  "en": "Heh heh heh.[n]Well then, if you will excuse me."
  },
  {
   "id": "B9_p08",
   "box": "event",
   "speaker": "土方歳三",
   "jp": "な、なんどもいうが、[n]わたしが食べたいだけだからな！[n]ふん！",
-  "en": ""
+  "en": "H-How many times must I say it?[n]I only want to eat it myself![n]Hmph!"
  }
 ]

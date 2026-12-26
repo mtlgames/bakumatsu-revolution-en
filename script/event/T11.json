@@ -4,104 +4,104 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "使うことも装備することも[n]できない所持品は[n]@3r合成素材@1rの可能性が高いよ。",
-  "en": ""
+  "en": "If you've got an item you can't use[n]and can't equip, there's a good[n]chance it's a @3rsynthesis material@1r."
  },
  {
   "id": "T11_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "そういう合成素材を見つけたら[n]@3r合成@1rを選んでみるといいよ。",
-  "en": ""
+  "en": "When you find a synthesis material,[n]try picking @3rSynthesis@1r!"
  },
  {
   "id": "T11_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r合成@1rは町で[n]@3rメニューウィンドウ@1rを開くと[n]選ぶことができるんだ。",
-  "en": ""
+  "en": "You can pick @3rSynthesis@1r[n]when you open the @3rmenu window@1r[n]in town."
  },
  {
   "id": "T11_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rメニューウィンドウ@1rは[n]@3r△ボタン@1rを押すと[n]開くことができるからね。",
-  "en": ""
+  "en": "You can open the @3rmenu window@1r[n]by pressing @3r△@1r, okay?"
  },
  {
   "id": "T11_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "例えば@3r錆びた短剣@1r３個と[n]@3r鉄くず@1r５個で[n]@3r短剣@1rが作れるんだよ！",
-  "en": ""
+  "en": "For example, 3 @3rRusty Daggers@1r[n]and 5 @3rIron Scraps@1r[n]make a @3rDagger@1r!"
  },
  {
   "id": "T11_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "強い武器はお店では売ってないから[n]合成で作らなきゃいけないんだ。",
-  "en": ""
+  "en": "Strong weapons aren't sold in the[n]store, so you've got to synthesize[n]them yourself."
  },
  {
   "id": "T11_p06",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "でも合成は失敗することもあるから[n]注意が必要なんだよ。",
-  "en": ""
+  "en": "But synthesis doesn't always work,[n]so be careful!"
  },
  {
   "id": "T11_p07",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "それと武器や防具は[n]能力値を@3r強化@1rすることもできるんだ。",
-  "en": ""
+  "en": "And you can also @3rupgrade@1r[n]weapons and shields to[n]make their stats better."
  },
  {
   "id": "T11_p08",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "武器や防具の強化には[n]@3r強化玉@1rが必要なんだよ。",
-  "en": ""
+  "en": "To upgrade weapons and shields,[n]you need @3rUpgrade Orbs@1r."
  },
  {
   "id": "T11_p09",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "あと@3r属性玉@1rというのもあって[n]こっちは属性を付与したり[n]変えたりできるんだ。",
-  "en": ""
+  "en": "There are @3rElement Orbs@1r, too.[n]Those can add an element[n]or change it."
  },
  {
   "id": "T11_p10",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r属性玉@1rには@3r火@1r、@3r氷@1r、@3r雷@1r、@3r土@1rの[n]４つがあるんだよ。",
-  "en": ""
+  "en": "@3rElement Orbs@1r come in four kinds:[n]@3rFire@1r, @3rIce@1r, @3rBolt@1r and @3rEarth@1r!"
  },
  {
   "id": "T11_p11",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "武器や防具につけた属性によって[n]与えるダメージが増えたり[n]受けるダメージが減ったりするんだ。",
-  "en": ""
+  "en": "The element on your weapon or shield[n]can make you deal more damage,[n]or make you take less."
  },
  {
   "id": "T11_p12",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "でもね、強化や属性付与した装備を[n]合成素材として使うと[n]強化値は初期化されちゃうんだよ。",
-  "en": ""
+  "en": "But if you use upgraded or elemental[n]gear as synthesis material,[n]poof! The upgrades are gone!"
  },
  {
   "id": "T11_p13",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "他にも、ダンジョン内で投げても[n]強化値は初期化されちゃうからね。",
-  "en": ""
+  "en": "And if you throw it in a dungeon,[n]the upgrades are lost, too!"
  },
  {
   "id": "T11_p14",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r強化玉@1rや@3r属性玉@1rで何を強化するか[n]しっかり考える必要があるからね！",
-  "en": ""
+  "en": "So think hard about what to upgrade[n]with your @3rUpgrade Orbs@1r[n]and @3rElement Orbs@1r!"
  }
 ]

@@ -30,6 +30,11 @@ place 32, goal 32; help title 32 (bodies are empty: the help pages are the termi
 enemy name 16 at +4. Bytes after a NUL are authoring residue and are kept. English longer than its field or slot is
 stored elsewhere (`drawing.md`), so field bytes don't limit it; pixels do (`tools/fit.py`).
 
+Dungeon messages are glued from pieces at run time (`Ryoma` + ` is hit with ` + `Poison` + `!`), so the pieces carry the
+spaces. The particle は at `0x15A564` serves three sentences; `EBOOT_SPLIT` gives each its own English (`_uses`,
+`_cured`) through `Eboot.point`. `tests/test_batches.py` joins the common ones. `batches.py fix` strips nothing, but an
+editor may: check pieces that end in a space after editing a TSV.
+
 Item descriptions start with the name's kana reading on their own line (e.g. `こんごうせき\n合成素材として…`). It is
 drawn like the rest (verified: `docs/boxes/shop_items.png`), so English can use all three lines.
 

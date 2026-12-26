@@ -4,34 +4,34 @@
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "おっと、今回はお友達と一緒か。[n]ならこの依頼は楽勝かもしれんな。",
-  "en": ""
+  "en": "Well, well, with friends this time?[n]Then this quest might be a breeze."
  },
  {
   "id": "B25_p01",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "この依頼の目的は[n]ズバリ百目を倒すこと。",
-  "en": ""
+  "en": "Here's the quest, plain and simple:[n]defeat Hyakume."
  },
  {
   "id": "B25_p02",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "なんでも夜な夜な百目が[n]徘徊してるんだとさ。",
-  "en": ""
+  "en": "Word is that Hyakume's been[n]prowling around night after night."
  },
  {
   "id": "B25_p03",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "夜とはいえ、峠を通る人もいるから[n]安全を確保してほしいんだと。",
-  "en": ""
+  "en": "Folks cross that pass at night, too.[n]The client wants you to keep[n]them safe."
  },
  {
   "id": "B25_p04",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "ま、そういうわけだから、[n]よろしく頼むわ。",
-  "en": ""
+  "en": "Anyway, that's how it is.[n]I'm counting on you."
  }
 ]

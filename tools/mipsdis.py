@@ -33,8 +33,8 @@ def site_targets():
         _refs = refs(e)
     out = {}
     for tgt, sites in _refs.items():
-        for _, s in sites:
-            out[s] = tgt
+        for site in sites:
+            out[site[-1]] = tgt
     return out
 
 

@@ -4,48 +4,48 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "ダンジョン内では[n]@3r○ボタン@1rと@3r×ボタン@1rを同時に押すと[n]その場で足踏みするんだ。",
-  "en": ""
+  "en": "In a dungeon, if you press @3r○@1r and @3r×@1r[n]at the same time, you march[n]in place!"
  },
  {
   "id": "T06_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "足踏みをし続けると[n]剣客と銃士は体力の回復ができるけど[n]技ポイントが減っていくよ。",
-  "en": ""
+  "en": "Keep on marching, and Blades and[n]Gunners get their HP back,[n]but their SP goes down."
  },
  {
   "id": "T06_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "技ポイントが０の場合は[n]体力は回復しないから気をつけてね。",
-  "en": ""
+  "en": "If your SP is 0, your HP doesn't[n]come back, so be careful!"
  },
  {
   "id": "T06_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "逆に法僧は技ポイントが回復するけど[n]体力が減っていくよ。",
-  "en": ""
+  "en": "It's the other way around for Monks.[n]They get their SP back,[n]but their HP goes down."
  },
  {
   "id": "T06_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "体力は１までしか減らないけど[n]体力が１の時は[n]技ポイントは回復しないよ。",
-  "en": ""
+  "en": "Your HP only goes down to 1,[n]but when it's at 1,[n]your SP doesn't come back."
  },
  {
   "id": "T06_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "次の階に進む前に足踏みをして[n]回復するかはきみ次第だよっ！",
-  "en": ""
+  "en": "Want to march in place and recover[n]before you head to the next floor?[n]That's up to you!"
  },
  {
   "id": "T06_p06",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "でも同じフロアにずっと留まっていると[n]とても強い妖怪が出るって[n]言われてるから気をつけてね。",
-  "en": ""
+  "en": "But they say if you stay on the same[n]floor too long, a super strong yokai[n]comes out, so be careful!"
  }
 ]

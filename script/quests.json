@@ -4,755 +4,755 @@
   "box": "quest_title",
   "size": 32,
   "jp": "とある依頼の開始地点",
-  "en": ""
+  "en": "A Certain Quest's Start Point"
  },
  {
   "id": "quest_000_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "力試しはこの依頼！[n]たいした難度じゃあありません。[n]「千里の道も一歩から」ってね。",
-  "en": ""
+  "en": "Test your strength with this quest![n]It's really not all that hard.[n]Every long road starts with a step!"
  },
  {
   "id": "quest_000_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_000_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "３階、到達",
-  "en": ""
+  "en": "Reach Floor 3"
  },
  {
   "id": "quest_001_title",
   "box": "quest_title",
   "size": 32,
   "jp": "ＰＡＲＴＹが始まるかも",
-  "en": ""
+  "en": "A PARTY Might Be Starting"
  },
  {
   "id": "quest_001_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "いつも笑顔の、西郷さん♪[n]でも、なんだかお困りの様子？[n]彼女の依頼を引き受けて！",
-  "en": ""
+  "en": "Saigo-san always has a smile♪[n]But is something troubling her?[n]Won't you take on her request?"
  },
  {
   "id": "quest_001_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_001_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "ジャーキー、入手",
-  "en": ""
+  "en": "Get Jerky"
  },
  {
   "id": "quest_002_title",
   "box": "quest_title",
   "size": 32,
   "jp": "かすてぃら、大好き！",
-  "en": ""
+  "en": "I Love Castella!"
  },
  {
   "id": "quest_002_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "お菓子大好き、沖田くん♪[n]そこに迫るは、謎の影・・・[n]なんだか心配この依頼！？",
-  "en": ""
+  "en": "Okita-kun just loves sweets♪[n]But a strange shadow draws near...[n]This quest has us a little worried!?"
  },
  {
   "id": "quest_002_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_002_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "かすてぃら、入手",
-  "en": ""
+  "en": "Get Castella"
  },
  {
   "id": "quest_003_title",
   "box": "quest_title",
   "size": 32,
   "jp": "桂ママの憂鬱",
-  "en": ""
+  "en": "Melancholy of Mama Katsura"
  },
  {
   "id": "quest_003_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "お店を切り盛り、桂ママ。[n]そんなママにも悩み事？[n]どんな依頼もお任せを！ってね。",
-  "en": ""
+  "en": "Mama Katsura runs her own bar.[n]Could even Mama have her worries?[n]No request is too much for us!"
  },
  {
   "id": "quest_003_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_003_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "お水のバラ道、入手",
-  "en": ""
+  "en": "Get Primrose Path"
  },
  {
   "id": "quest_004_title",
   "box": "quest_title",
   "size": 32,
   "jp": "龍馬とペリー",
-  "en": ""
+  "en": "Ryoma and Perry"
  },
  {
   "id": "quest_004_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "ついに登場、龍馬さん。[n]いつもモテモテ、彼にでも、[n]気になることがあるようで・・・",
-  "en": ""
+  "en": "Enter Ryoma-san, at long last.[n]The ladies all adore him, but even he[n]has something on his mind..."
  },
  {
   "id": "quest_004_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_004_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "５階、到達",
-  "en": ""
+  "en": "Reach Floor 5"
  },
  {
   "id": "quest_005_title",
   "box": "quest_title",
   "size": 32,
   "jp": "新鮮組、襲来",
-  "en": ""
+  "en": "Freshengumi Attack"
  },
  {
   "id": "quest_005_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "町のツンキャラ、土方さん。[n]今日も今日とて、お説教？[n]でも、本当はツンデレ女の子？",
-  "en": ""
+  "en": "Hijikata-san, the town's ice queen.[n]Another day, another lecture?[n]Or is she a softie deep down?"
  },
  {
   "id": "quest_005_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_005_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "低糖かすてぃら、入手",
-  "en": ""
+  "en": "Get Low-Sugar Castella"
  },
  {
   "id": "quest_006_title",
   "box": "quest_title",
   "size": 32,
   "jp": "龍馬と活貝臭",
-  "en": ""
+  "en": "Ryoma and Eau de Kaishu"
  },
  {
   "id": "quest_006_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "モテモテ男の、龍馬さん。[n]ペリーは相手にいたしません！？[n]なんでも欲しがる性格が・・・",
-  "en": ""
+  "en": "Ryoma-san, the ladies' man.[n]He's got no time for Perry!?[n]If only he didn't want everything..."
  },
  {
   "id": "quest_006_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_006_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "活貝臭、入手",
-  "en": ""
+  "en": "Get Eau de Kaishu"
  },
  {
   "id": "quest_007_title",
   "box": "quest_title",
   "size": 32,
   "jp": "会いたかった？",
-  "en": ""
+  "en": "Been Longing for You?"
  },
  {
   "id": "quest_007_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "きれいな歌声、西郷さん♪[n]ＢＫＭ４８が気になるお年頃？[n]夢の応援いたしましょう！",
-  "en": ""
+  "en": "Saigo-san, what a lovely voice♪[n]Just the age for BKM48 fever?[n]Let's help her dream come true!"
  },
  {
   "id": "quest_007_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_007_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "９階、到達",
-  "en": ""
+  "en": "Reach Floor 9"
  },
  {
   "id": "quest_008_title",
   "box": "quest_title",
   "size": 32,
   "jp": "見知らぬ、恋のあらい",
-  "en": ""
+  "en": "Unfamiliar Lovestruck Koi"
  },
  {
   "id": "quest_008_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "性格わるい！？　近藤さん。[n]まだまだ本性、出しません。[n]今日の依頼は、恋の依頼！？",
-  "en": ""
+  "en": "Kondo-san has a nasty streak!?[n]He isn't showing his true self yet.[n]Is today's quest a quest for love!?"
  },
  {
   "id": "quest_008_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_008_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "恋のあらい、入手",
-  "en": ""
+  "en": "Get Lovestruck Koi"
  },
  {
   "id": "quest_009_title",
   "box": "quest_title",
   "size": 32,
   "jp": "桂ママの暴走",
-  "en": ""
+  "en": "Rampage of Mama Katsura"
  },
  {
   "id": "quest_009_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "暴走気味の、桂ママ。[n]本から学んだ秘訣とは！？[n]またまた、お店のお手伝い。",
-  "en": ""
+  "en": "Mama Katsura is on a rampage.[n]What secret was in that book!?[n]Time to help out at the bar again."
  },
  {
   "id": "quest_009_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_009_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "スキヤキ鍋、入手",
-  "en": ""
+  "en": "Get Sukiyaki Pot"
  },
  {
   "id": "quest_010_title",
   "box": "quest_title",
   "size": 32,
   "jp": "生麦ブリッジを封鎖せよ",
-  "en": ""
+  "en": "Seal Off Namamugi Bridge!"
  },
  {
   "id": "quest_010_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "アイドル目指すは、西郷さん♪[n]今度も夢のお手伝い！[n]依頼は現場で起きているんだ！",
-  "en": ""
+  "en": "Saigo-san wants to be an idol♪[n]Let's help her dream along again![n]Quests happen out in the field!"
  },
  {
   "id": "quest_010_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_010_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "百目、討伐",
-  "en": ""
+  "en": "Defeat Hyakume"
  },
  {
   "id": "quest_011_title",
   "box": "quest_title",
   "size": 32,
   "jp": "金平糖、大好き！",
-  "en": ""
+  "en": "I Love Konpeito!"
  },
  {
   "id": "quest_011_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "食いしん坊の、沖田くん♪[n]隣のお菓子も気になります。[n]笑顔のためなら、どんな依頼も！",
-  "en": ""
+  "en": "Okita-kun sure loves to eat♪[n]Other folks' sweets look good, too.[n]Any quest is worth it for that smile!"
  },
  {
   "id": "quest_011_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_011_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "金平糖、入手",
-  "en": ""
+  "en": "Get Konpeito"
  },
  {
   "id": "quest_012_title",
   "box": "quest_title",
   "size": 32,
   "jp": "龍馬とタケチとイゾー",
-  "en": ""
+  "en": "Ryoma, Takechi and Izo"
  },
  {
   "id": "quest_012_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "たまにはシリアス、龍馬さん。[n]昔の友はどこへやら・・・[n]もちろん、依頼は引き受けます！",
-  "en": ""
+  "en": "Ryoma-san has a serious side, too.[n]Where did his old friends go...?[n]Of course we'll take the quest!"
  },
  {
   "id": "quest_012_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_012_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "千葉の皆伝書、入手",
-  "en": ""
+  "en": "Get Chiba Certificate"
  },
  {
   "id": "quest_013_title",
   "box": "quest_title",
   "size": 32,
   "jp": "桂ママの退屈",
-  "en": ""
+  "en": "Boredom of Mama Katsura"
  },
  {
   "id": "quest_013_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "今日も暇そう、桂ママ。[n]店に二人の珍客が・・・[n]おやおや、お店に幸運が！？",
-  "en": ""
+  "en": "Mama Katsura looks bored again.[n]Then two odd guests walk in...[n]Well, well! Is the bar in luck!?"
  },
  {
   "id": "quest_013_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_013_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "花魁道中着、入手",
-  "en": ""
+  "en": "Get Oiran Kimono"
  },
  {
   "id": "quest_014_title",
   "box": "quest_title",
   "size": 32,
   "jp": "龍馬とバクマツ",
-  "en": ""
+  "en": "Ryoma and Bakumatsu"
  },
  {
   "id": "quest_014_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "研究熱心、龍馬さん。[n]そんなところがモテる秘訣！？[n]貸しを作って損はなし！",
-  "en": ""
+  "en": "Ryoma-san does his research.[n]Is that the secret to his charm!?[n]It never hurts to have him owe you!"
  },
  {
   "id": "quest_014_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_014_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "雑誌バクマツ、入手",
-  "en": ""
+  "en": "Get Bakumatsu Magazine"
  },
  {
   "id": "quest_015_title",
   "box": "quest_title",
   "size": 32,
   "jp": "鴨料理、大嫌い！",
-  "en": ""
+  "en": "I Hate Duck!"
  },
  {
   "id": "quest_015_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "やっぱり子供の、沖田くん♪[n]鴨料理は大人の味？[n]ツンデレ依頼、引き受けます！",
-  "en": ""
+  "en": "Okita-kun is still a child after all♪[n]Is duck a grown-up taste?[n]A prickly-but-sweet quest? We're in!"
  },
  {
   "id": "quest_015_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_015_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "鴨南蛮、入手",
-  "en": ""
+  "en": "Get Duck Soba"
  },
  {
   "id": "quest_016_title",
   "box": "quest_title",
   "size": 32,
   "jp": "桂ママの陰謀",
-  "en": ""
+  "en": "Intrigues of Mama Katsura"
  },
  {
   "id": "quest_016_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "お店も繁盛、桂ママ。[n]ママの過去がばれそうだ！！！[n]被害の拡大、防ぎましょう！",
-  "en": ""
+  "en": "Mama Katsura's bar is booming.[n]But her past is about to come out!!![n]Let's stop it before it spreads!"
  },
  {
   "id": "quest_016_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_016_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "桂ママの写真、入手",
-  "en": ""
+  "en": "Get Mama Katsura Photo"
  },
  {
   "id": "quest_017_title",
   "box": "quest_title",
   "size": 32,
   "jp": "桂ママの溜息",
-  "en": ""
+  "en": "Sighs of Mama Katsura"
  },
  {
   "id": "quest_017_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "ほんとは優しい、桂ママ。[n]結構、あの子はお気に入り！？[n]ママのご依頼、承ります。",
-  "en": ""
+  "en": "Mama Katsura is kind at heart.[n]Is she rather fond of that girl!?[n]Mama's request is our command."
  },
  {
   "id": "quest_017_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_017_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "合格お守り、入手",
-  "en": ""
+  "en": "Get Lucky Exam Charm"
  },
  {
   "id": "quest_018_title",
   "box": "quest_title",
   "size": 32,
   "jp": "桂ママの消失",
-  "en": ""
+  "en": "Vanishing of Mama Katsura"
  },
  {
   "id": "quest_018_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "即決即断、桂ママ。[n]思いついたらすぐ行動！[n]ママと一緒ならどこへでも！？",
-  "en": ""
+  "en": "Mama Katsura decides on the spot.[n]No sooner said than done![n]With Mama, we'd go anywhere!?"
  },
  {
   "id": "quest_018_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_018_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "２５階、到達",
-  "en": ""
+  "en": "Reach Floor 25"
  },
  {
   "id": "quest_019_title",
   "box": "quest_title",
   "size": 32,
   "jp": "とある依頼の終了地点",
-  "en": ""
+  "en": "A Certain Quest's End Point"
  },
  {
   "id": "quest_019_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "実力付いたらこの依頼！[n]難易度高めで、大変です。[n]「厳しさは愛情の裏返し」！？",
-  "en": ""
+  "en": "Got some real skill? Try this quest![n]This one's tough, all right.[n]But that's how you know we care!?"
  },
  {
   "id": "quest_019_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_019_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "清姫、討伐",
-  "en": ""
+  "en": "Defeat Kiyohime"
  },
  {
   "id": "quest_020_title",
   "box": "quest_title",
   "size": 32,
   "jp": "腕試しな肝試し",
-  "en": ""
+  "en": "A Test of Skill and Nerve"
  },
  {
   "id": "quest_020_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "お試しならばこの依頼。[n]いつでも簡単、これは便利！[n]行って帰ってごきげんよう。",
-  "en": ""
+  "en": "For a trial run, take this quest.[n]Always easy, and so handy![n]Go there, come back, and cheerio!"
  },
  {
   "id": "quest_020_place",
   "box": "quest_place",
   "size": 32,
   "jp": "逢魔ヶ峠",
-  "en": ""
+  "en": "Witching Pass"
  },
  {
   "id": "quest_020_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "２階、到達",
-  "en": ""
+  "en": "Reach Floor 2"
  },
  {
   "id": "quest_021_title",
   "box": "quest_title",
   "size": 32,
   "jp": "百目がショック",
-  "en": ""
+  "en": "HyakuMEGA Shock"
  },
  {
   "id": "quest_021_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "真実は一つ、目はいくつ？[n]危険を承知で確かめます。[n]指さし確認忘れずに！",
-  "en": ""
+  "en": "One truth, but how many eyes?[n]We'll brave the danger to find out.[n]Don't forget to point and count!"
  },
  {
   "id": "quest_021_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_021_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "百目、討伐",
-  "en": ""
+  "en": "Defeat Hyakume"
  },
  {
   "id": "quest_022_title",
   "box": "quest_title",
   "size": 32,
   "jp": "己の道を突き進め",
-  "en": ""
+  "en": "Forge Ahead on Your Path"
  },
  {
   "id": "quest_022_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "行けるとこまでどこまでも！[n]止まらず進め、行けるだけ。[n]どこまで行けるか確認だ。",
-  "en": ""
+  "en": "Go as far as you can, and beyond![n]Don't stop, press on, all you can.[n]Let's see how far you get."
  },
  {
   "id": "quest_022_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_022_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "おぼろ山道、踏破",
-  "en": ""
+  "en": "Clear Misty Mountain Path"
  },
  {
   "id": "quest_023_title",
   "box": "quest_title",
   "size": 32,
   "jp": "百鬼夜行",
-  "en": ""
+  "en": "Night Parade of 100 Demons"
  },
  {
   "id": "quest_023_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "大丈夫なの？　この依頼！？[n]やってみなけりゃわからない。[n]準備はしっかり、気をつけて♪",
-  "en": ""
+  "en": "Is this quest really a good idea!?[n]You won't know until you try.[n]Prepare well and take care♪"
  },
  {
   "id": "quest_023_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_023_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "滝夜叉姫、討伐",
-  "en": ""
+  "en": "Defeat Takiyasha-hime"
  },
  {
   "id": "quest_024_title",
   "box": "quest_title",
   "size": 32,
   "jp": "百目がとおる",
-  "en": ""
+  "en": "Hyakume, the 100-Eyed One"
  },
  {
   "id": "quest_024_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "仲間はとても良いものだ。[n]一人じゃできないこともある！[n]だから一緒に受けましょう。",
-  "en": ""
+  "en": "Friends are a wonderful thing.[n]Some things you can't do alone![n]So take this one on together."
  },
  {
   "id": "quest_024_place",
   "box": "quest_place",
   "size": 32,
   "jp": "おぼろ山道",
-  "en": ""
+  "en": "Misty Mountain Path"
  },
  {
   "id": "quest_024_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "百目、討伐",
-  "en": ""
+  "en": "Defeat Hyakume"
  },
  {
   "id": "quest_025_title",
   "box": "quest_title",
   "size": 32,
   "jp": "三百の瞳",
-  "en": ""
+  "en": "Three Hundred Eyes"
  },
  {
   "id": "quest_025_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "目と目で通じあう、[n]そんな相手は良いものだ。[n]だから確認よろしくね♪",
-  "en": ""
+  "en": "It's nice to have a partner[n]you see eye to eye with.[n]So go settle it for us, will you♪"
  },
  {
   "id": "quest_025_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_025_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "百目鬼、討伐",
-  "en": ""
+  "en": "Defeat Domeki"
  },
  {
   "id": "quest_026_title",
   "box": "quest_title",
   "size": 32,
   "jp": "魑魅魍魎の長",
-  "en": ""
+  "en": "Lord of All Evil Spirits"
  },
  {
   "id": "quest_026_desc",
   "box": "quest_desc",
   "size": 128,
   "jp": "協力しても難しい？[n]どこまでやるの、この相手！[n]出発進行！　準備よし？",
-  "en": ""
+  "en": "Is it hard even as a team?[n]Just how tough is this foe!?[n]All aboard! Are you ready?"
  },
  {
   "id": "quest_026_place",
   "box": "quest_place",
   "size": 32,
   "jp": "奥深き山道",
-  "en": ""
+  "en": "Deep Mountain Path"
  },
  {
   "id": "quest_026_goal",
   "box": "quest_goal",
   "size": 32,
   "jp": "滝夜叉姫、討伐",
-  "en": ""
+  "en": "Defeat Takiyasha-hime"
  }
 ]

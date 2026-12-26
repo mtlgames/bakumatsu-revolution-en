@@ -3,14 +3,15 @@
 # group	wrap	line_max	shot	note	lines	size
 event	px	252	docs/boxes/event_B1.png	dialogue, x 134 to the fan at 388, y 198/214/230; the last line stops at 236 px, before the page-turn petal (fit.py LAST_LINE)	3	1
 item_name	px	122	docs/boxes/synth_strengthen.png	tightest of bag, shop, status and synthesis lists (the count or price follows)	1	1
+item_scroll	px	135	docs/boxes/store_deposit_items.png	recipe scrolls: bag, shop and storage lists only, x 60 to the ink of a two-digit count at 195	1	1
 item_orb	px	112	docs/boxes/synth_attribute.png	the four orbs, x 285 to their count at 402	1	1
 item_desc	px	136	docs/boxes/shop_items.png	first line is the kana reading in Japanese, free to use in English	3	4
 skill_name	px	170	docs/boxes/skills.png	the skill's cost follows	1	1
 skill_desc	px	208	docs/boxes/skills.png	centred by the game	2	1
 quest_title	px	176	docs/boxes/quest_list.png	also on the quest-complete window	1	1
 quest_desc	px	208	docs/boxes/quest_list.png		3	1
-quest_goal	px	137	docs/boxes/quest_list.png	also in the dungeon menu	1	1
-quest_place	px	137	docs/boxes/quest_list.png	also in the dungeon menu	1	1
+quest_goal	px	151	docs/boxes/quest_list.png	also in the dungeon menu	1	1
+quest_place	px	151	docs/boxes/quest_list.png	also in the dungeon menu	1	1
 help_title	px	176	docs/boxes/dojo.png	dojo list	1	1
 enemy_name	px	120	docs/boxes/chest.png	only inside dungeon messages, with a verb after it: name and message share the log box's 256 px	1	1
 log	px	256	docs/boxes/chest.png	dungeon message box, two messages high; pieces are joined with item, enemy and player names, so keep them short	1	1
@@ -22,36 +23,37 @@ title_shop	px	100	docs/boxes/shop_items.png	window title before the page number	
 title_dojo	px	130	docs/boxes/dojo.png	window title before the page number	1	1
 title_rooms	px	74	docs/boxes/coop_rooms.png	window title before the hint	1	1
 heading	px	140	docs/boxes/status.png	window title alone on its row	1	1
-head_material	px	46	docs/boxes/synth_mix.png	shares the row with success and the percentage, right-aligned	1	1
-success	px	56	docs/boxes/synth_mix.png	between the title and the percentage	1	1
+head_material	px	56	docs/boxes/synth_mix.png	shares the row with success and the percentage, right-aligned	1	1
+success	px	46	docs/boxes/synth_mix.png	between the title and the percentage	1	1
 head_cost	px	56	docs/boxes/skills.png	right end of the skill window's title row	1	1
 head_count	px	32	docs/boxes/menu_items.png	right-aligned after the page number	1	1
 item_stat	px	36	docs/boxes/equip_choice.png	a number of up to three digits follows, then the next column 70 px on	1	4
-item_line	px	84	docs/boxes/equip_choice.png	the ailment or the three job letters follow	1	4
+item_line	px	48	docs/boxes/equip_choice.png	the value follows the label in 12 px cells: a 48 px label leaves the ailment 80 px	1	4
 item_element	px	36	docs/boxes/menu_items.png	the element follows, then the next column 70 px on	1	4
-element	px	28	docs/boxes/equip_choice.png	after item_element	1	4
-ailment	px	44	docs/boxes/equip_choice.png	after the first item_line	1	4
+element	px	32	docs/boxes/equip_choice.png	after item_element, up to the next column at x 323	1	4
+ailment	px	80	docs/boxes/equip_choice.png	after the first item_line	1	4
 job_letter	px	10	docs/boxes/equip_choice.png	one letter per job, 12 px apart	1	4
-element_label	px	24	docs/boxes/synth_attribute.png	then the element in brackets; the game places both, twice on the row	1	1
-element_change	px	20	docs/boxes/synth_attribute.png	inside the brackets; the second pair ends at the window's edge	1	1
+element_label	px	29	docs/boxes/synth_attribute.png	then the element in brackets; the game places both, twice on the row	1	1
+element_change	px	31	docs/boxes/synth_attribute.png	inside the brackets; the second pair ends at the window's edge	1	1
 money	px	76	docs/boxes/shop_items.png	the sum is right-aligned on the row	1	4
 unit	px	24	docs/boxes/synth_mix.png	after a sum of money; right-aligned sums count its width twice	1	1
-unit_price	px	16	docs/boxes/shop_items.png	after a price, against the window's edge	1	1
+reward	px	100	docs/boxes/quest_clear.png	a whole sum with its unit, room to the window's edge	1	1
+unit_price	px	20	docs/boxes/shop_items.png	after a price at x 268 (moved from 272), against the window's edge	1	1
 cost	px	106	docs/boxes/synth_mix.png	a sum follows	1	1
 status_label	px	30	docs/boxes/status.png	values start at a fixed x	1	1
 status_stat	px	50	docs/boxes/status.png	values start at a fixed x	1	1
 yes	px	80	docs/boxes/shop_confirm.png	x 170 in every question, the cursor of the next choice at 258	1	1
 no	px	60	docs/boxes/shop_confirm.png	x 275 in every question	1	1
-quest_head	px	66	docs/boxes/quest_list.png	the difficulty follows; also a menu entry	1	1
-quest_rank	px	48	docs/boxes/quest_list.png	the stars follow	1	1
-quest_label	px	62	docs/boxes/quest_list.png	values start at a fixed x	1	1
+quest_head	px	72	docs/boxes/quest_list.png	x 34 (moved from 42) to the difficulty at x 112; also a menu entry	1	1
+quest_rank	px	56	docs/boxes/quest_list.png	x 112 (moved from 116) to the stars at x 172	1	1
+quest_label	px	50	docs/boxes/quest_list.png	values start at a fixed x	1	1
 result_label	px	72	docs/boxes/quest_clear.png	values start at a fixed x	1	1
 create_label	px	76	docs/boxes/create.png	the centred value follows	1	1
 create_value	px	96	docs/boxes/create.png	centred at x 204	1	1
 create_hint	px	300	docs/boxes/create.png	centred in the bottom window	1	1
 keyboard	px	300	docs/boxes/profile_comment.png	the console's own keyboard, in the console's font	1	1
-job_name	px	46	docs/boxes/profile_3.png	in brackets in the job window, up to its edge	1	1
-profile_job	px	36	docs/boxes/profile_3.png	the three playable jobs in brackets, x 140 to the icon at 191: move one of them in code before giving a job a longer name	1	1
+job_name	px	47	docs/boxes/profile_3.png	in brackets in the job window, up to its edge	1	1
+profile_job	px	46	docs/boxes/profile_3.png	the three playable jobs in brackets, x 126 (moved from 140, vwf.PLACES) to the icon at 191	1	1
 job_stat	px	40	docs/boxes/job.png	colon and value at a fixed x	1	1
 job_hint	px	226	docs/boxes/job.png		2	1
 profile_label	px	60	docs/boxes/profile_view.png	values start at a fixed x	1	1

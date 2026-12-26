@@ -34,6 +34,9 @@ Flags: bits 8-11 pick the size (scales at `0x197410`: 0.88, 0.80, 0.62, 1.0, 0.7
   window off the screen; over 128 it drew nothing. It now keeps a pointer: 384 bytes, checked by `tools/fit.py`.
 - **Brackets in dialogue.** `0x32FEC` turned `[ < (` into colours and `] > )` into colour off. No line uses them, so the
   comparisons are disabled and English can use brackets.
+- **Moved columns** (`vwf.PLACES`): x positions in code changed by a few pixels where a whole English word needs them
+  (quest goal/place/reward, "Difficulty", shop prices before "ryo", profile jobs, dojo button hints).
+- **Headings and button hints** are pictures; their cut-out tables are ours (`docs/re/graphics.md` §Redrawing).
 - A plain `%` or `@` is stored as `％`/`＠` (`gametext.stored`) and drawn as the ASCII one: both start codes.
 
 ## Growing the EBOOT

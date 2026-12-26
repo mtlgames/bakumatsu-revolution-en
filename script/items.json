@@ -4,6243 +4,6243 @@
   "box": "item_name",
   "size": 16,
   "jp": "帰還呪符",
-  "en": ""
+  "en": "Return Talisman"
  },
  {
   "id": "item_000_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きかんじゅふ[n]ダンジョンから町に[n]戻ることができる道具",
-  "en": ""
+  "en": "Takes you back to town[n]from a dungeon"
  },
  {
   "id": "item_001_name",
   "box": "item_name",
   "size": 16,
   "jp": "強化玉・刀",
-  "en": ""
+  "en": "Sword Upgrade Orb"
  },
  {
   "id": "item_001_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きょうかだま[n]刀を[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can[n]upgrade a sword"
  },
  {
   "id": "item_002_name",
   "box": "item_name",
   "size": 16,
   "jp": "強化玉・錫杖",
-  "en": ""
+  "en": "Staff Upgrade Orb"
  },
  {
   "id": "item_002_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きょうかだま[n]錫杖を[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can[n]upgrade a staff"
  },
  {
   "id": "item_003_name",
   "box": "item_name",
   "size": 16,
   "jp": "強化玉・銃",
-  "en": ""
+  "en": "Gun Upgrade Orb"
  },
  {
   "id": "item_003_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きょうかだま[n]銃を[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can[n]upgrade a gun"
  },
  {
   "id": "item_004_name",
   "box": "item_name",
   "size": 16,
   "jp": "強化玉・盾",
-  "en": ""
+  "en": "Shield Upgrade Orb"
  },
  {
   "id": "item_004_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きょうかだま[n]盾を[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can[n]upgrade a shield"
  },
  {
   "id": "item_005_name",
   "box": "item_name",
   "size": 16,
   "jp": "上強化玉・刀",
-  "en": ""
+  "en": "Sword Upgrade Orb+"
  },
  {
   "id": "item_005_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じょうきょうかだま[n]刀をさらに[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can upgrade[n]a sword even further"
  },
  {
   "id": "item_006_name",
   "box": "item_name",
   "size": 16,
   "jp": "上強化玉・錫杖",
-  "en": ""
+  "en": "Staff Upgrade Orb+"
  },
  {
   "id": "item_006_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じょうきょうかだま[n]錫杖をさらに[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can upgrade[n]a staff even further"
  },
  {
   "id": "item_007_name",
   "box": "item_name",
   "size": 16,
   "jp": "上強化玉・銃",
-  "en": ""
+  "en": "Gun Upgrade Orb+"
  },
  {
   "id": "item_007_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じょうきょうかだま[n]銃をさらに[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can upgrade[n]a gun even further"
  },
  {
   "id": "item_008_name",
   "box": "item_name",
   "size": 16,
   "jp": "上強化玉・盾",
-  "en": ""
+  "en": "Shield Upgrade Orb+"
  },
  {
   "id": "item_008_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じょうきょうかだま[n]盾をさらに[n]強化する事ができる玉",
-  "en": ""
+  "en": "An orb that can upgrade[n]a shield even further"
  },
  {
   "id": "item_009_name",
   "box": "item_name",
   "size": 16,
   "jp": "属性玉・火",
-  "en": ""
+  "en": "Fire Element Orb"
  },
  {
   "id": "item_009_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぞくせいだま[n]装備に火属性を[n]つけられる玉",
-  "en": ""
+  "en": "Gives a piece of gear[n]the Fire element"
  },
  {
   "id": "item_010_name",
   "box": "item_name",
   "size": 16,
   "jp": "属性玉・氷",
-  "en": ""
+  "en": "Ice Element Orb"
  },
  {
   "id": "item_010_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぞくせいだま[n]装備に氷属性を[n]つけられる玉",
-  "en": ""
+  "en": "Gives a piece of gear[n]the Ice element"
  },
  {
   "id": "item_011_name",
   "box": "item_name",
   "size": 16,
   "jp": "属性玉・雷",
-  "en": ""
+  "en": "Bolt Element Orb"
  },
  {
   "id": "item_011_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぞくせいだま[n]装備に雷属性を[n]つけられる玉",
-  "en": ""
+  "en": "Gives a piece of gear[n]the Bolt element"
  },
  {
   "id": "item_012_name",
   "box": "item_name",
   "size": 16,
   "jp": "属性玉・土",
-  "en": ""
+  "en": "Earth Element Orb"
  },
  {
   "id": "item_012_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぞくせいだま[n]装備に土属性を[n]つけられる玉",
-  "en": ""
+  "en": "Gives a piece of gear[n]the Earth element"
  },
  {
   "id": "item_013_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_013_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_014_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_014_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_015_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_015_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_016_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_016_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_017_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_017_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_018_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_018_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_019_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_019_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_020_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_020_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_021_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_021_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_022_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_022_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_023_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_023_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_024_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_024_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_025_name",
   "box": "item_name",
   "size": 16,
   "jp": "短剣",
-  "en": ""
+  "en": "Dagger"
  },
  {
   "id": "item_025_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たんけん[n]初心者でも扱える剣[n]",
-  "en": ""
+  "en": "A short blade even[n]a beginner can handle"
  },
  {
   "id": "item_026_name",
   "box": "item_name",
   "size": 16,
   "jp": "雑刀",
-  "en": ""
+  "en": "Rough Cut"
  },
  {
   "id": "item_026_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ざっとう[n]少し強化された短剣[n]",
-  "en": ""
+  "en": "A slightly improved[n]dagger"
  },
  {
   "id": "item_027_name",
   "box": "item_name",
   "size": 16,
   "jp": "雑刀・稟",
-  "en": ""
+  "en": "Present Edge"
  },
  {
   "id": "item_027_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぞうとうひん[n]かなり強化された短剣[n]贈り物にも使われる",
-  "en": ""
+  "en": "A greatly improved[n]dagger. Also makes[n]a nice gift"
  },
  {
   "id": "item_028_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒切",
-  "en": ""
+  "en": "Toxicutter"
  },
  {
   "id": "item_028_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "どくぎり[n]相手を毒状態にする事[n]がある短剣",
-  "en": ""
+  "en": "A dagger that can[n]poison its target"
  },
  {
   "id": "item_029_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒切・腐襲",
-  "en": ""
+  "en": "Toxic Spritzer"
  },
  {
   "id": "item_029_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "どくぎりぷしゅう[n]相手を毒状態にする事[n]がある強化された短剣",
-  "en": ""
+  "en": "An improved dagger[n]that can poison[n]its target"
  },
  {
   "id": "item_030_name",
   "box": "item_name",
   "size": 16,
   "jp": "風切",
-  "en": ""
+  "en": "Windcutter"
  },
  {
   "id": "item_030_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かざきり[n]攻撃力に特化した短剣[n]",
-  "en": ""
+  "en": "A dagger made for[n]sheer Attack"
  },
  {
   "id": "item_031_name",
   "box": "item_name",
   "size": 16,
   "jp": "初裂風切",
-  "en": ""
+  "en": "Wind Shear"
  },
  {
   "id": "item_031_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しょれつかざきり[n]風切をさらに強化した[n]短剣",
-  "en": ""
+  "en": "A dagger even stronger[n]than the Windcutter"
  },
  {
   "id": "item_032_name",
   "box": "item_name",
   "size": 16,
   "jp": "日本刀",
-  "en": ""
+  "en": "Katana"
  },
  {
   "id": "item_032_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にほんとう[n]多くの武士に[n]愛用された刀",
-  "en": ""
+  "en": "A sword beloved by[n]many a samurai"
  },
  {
   "id": "item_033_name",
   "box": "item_name",
   "size": 16,
   "jp": "虎鉄",
-  "en": ""
+  "en": "Kotetsu"
  },
  {
   "id": "item_033_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こてつ[n]優れた武士が使ったと[n]される刀",
-  "en": ""
+  "en": "A sword said to have[n]been used by a fine[n]samurai"
  },
  {
   "id": "item_034_name",
   "box": "item_name",
   "size": 16,
   "jp": "虎鉄・張",
-  "en": ""
+  "en": "Kotetsu-chan"
  },
  {
   "id": "item_034_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こてつちゃん[n]とても優れた武士が[n]使ったとされる刀",
-  "en": ""
+  "en": "A sword that the very[n]finest samurai are said[n]to have used"
  },
  {
   "id": "item_035_name",
   "box": "item_name",
   "size": 16,
   "jp": "畏奇刀",
-  "en": ""
+  "en": "Kindred Edge"
  },
  {
   "id": "item_035_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "いきとう[n]奇妙な形をした刀[n]",
-  "en": ""
+  "en": "A sword with[n]a peculiar shape"
  },
  {
   "id": "item_036_name",
   "box": "item_name",
   "size": 16,
   "jp": "畏奇刀・剛",
-  "en": ""
+  "en": "Kindred Spirit"
  },
  {
   "id": "item_036_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "いきとうごう[n]畏奇刀をさらに強化[n]した刀",
-  "en": ""
+  "en": "An even stronger[n]Kindred Edge"
  },
  {
   "id": "item_037_name",
   "box": "item_name",
   "size": 16,
   "jp": "酔華割",
-  "en": ""
+  "en": "Melon Splitter"
  },
  {
   "id": "item_037_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "すいかわり[n]相手を睡眠状態に[n]する事がある刀",
-  "en": ""
+  "en": "A sword that can put[n]its target to sleep"
  },
  {
   "id": "item_038_name",
   "box": "item_name",
   "size": 16,
   "jp": "魁酎伝刀",
-  "en": ""
+  "en": "Lights Out"
  },
  {
   "id": "item_038_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かいちゅうでんとう[n]相手を睡眠状態に[n]する事がある刀",
-  "en": ""
+  "en": "A sword that can put[n]its target to sleep"
  },
  {
   "id": "item_039_name",
   "box": "item_name",
   "size": 16,
   "jp": "羽侍刀",
-  "en": ""
+  "en": "In One Ear"
  },
  {
   "id": "item_039_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ばじとう[n]一部の侍に[n]愛用された刀",
-  "en": ""
+  "en": "A sword beloved by[n]certain samurai"
  },
  {
   "id": "item_040_name",
   "box": "item_name",
   "size": 16,
   "jp": "羽侍刀・封",
-  "en": ""
+  "en": "Out the Other"
  },
  {
   "id": "item_040_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ばじとうふう[n]威力が高すぎて封印[n]されていた羽侍刀",
-  "en": ""
+  "en": "In One Ear, sealed[n]away for being[n]too powerful"
  },
  {
   "id": "item_041_name",
   "box": "item_name",
   "size": 16,
   "jp": "武刀",
-  "en": ""
+  "en": "Free Swing"
  },
  {
   "id": "item_041_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "むとう[n]一部の武人に[n]愛用されていた刀",
-  "en": ""
+  "en": "A sword beloved by[n]certain warriors"
  },
  {
   "id": "item_042_name",
   "box": "item_name",
   "size": 16,
   "jp": "武刀・覇",
-  "en": ""
+  "en": "Swing Vote"
  },
  {
   "id": "item_042_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "むとうは[n]覇気を持った者にしか[n]使えないとされる武刀",
-  "en": ""
+  "en": "A Free Swing said[n]to demand the spirit[n]of a conqueror"
  },
  {
   "id": "item_043_name",
   "box": "item_name",
   "size": 16,
   "jp": "砲伏絶刀",
-  "en": ""
+  "en": "Side Splitter"
  },
  {
   "id": "item_043_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ほうふくぜっとう[n]大砲のような音と共に[n]全てを絶つ刀",
-  "en": ""
+  "en": "A sword that cuts[n]through anything with[n]the roar of a cannon"
  },
  {
   "id": "item_044_name",
   "box": "item_name",
   "size": 16,
   "jp": "刀・大無双",
-  "en": ""
+  "en": "Peerless Edge"
  },
  {
   "id": "item_044_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "とうだいむそう[n]とても優れている刀[n]",
-  "en": ""
+  "en": "A truly superb sword"
  },
  {
   "id": "item_045_name",
   "box": "item_name",
   "size": 16,
   "jp": "悪戦苦刀",
-  "en": ""
+  "en": "Uphilt Battle"
  },
  {
   "id": "item_045_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "あくせんくとう[n]悪を苦しめるために[n]作られた刀",
-  "en": ""
+  "en": "A sword forged to[n]torment evil"
  },
  {
   "id": "item_046_name",
   "box": "item_name",
   "size": 16,
   "jp": "力戦奮刀",
-  "en": ""
+  "en": "Might and Main"
  },
  {
   "id": "item_046_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "りきせんふんとう[n]実力以上の力が[n]出せるといわれる刀",
-  "en": ""
+  "en": "They say it brings out[n]more strength than[n]you really have"
  },
  {
   "id": "item_047_name",
   "box": "item_name",
   "size": 16,
   "jp": "妖異拾刀",
-  "en": ""
+  "en": "Boo Prepared"
  },
  {
   "id": "item_047_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "よういしゅうとう[n]妖怪の力が込められて[n]いるとされる刀",
-  "en": ""
+  "en": "A sword said to hold[n]the power of yokai"
  },
  {
   "id": "item_048_name",
   "box": "item_name",
   "size": 16,
   "jp": "怪刀乱魔",
-  "en": ""
+  "en": "Gordian Knife"
  },
  {
   "id": "item_048_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かいとうらんま[n]全ての怪異を断ち切る[n]ために作られた刀",
-  "en": ""
+  "en": "A sword made to cut[n]through the uncanny"
  },
  {
   "id": "item_049_name",
   "box": "item_name",
   "size": 16,
   "jp": "善神観刀",
-  "en": ""
+  "en": "God Knows"
  },
  {
   "id": "item_049_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぜんじんみとう[n]神に見守られていると[n]される刀",
-  "en": ""
+  "en": "A sword the gods are[n]said to watch over"
  },
  {
   "id": "item_050_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐本裂刀",
-  "en": ""
+  "en": "Island Cleaver"
  },
  {
   "id": "item_050_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にほんれっとう[n]日ノ本すら切り裂くと[n]いわれる刀",
-  "en": ""
+  "en": "They say it could slice[n]Japan itself in two"
  },
  {
   "id": "item_051_name",
   "box": "item_name",
   "size": 16,
   "jp": "禍鱗刀",
-  "en": ""
+  "en": "Karintooth"
  },
  {
   "id": "item_051_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かりんとう[n]強化された刀[n]舐めると甘い？",
-  "en": ""
+  "en": "An improved sword[n]Sweet if you lick it?"
  },
  {
   "id": "item_052_name",
   "box": "item_name",
   "size": 16,
   "jp": "刀魔",
-  "en": ""
+  "en": "Devil-May-Cut"
  },
  {
   "id": "item_052_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "とうま[n]魔を滅すると[n]いわれる刀",
-  "en": ""
+  "en": "A sword said to[n]destroy demons"
  },
  {
   "id": "item_053_name",
   "box": "item_name",
   "size": 16,
   "jp": "聖神刀逸",
-  "en": ""
+  "en": "Holy Focus"
  },
  {
   "id": "item_053_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "せいしんとういつ[n]神の祝福を[n]受けている刀",
-  "en": ""
+  "en": "A sword blessed[n]by the gods"
  },
  {
   "id": "item_054_name",
   "box": "item_name",
   "size": 16,
   "jp": "智鎧宝剣",
-  "en": ""
+  "en": "Crown Immunity"
  },
  {
   "id": "item_054_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ちがいほうけん[n]宝石のような輝きを[n]持った剣",
-  "en": ""
+  "en": "A sword that shines[n]like a jewel"
  },
  {
   "id": "item_055_name",
   "box": "item_name",
   "size": 16,
   "jp": "廃犯薙剣",
-  "en": ""
+  "en": "Fiefdom Come"
  },
  {
   "id": "item_055_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "はいはんちけん[n]罪の深さにより威力が[n]変わるといわれる剣",
-  "en": ""
+  "en": "They say its power[n]varies with the weight[n]of the sins"
  },
  {
   "id": "item_056_name",
   "box": "item_name",
   "size": 16,
   "jp": "彩蝕剣・毘",
-  "en": ""
+  "en": "Pretty Sharp"
  },
  {
   "id": "item_056_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "さいしょくけんび[n]鮮やかな羽根が[n]あしらわれた剣",
-  "en": ""
+  "en": "A sword adorned with[n]vivid feathers"
  },
  {
   "id": "item_057_name",
   "box": "item_name",
   "size": 16,
   "jp": "真剣・翔武",
-  "en": ""
+  "en": "Dead Serious"
  },
  {
   "id": "item_057_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しんけんしょうぶ[n]持つ者を武の高みへと[n]引き上げてくれる刀",
-  "en": ""
+  "en": "A sword that lifts its[n]bearer to the heights[n]of the martial arts"
  },
  {
   "id": "item_058_name",
   "box": "item_name",
   "size": 16,
   "jp": "雷切",
-  "en": ""
+  "en": "Raikiri"
  },
  {
   "id": "item_058_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "らいきり[n]雷すらも切ったと[n]いわれる剣",
-  "en": ""
+  "en": "They say it cut even[n]lightning"
  },
  {
   "id": "item_059_name",
   "box": "item_name",
   "size": 16,
   "jp": "今剣",
-  "en": ""
+  "en": "Imanotsurugi"
  },
  {
   "id": "item_059_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "いまのつるぎ[n]源義経が使ったと[n]される剣",
-  "en": ""
+  "en": "A sword that Yoshitsune[n]is said to have used"
  },
  {
   "id": "item_060_name",
   "box": "item_name",
   "size": 16,
   "jp": "布都御魂剣",
-  "en": ""
+  "en": "Futsunomitama"
  },
  {
   "id": "item_060_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふつのみたまのつるぎ[n]全ての物を断ち切ると[n]言われている霊剣",
-  "en": ""
+  "en": "A sacred sword said to[n]cut through all things"
  },
  {
   "id": "item_061_name",
   "box": "item_name",
   "size": 16,
   "jp": "鬼夜秘命",
-  "en": ""
+  "en": "Kiyohime Blade"
  },
  {
   "id": "item_061_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きよひめ[n]清姫の力の全てを[n]濃縮した刀",
-  "en": ""
+  "en": "A sword distilled from[n]all of Kiyohime's power"
  },
  {
   "id": "item_062_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_062_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_063_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_063_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_064_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_064_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_065_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_065_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_066_name",
   "box": "item_name",
   "size": 16,
   "jp": "杖",
-  "en": ""
+  "en": "Staff"
  },
  {
   "id": "item_066_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "つえ[n]初心者でも扱える杖[n]",
-  "en": ""
+  "en": "A staff even a beginner[n]can handle"
  },
  {
   "id": "item_067_name",
   "box": "item_name",
   "size": 16,
   "jp": "転先杖",
-  "en": ""
+  "en": "Just-in-Cane"
  },
  {
   "id": "item_067_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ころばぬさきのつえ[n]相手を睡眠状態にする[n]事がある杖",
-  "en": ""
+  "en": "A staff that can put[n]its target to sleep"
  },
  {
   "id": "item_068_name",
   "box": "item_name",
   "size": 16,
   "jp": "亜下杖",
-  "en": ""
+  "en": "Tomorrow's Jab"
  },
  {
   "id": "item_068_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "あしたのじょう[n]攻撃力が強化された杖[n]",
-  "en": ""
+  "en": "A staff with[n]improved Attack"
  },
  {
   "id": "item_069_name",
   "box": "item_name",
   "size": 16,
   "jp": "日杖",
-  "en": ""
+  "en": "Day Stick"
  },
  {
   "id": "item_069_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にちじょう[n]日輪の輝きを持った杖[n]",
-  "en": ""
+  "en": "A staff that shines[n]like the sun"
  },
  {
   "id": "item_070_name",
   "box": "item_name",
   "size": 16,
   "jp": "日杖・鎖反磁",
-  "en": ""
+  "en": "Day In, Day Out"
  },
  {
   "id": "item_070_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にちじょうさはんじ[n]太陽がそこにあるかの[n]ように感じる杖",
-  "en": ""
+  "en": "A staff that feels as if[n]the sun were right there"
  },
  {
   "id": "item_071_name",
   "box": "item_name",
   "size": 16,
   "jp": "頑杖",
-  "en": ""
+  "en": "Sturdy Staff"
  },
  {
   "id": "item_071_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "がんじょう[n]とても頑丈な杖[n]",
-  "en": ""
+  "en": "A very sturdy staff"
  },
  {
   "id": "item_072_name",
   "box": "item_name",
   "size": 16,
   "jp": "大頑杖・呪",
-  "en": ""
+  "en": "Sturdy Wish"
  },
  {
   "id": "item_072_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たいがんじょうじゅ[n]頑丈になるようにと[n]呪を施された杖",
-  "en": ""
+  "en": "A staff enchanted[n]to make it sturdy"
  },
  {
   "id": "item_073_name",
   "box": "item_name",
   "size": 16,
   "jp": "呂杖",
-  "en": ""
+  "en": "Low Road"
  },
  {
   "id": "item_073_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ろじょう[n]振ると普通の杖よりも[n]低い音が鳴る杖",
-  "en": ""
+  "en": "Makes a lower sound[n]than a normal staff[n]when swung"
  },
  {
   "id": "item_074_name",
   "box": "item_name",
   "size": 16,
   "jp": "呂杖・酎遮",
-  "en": ""
+  "en": "No Parking Rod"
  },
  {
   "id": "item_074_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ろじょうちゅうしゃ[n]状態異常になりにくい[n]杖",
-  "en": ""
+  "en": "Makes status ailments[n]less likely to stick"
  },
  {
   "id": "item_075_name",
   "box": "item_name",
   "size": 16,
   "jp": "獅杖",
-  "en": ""
+  "en": "Mane Staff"
  },
  {
   "id": "item_075_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しじょう[n]獅子の顔が装飾された[n]杖",
-  "en": ""
+  "en": "A staff decorated with[n]a lion's face"
  },
  {
   "id": "item_076_name",
   "box": "item_name",
   "size": 16,
   "jp": "獅杖・命麗",
-  "en": ""
+  "en": "Mane Directive"
  },
  {
   "id": "item_076_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しじょうめいれい[n]獅子の力が込められた[n]杖",
-  "en": ""
+  "en": "A staff filled with[n]the power of a lion"
  },
  {
   "id": "item_077_name",
   "box": "item_name",
   "size": 16,
   "jp": "尾命変杖",
-  "en": ""
+  "en": "Redemption Rod"
  },
  {
   "id": "item_077_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おめいへんじょう[n]全ての命を変えると[n]いわれている杖",
-  "en": ""
+  "en": "They say this staff can[n]change any life"
  },
  {
   "id": "item_078_name",
   "box": "item_name",
   "size": 16,
   "jp": "異哭杖・猪",
-  "en": ""
+  "en": "Exotic Boar"
  },
  {
   "id": "item_078_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "いこくじょうちょ[n]猪の顔が装飾された杖[n]",
-  "en": ""
+  "en": "A staff decorated with[n]a boar's face"
  },
  {
   "id": "item_079_name",
   "box": "item_name",
   "size": 16,
   "jp": "壱哭壱杖",
-  "en": ""
+  "en": "King of Howls"
  },
  {
   "id": "item_079_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "いっこくいちじょう[n]振ると鬼が哭くと[n]いわれている杖",
-  "en": ""
+  "en": "They say oni howl[n]when it is swung"
  },
  {
   "id": "item_080_name",
   "box": "item_name",
   "size": 16,
   "jp": "初凝武杖",
-  "en": ""
+  "en": "All Must Pass"
  },
  {
   "id": "item_080_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しょぎょうむじょう[n]敵を無力化させると[n]いわれている杖",
-  "en": ""
+  "en": "A staff said to render[n]enemies powerless"
  },
  {
   "id": "item_081_name",
   "box": "item_name",
   "size": 16,
   "jp": "士気棒",
-  "en": ""
+  "en": "Baton"
  },
  {
   "id": "item_081_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しきぼう[n]初心者でも扱える固い棒[n]",
-  "en": ""
+  "en": "A hard stick even[n]a beginner can handle"
  },
  {
   "id": "item_082_name",
   "box": "item_name",
   "size": 16,
   "jp": "棒邪紅",
-  "en": ""
+  "en": "Rude Rod"
  },
  {
   "id": "item_082_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぼうじゃく[n]邪なモノを叩きすぎて[n]紅に染まった棒",
-  "en": ""
+  "en": "A stick dyed red from[n]beating too many evil[n]things"
  },
  {
   "id": "item_083_name",
   "box": "item_name",
   "size": 16,
   "jp": "棒邪紅・無神",
-  "en": ""
+  "en": "Rude Awakening"
  },
  {
   "id": "item_083_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぼうじゃくぶじん[n]邪なモノが神にすがる[n]ほどの威力がある棒",
-  "en": ""
+  "en": "So powerful that evil[n]things turn to the gods[n]for help"
  },
  {
   "id": "item_084_name",
   "box": "item_name",
   "size": 16,
   "jp": "新棒",
-  "en": ""
+  "en": "Patience Stick"
  },
  {
   "id": "item_084_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しんぼう[n]いつまでも新品の[n]新しさを持つ棒",
-  "en": ""
+  "en": "A stick that stays[n]as good as new forever"
  },
  {
   "id": "item_085_name",
   "box": "item_name",
   "size": 16,
   "jp": "新棒・珠嵐",
-  "en": ""
+  "en": "Out of Patience"
  },
  {
   "id": "item_085_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しんぼうたまらん[n]嵐に匹敵するほどの[n]威力を持った棒",
-  "en": ""
+  "en": "A stick with the power[n]of a raging storm"
  },
  {
   "id": "item_086_name",
   "box": "item_name",
   "size": 16,
   "jp": "尊棒",
-  "en": ""
+  "en": "Grave Club"
  },
  {
   "id": "item_086_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "そんぼう[n]威厳を持った棒[n]",
-  "en": ""
+  "en": "A stick with an air[n]of dignity"
  },
  {
   "id": "item_087_name",
   "box": "item_name",
   "size": 16,
   "jp": "尊棒・奇鬼",
-  "en": ""
+  "en": "Grave Crisis"
  },
  {
   "id": "item_087_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "そんぼうのきき[n]鬼の威厳すら叩き潰す[n]といわれる棒",
-  "en": ""
+  "en": "They say it crushes even[n]the dignity of an oni"
  },
  {
   "id": "item_088_name",
   "box": "item_name",
   "size": 16,
   "jp": "泥蛇棒",
-  "en": ""
+  "en": "Dorotabo Club"
  },
  {
   "id": "item_088_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "どろたぼう[n]蛇の形をした棒[n]",
-  "en": ""
+  "en": "A stick shaped[n]like a snake"
  },
  {
   "id": "item_089_name",
   "box": "item_name",
   "size": 16,
   "jp": "悔神棒",
-  "en": ""
+  "en": "Humble Pie"
  },
  {
   "id": "item_089_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "くいしんぼう[n]叩かれたモノは懺悔の[n]念を抱くとされる棒",
-  "en": ""
+  "en": "They say it fills all[n]it hits with remorse"
  },
  {
   "id": "item_090_name",
   "box": "item_name",
   "size": 16,
   "jp": "悔神棒・蛮罪",
-  "en": ""
+  "en": "Just Desserts"
  },
  {
   "id": "item_090_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "くいしんぼうばんざい[n]鬼ですら懺悔の念を[n]抱くとされる棒",
-  "en": ""
+  "en": "They say it fills even[n]oni with remorse"
  },
  {
   "id": "item_091_name",
   "box": "item_name",
   "size": 16,
   "jp": "姫侍杖",
-  "en": ""
+  "en": "Himeji Castaff"
  },
  {
   "id": "item_091_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひめじじょう[n]清姫の力の全てを[n]濃縮した杖",
-  "en": ""
+  "en": "A staff distilled from[n]all of Kiyohime's power"
  },
  {
   "id": "item_092_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_092_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_093_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_093_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_094_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_094_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_095_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_095_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_096_name",
   "box": "item_name",
   "size": 16,
   "jp": "短銃",
-  "en": ""
+  "en": "Pistol"
  },
  {
   "id": "item_096_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たんじゅう[n]銃身が短い一般的な銃[n]",
-  "en": ""
+  "en": "A common gun with[n]a short barrel"
  },
  {
   "id": "item_097_name",
   "box": "item_name",
   "size": 16,
   "jp": "優銃",
-  "en": ""
+  "en": "Gun-Shy"
  },
  {
   "id": "item_097_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ゆうじゅう[n]強化された短銃[n]",
-  "en": ""
+  "en": "An improved pistol"
  },
  {
   "id": "item_098_name",
   "box": "item_name",
   "size": 16,
   "jp": "優銃・不断",
-  "en": ""
+  "en": "Split Decision"
  },
  {
   "id": "item_098_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ゆうじゅうふだん[n]全てを断つことを[n]目的とされた短銃",
-  "en": ""
+  "en": "A pistol meant to cut[n]through everything"
  },
  {
   "id": "item_099_name",
   "box": "item_name",
   "size": 16,
   "jp": "鋼銃",
-  "en": ""
+  "en": "Brazen Barrel"
  },
  {
   "id": "item_099_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こうがん[n]玉鋼を用いて強化[n]された短銃",
-  "en": ""
+  "en": "A pistol upgraded with[n]tamahagane steel"
  },
  {
   "id": "item_100_name",
   "box": "item_name",
   "size": 16,
   "jp": "鋼銃武致",
-  "en": ""
+  "en": "Utterly Brazen"
  },
  {
   "id": "item_100_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こうがんむち[n]武士の刀の代わりを[n]目指して作られた銃",
-  "en": ""
+  "en": "A gun made to take[n]the place of[n]a samurai's sword"
  },
  {
   "id": "item_101_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃",
-  "en": ""
+  "en": "Gun"
  },
  {
   "id": "item_101_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅう[n]一般的な銃[n]短銃よりも強い",
-  "en": ""
+  "en": "A common gun[n]Stronger than a pistol"
  },
  {
   "id": "item_102_name",
   "box": "item_name",
   "size": 16,
   "jp": "風覆銃",
-  "en": ""
+  "en": "Rebel Wind"
  },
  {
   "id": "item_102_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふふくじゅう[n]発射された弾は風すら[n]支配するといわれる銃",
-  "en": ""
+  "en": "They say its bullets rule[n]even the wind"
  },
  {
   "id": "item_103_name",
   "box": "item_name",
   "size": 16,
   "jp": "命霊風覆銃",
-  "en": ""
+  "en": "Insubordigale"
  },
  {
   "id": "item_103_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "めいれいふふくじゅう[n]風の精霊の力が[n]込められた銃",
-  "en": ""
+  "en": "A gun filled with the[n]power of wind spirits"
  },
  {
   "id": "item_104_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃覇",
-  "en": ""
+  "en": "Gun Supreme"
  },
  {
   "id": "item_104_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅうは[n]覇気を持った者しか[n]使えないといわれる銃",
-  "en": ""
+  "en": "A gun said to demand[n]the spirit of[n]a conqueror"
  },
  {
   "id": "item_105_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃覇・鼓",
-  "en": ""
+  "en": "Boom Box"
  },
  {
   "id": "item_105_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅうばこ[n]発射音がまるで太鼓の[n]音のように響く銃",
-  "en": ""
+  "en": "Its shots boom like[n]the beat of a drum"
  },
  {
   "id": "item_106_name",
   "box": "item_name",
   "size": 16,
   "jp": "散銃",
-  "en": ""
+  "en": "Scattergun"
  },
  {
   "id": "item_106_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "さんじゅう[n]３の強化手段を用いて[n]強化された銃",
-  "en": ""
+  "en": "A gun improved[n]in 3 different ways"
  },
  {
   "id": "item_107_name",
   "box": "item_name",
   "size": 16,
   "jp": "散銃・緑刑",
-  "en": ""
+  "en": "36 Stratagems"
  },
  {
   "id": "item_107_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "さんじゅうろっけい[n]３６の強化手段を[n]用いて強化された散銃",
-  "en": ""
+  "en": "A Scattergun improved[n]in 36 different ways"
  },
  {
   "id": "item_108_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐銃",
-  "en": ""
+  "en": "Double Shot"
  },
  {
   "id": "item_108_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にじゅう[n]一発なのに二発分の[n]威力があるとされる銃",
-  "en": ""
+  "en": "They say one shot hits[n]as hard as two"
  },
  {
   "id": "item_109_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐銃・神角",
-  "en": ""
+  "en": "Split Persona"
  },
  {
   "id": "item_109_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にじゅうじんかく[n]弐銃にさらに鬼の力を[n]加えたとされる銃",
-  "en": ""
+  "en": "A Double Shot with[n]an oni's power added,[n]so they say"
  },
  {
   "id": "item_110_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃王武神",
-  "en": ""
+  "en": "Free Reign"
  },
  {
   "id": "item_110_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅうおうむじん[n]武神の力が宿っている[n]といわれる銃",
-  "en": ""
+  "en": "A gun said to house[n]the power of a war god"
  },
  {
   "id": "item_111_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃神雷牙",
-  "en": ""
+  "en": "Thunder Liger"
  },
  {
   "id": "item_111_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅうしんらいが[n]雷神の力が宿っている[n]といわれる銃",
-  "en": ""
+  "en": "A gun said to house[n]the power of the[n]thunder god"
  },
  {
   "id": "item_112_name",
   "box": "item_name",
   "size": 16,
   "jp": "長銃",
-  "en": ""
+  "en": "Rifle"
  },
  {
   "id": "item_112_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ちょうじゅう[n]銃身が長く設計された[n]銃",
-  "en": ""
+  "en": "A gun designed with[n]a long barrel"
  },
  {
   "id": "item_113_name",
   "box": "item_name",
   "size": 16,
   "jp": "長銃・技牙",
-  "en": ""
+  "en": "Frolic Fang"
  },
  {
   "id": "item_113_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ちょうじゅうぎが[n]喰らった者は牙で咬ま[n]れたように感じる銃",
-  "en": ""
+  "en": "Those hit by it feel as if[n]they had been bitten"
  },
  {
   "id": "item_114_name",
   "box": "item_name",
   "size": 16,
   "jp": "霞銃",
-  "en": ""
+  "en": "100% Juice"
  },
  {
   "id": "item_114_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かじゅう[n]発射された弾が霞むほ[n]どの威力を持つ長銃",
-  "en": ""
+  "en": "A rifle so powerful that[n]its bullets blur"
  },
  {
   "id": "item_115_name",
   "box": "item_name",
   "size": 16,
   "jp": "武霞銃",
-  "en": ""
+  "en": "0% Juice"
  },
  {
   "id": "item_115_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "むかじゅう[n]霞銃の威力をさらに[n]強化した長銃",
-  "en": ""
+  "en": "An even stronger[n]100% Juice"
  },
  {
   "id": "item_116_name",
   "box": "item_name",
   "size": 16,
   "jp": "燃銃",
-  "en": ""
+  "en": "Yearly Round"
  },
  {
   "id": "item_116_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ねんじゅう[n]火薬の効率を[n]強化させた長銃",
-  "en": ""
+  "en": "A rifle upgraded to make[n]better use of gunpowder"
  },
  {
   "id": "item_117_name",
   "box": "item_name",
   "size": 16,
   "jp": "念殻燃銃",
-  "en": ""
+  "en": "All Year Round"
  },
  {
   "id": "item_117_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ねんがらねんじゅう[n]持つ者の意思を伝える[n]とされる長銃",
-  "en": ""
+  "en": "A rifle said to convey[n]its bearer's will"
  },
  {
   "id": "item_118_name",
   "box": "item_name",
   "size": 16,
   "jp": "百銃",
-  "en": ""
+  "en": "Hundred Eyes"
  },
  {
   "id": "item_118_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひゃくがん[n]百目の力の全てを[n]濃縮した銃",
-  "en": ""
+  "en": "A gun distilled from[n]all of Hyakume's power"
  },
  {
   "id": "item_119_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_119_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_120_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_120_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_121_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_121_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_122_name",
   "box": "item_name",
   "size": 16,
   "jp": "試作弾",
-  "en": ""
+  "en": "Test Bullet"
  },
  {
   "id": "item_122_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しさくだん[n]威力は高くない[n]実験的に作られた弾",
-  "en": ""
+  "en": "An experimental bullet[n]Not very powerful"
  },
  {
   "id": "item_123_name",
   "box": "item_name",
   "size": 16,
   "jp": "弾",
-  "en": ""
+  "en": "Bullet"
  },
  {
   "id": "item_123_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たま[n]一般的な弾[n]",
-  "en": ""
+  "en": "A common bullet"
  },
  {
   "id": "item_124_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒の弾",
-  "en": ""
+  "en": "Poison Bullet"
  },
  {
   "id": "item_124_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "どくのたま[n]相手を毒状態に[n]する事がある弾",
-  "en": ""
+  "en": "A bullet that can[n]poison its target"
  },
  {
   "id": "item_125_name",
   "box": "item_name",
   "size": 16,
   "jp": "眠りの弾",
-  "en": ""
+  "en": "Sleep Bullet"
  },
  {
   "id": "item_125_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ねむりのたま[n]相手を睡眠状態に[n]する事がある弾",
-  "en": ""
+  "en": "A bullet that can put[n]its target to sleep"
  },
  {
   "id": "item_126_name",
   "box": "item_name",
   "size": 16,
   "jp": "封技の弾",
-  "en": ""
+  "en": "Sealing Bullet"
  },
  {
   "id": "item_126_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふうぎのたま[n]相手を技封じ状態に[n]する事がある弾",
-  "en": ""
+  "en": "A bullet that can seal[n]its target's skills"
  },
  {
   "id": "item_127_name",
   "box": "item_name",
   "size": 16,
   "jp": "大弾",
-  "en": ""
+  "en": "Big Bullet"
  },
  {
   "id": "item_127_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おおだま[n]強化された弾[n]",
-  "en": ""
+  "en": "An improved bullet"
  },
  {
   "id": "item_128_name",
   "box": "item_name",
   "size": 16,
   "jp": "大弾・燕",
-  "en": ""
+  "en": "Grand Finale"
  },
  {
   "id": "item_128_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "だいだんえん[n]目に留まる事がない[n]速さを持つ弾",
-  "en": ""
+  "en": "A bullet too fast[n]for the eye to catch"
  },
  {
   "id": "item_129_name",
   "box": "item_name",
   "size": 16,
   "jp": "逸致弾・血",
-  "en": ""
+  "en": "United Front"
  },
  {
   "id": "item_129_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "いっちだんけつ[n]血を出す事なく[n]死を与えるとされる弾",
-  "en": ""
+  "en": "They say it kills without[n]spilling a drop of blood"
  },
  {
   "id": "item_130_name",
   "box": "item_name",
   "size": 16,
   "jp": "一投猟弾",
-  "en": ""
+  "en": "One Fell Shot"
  },
  {
   "id": "item_130_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "いっとうりょうだん[n]大猟を依願して[n]作られた弾",
-  "en": ""
+  "en": "A bullet made with a[n]prayer for a good hunt"
  },
  {
   "id": "item_131_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐本獣弾",
-  "en": ""
+  "en": "Tip to Tip"
  },
  {
   "id": "item_131_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にほんじゅうだん[n]獣の力が宿っている弾[n]",
-  "en": ""
+  "en": "A bullet that houses[n]the power of beasts"
  },
  {
   "id": "item_132_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐本王弾",
-  "en": ""
+  "en": "Coast to Coast"
  },
  {
   "id": "item_132_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "にほんおうだん[n]覇王が護身用に[n]使っていたとされる弾",
-  "en": ""
+  "en": "They say a conqueror[n]used it for self-defense"
  },
  {
   "id": "item_133_name",
   "box": "item_name",
   "size": 16,
   "jp": "厳護道弾",
-  "en": ""
+  "en": "Unspeakable"
  },
  {
   "id": "item_133_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ごんごどうだん[n]全ての護りを打ち砕く[n]といわれている弾",
-  "en": ""
+  "en": "A bullet said to shatter[n]every defense"
  },
  {
   "id": "item_134_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_134_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_135_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_135_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_136_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_136_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_137_name",
   "box": "item_name",
   "size": 16,
   "jp": "小盾",
-  "en": ""
+  "en": "Small Shield"
  },
  {
   "id": "item_137_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しょうたて[n]初心者でも扱える[n]小さな盾",
-  "en": ""
+  "en": "A small shield even[n]a beginner can handle"
  },
  {
   "id": "item_138_name",
   "box": "item_name",
   "size": 16,
   "jp": "月盾",
-  "en": ""
+  "en": "Moon Shield"
  },
  {
   "id": "item_138_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "つきたて[n]満月のように丸い盾[n]",
-  "en": ""
+  "en": "A shield as round[n]as the full moon"
  },
  {
   "id": "item_139_name",
   "box": "item_name",
   "size": 16,
   "jp": "月盾・重智",
-  "en": ""
+  "en": "Mochi Shield"
  },
  {
   "id": "item_139_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "つきたてのおもち[n]月盾をさらに強化した[n]盾",
-  "en": ""
+  "en": "The Moon Shield, made[n]even stronger"
  },
  {
   "id": "item_140_name",
   "box": "item_name",
   "size": 16,
   "jp": "金盾",
-  "en": ""
+  "en": "Gold Plate"
  },
  {
   "id": "item_140_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こんだて[n]金のような輝きを持つ[n]盾",
-  "en": ""
+  "en": "A shield that gleams[n]like gold"
  },
  {
   "id": "item_141_name",
   "box": "item_name",
   "size": 16,
   "jp": "狂金盾",
-  "en": ""
+  "en": "Today's Special"
  },
  {
   "id": "item_141_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きょうのこんだて[n]恐ろしいほどの輝きを[n]持つ盾",
-  "en": ""
+  "en": "A shield with a[n]fearsome gleam"
  },
  {
   "id": "item_142_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾",
-  "en": ""
+  "en": "Shield"
  },
  {
   "id": "item_142_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たて[n]一般的な盾[n]",
-  "en": ""
+  "en": "A common shield"
  },
  {
   "id": "item_143_name",
   "box": "item_name",
   "size": 16,
   "jp": "鬼盾与志",
-  "en": ""
+  "en": "Oni Too Kind"
  },
  {
   "id": "item_143_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きだてよし[n]持つ者に鬼の力を[n]与えるとされる盾",
-  "en": ""
+  "en": "They say it grants[n]its bearer an oni's power"
  },
  {
   "id": "item_144_name",
   "box": "item_name",
   "size": 16,
   "jp": "新鮮捕盾",
-  "en": ""
+  "en": "Fresh Catch"
  },
  {
   "id": "item_144_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しんせんとれたて[n]ある組織で[n]作られたとされる盾",
-  "en": ""
+  "en": "A shield said to be made[n]by a certain group"
  },
  {
   "id": "item_145_name",
   "box": "item_name",
   "size": 16,
   "jp": "大盾",
-  "en": ""
+  "en": "Large Shield"
  },
  {
   "id": "item_145_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おおたて[n]大きな盾[n]",
-  "en": ""
+  "en": "A large shield"
  },
  {
   "id": "item_146_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾・魔奇",
-  "en": ""
+  "en": "Magic Datemaki"
  },
  {
   "id": "item_146_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "だてまき[n]魔の力によって[n]作られたとされる盾",
-  "en": ""
+  "en": "A shield said to be made[n]with the power of magic"
  },
  {
   "id": "item_147_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾・芽鐘",
-  "en": ""
+  "en": "Blind Date"
  },
  {
   "id": "item_147_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "だてめがね[n]叩くとゴーンと[n]鐘のように鳴る盾",
-  "en": ""
+  "en": "A shield that rings like[n]a bell when you hit it"
  },
  {
   "id": "item_148_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾・雅宗",
-  "en": ""
+  "en": "Masamune Date"
  },
  {
   "id": "item_148_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "だてまさむね[n]とても雅な装飾が[n]されている盾",
-  "en": ""
+  "en": "A shield with very[n]elegant decorations"
  },
  {
   "id": "item_149_name",
   "box": "item_name",
   "size": 16,
   "jp": "散怪盾",
-  "en": ""
+  "en": "3-Story Shield"
  },
  {
   "id": "item_149_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "さんかいだて[n]妖怪の力を分散させる[n]といわれる盾",
-  "en": ""
+  "en": "They say it scatters[n]the power of yokai"
  },
  {
   "id": "item_150_name",
   "box": "item_name",
   "size": 16,
   "jp": "護界盾",
-  "en": ""
+  "en": "5-Story Shield"
  },
  {
   "id": "item_150_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ごかいだて[n]世界の護りを得られる[n]といわれる盾",
-  "en": ""
+  "en": "They say it brings you[n]the world's protection"
  },
  {
   "id": "item_151_name",
   "box": "item_name",
   "size": 16,
   "jp": "百戒盾",
-  "en": ""
+  "en": "100-Story Shield"
  },
  {
   "id": "item_151_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひゃっかいだて[n]全ての攻撃から身を[n]守るといわれる盾",
-  "en": ""
+  "en": "They say it guards you[n]from every attack"
  },
  {
   "id": "item_152_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾無の盾",
-  "en": ""
+  "en": "Shieldless Shield"
  },
  {
   "id": "item_152_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たてなしのたて[n]源氏八領の最後の一領[n]の失われた盾",
-  "en": ""
+  "en": "The lost shield from[n]the last of the eight[n]Genji suits of armor"
  },
  {
   "id": "item_153_name",
   "box": "item_name",
   "size": 16,
   "jp": "浄玻璃鏡",
-  "en": ""
+  "en": "Johari Mirror"
  },
  {
   "id": "item_153_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じょうはりのかがみ[n]善悪を見抜くと[n]言われている盾",
-  "en": ""
+  "en": "A shield said to tell[n]good from evil"
  },
  {
   "id": "item_154_name",
   "box": "item_name",
   "size": 16,
   "jp": "八咫鏡",
-  "en": ""
+  "en": "Yata Mirror"
  },
  {
   "id": "item_154_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "やたのかがみ[n]まるで鏡のように[n]磨かれた神秘的な盾",
-  "en": ""
+  "en": "A mystic shield polished[n]like a mirror"
  },
  {
   "id": "item_155_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_155_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_156_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_156_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_157_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_157_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_158_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_158_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_159_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_159_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_160_name",
   "box": "item_name",
   "size": 16,
   "jp": "錆びた短剣",
-  "en": ""
+  "en": "Rusty Dagger"
  },
  {
   "id": "item_160_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "さびたたんけん[n]錆びてしまった短剣[n]あまり価値はない",
-  "en": ""
+  "en": "A dagger gone rusty[n]Not worth much"
  },
  {
   "id": "item_161_name",
   "box": "item_name",
   "size": 16,
   "jp": "古びた刀剣",
-  "en": ""
+  "en": "Worn-Out Sword"
  },
  {
   "id": "item_161_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふるびたとうけん[n]古びてしまった刀剣[n]あまり価値はない",
-  "en": ""
+  "en": "A sword worn out[n]with age[n]Not worth much"
  },
  {
   "id": "item_162_name",
   "box": "item_name",
   "size": 16,
   "jp": "折れた杖",
-  "en": ""
+  "en": "Broken Staff"
  },
  {
   "id": "item_162_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おれたつえ[n]折れてしまった杖[n]あまり価値はない",
-  "en": ""
+  "en": "A staff snapped in two[n]Not worth much"
  },
  {
   "id": "item_163_name",
   "box": "item_name",
   "size": 16,
   "jp": "折れた士気棒",
-  "en": ""
+  "en": "Broken Baton"
  },
  {
   "id": "item_163_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おれたしきぼう[n]折れてしまった士気棒[n]あまり価値はない",
-  "en": ""
+  "en": "A baton snapped in two[n]Not worth much"
  },
  {
   "id": "item_164_name",
   "box": "item_name",
   "size": 16,
   "jp": "壊れた短銃",
-  "en": ""
+  "en": "Broken Pistol"
  },
  {
   "id": "item_164_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こわれたたんじゅう[n]壊れてしまった短銃[n]あまり価値はない",
-  "en": ""
+  "en": "A pistol that broke[n]Not worth much"
  },
  {
   "id": "item_165_name",
   "box": "item_name",
   "size": 16,
   "jp": "壊れた銃",
-  "en": ""
+  "en": "Broken Gun"
  },
  {
   "id": "item_165_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こわれたじゅう[n]壊れてしまった銃[n]あまり価値はない",
-  "en": ""
+  "en": "A gun that broke[n]Not worth much"
  },
  {
   "id": "item_166_name",
   "box": "item_name",
   "size": 16,
   "jp": "壊れた長銃",
-  "en": ""
+  "en": "Broken Rifle"
  },
  {
   "id": "item_166_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こわれたちょうじゅう[n]壊れてしまった長銃[n]あまり価値はない",
-  "en": ""
+  "en": "A rifle that broke[n]Not worth much"
  },
  {
   "id": "item_167_name",
   "box": "item_name",
   "size": 16,
   "jp": "小鍋のふた",
-  "en": ""
+  "en": "Small Pot Lid"
  },
  {
   "id": "item_167_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こなべのふた[n]一般家庭にも[n]ありそうな鍋のふた",
-  "en": ""
+  "en": "The sort of pot lid[n]any home might have"
  },
  {
   "id": "item_168_name",
   "box": "item_name",
   "size": 16,
   "jp": "壊れた盾",
-  "en": ""
+  "en": "Broken Shield"
  },
  {
   "id": "item_168_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こわれたたて[n]壊れてしまった盾[n]あまり価値はない",
-  "en": ""
+  "en": "A shield that broke[n]Not worth much"
  },
  {
   "id": "item_169_name",
   "box": "item_name",
   "size": 16,
   "jp": "鉄くず",
-  "en": ""
+  "en": "Iron Scrap"
  },
  {
   "id": "item_169_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "てつくず[n]とても小さい鉄の破片[n]",
-  "en": ""
+  "en": "A very small piece[n]of iron"
  },
  {
   "id": "item_170_name",
   "box": "item_name",
   "size": 16,
   "jp": "鉄",
-  "en": ""
+  "en": "Iron"
  },
  {
   "id": "item_170_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "てつ[n]ある程度の大きさの鉄[n]",
-  "en": ""
+  "en": "A fair-sized piece[n]of iron"
  },
  {
   "id": "item_171_name",
   "box": "item_name",
   "size": 16,
   "jp": "玉鋼",
-  "en": ""
+  "en": "Tamahagane"
  },
  {
   "id": "item_171_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たまはがね[n]とても固い鉄[n]",
-  "en": ""
+  "en": "Very hard steel"
  },
  {
   "id": "item_172_name",
   "box": "item_name",
   "size": 16,
   "jp": "木くず",
-  "en": ""
+  "en": "Wood Chips"
  },
  {
   "id": "item_172_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きくず[n]とても小さい木の破片[n]",
-  "en": ""
+  "en": "Very small bits of wood"
  },
  {
   "id": "item_173_name",
   "box": "item_name",
   "size": 16,
   "jp": "木片",
-  "en": ""
+  "en": "Wood Block"
  },
  {
   "id": "item_173_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "もくへん[n]ある程度の大きさを[n]持つ木の破片",
-  "en": ""
+  "en": "A fair-sized piece[n]of wood"
  },
  {
   "id": "item_174_name",
   "box": "item_name",
   "size": 16,
   "jp": "朴の木",
-  "en": ""
+  "en": "Magnolia Wood"
  },
  {
   "id": "item_174_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ほおのき[n]とても固い木の破片[n]",
-  "en": ""
+  "en": "A piece of very[n]hard wood"
  },
  {
   "id": "item_175_name",
   "box": "item_name",
   "size": 16,
   "jp": "雑草",
-  "en": ""
+  "en": "Weeds"
  },
  {
   "id": "item_175_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ざっそう[n]その辺にも[n]生えていそうな草",
-  "en": ""
+  "en": "The sort of grass that[n]grows almost anywhere"
  },
  {
   "id": "item_176_name",
   "box": "item_name",
   "size": 16,
   "jp": "樹木子の枝",
-  "en": ""
+  "en": "Jubokko Branch"
  },
  {
   "id": "item_176_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅぼっこのえだ[n]みずみずしい[n]樹木子の枝",
-  "en": ""
+  "en": "A fresh, moist branch[n]of a Jubokko"
  },
  {
   "id": "item_177_name",
   "box": "item_name",
   "size": 16,
   "jp": "樹木子の葉",
-  "en": ""
+  "en": "Jubokko Leaf"
  },
  {
   "id": "item_177_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅぼっこのは[n]みずみずしい[n]樹木子の葉",
-  "en": ""
+  "en": "A fresh, moist leaf[n]of a Jubokko"
  },
  {
   "id": "item_178_name",
   "box": "item_name",
   "size": 16,
   "jp": "木魚の鱗",
-  "en": ""
+  "en": "Mokugyo Scale"
  },
  {
   "id": "item_178_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "もくぎょのうろこ[n]異様な輝きを出す[n]木魚達磨の鱗",
-  "en": ""
+  "en": "A scale of a Mokugyo[n]Daruma, with an eerie[n]gleam"
  },
  {
   "id": "item_179_name",
   "box": "item_name",
   "size": 16,
   "jp": "樹林子の尾葉",
-  "en": ""
+  "en": "Jurinko Tail Leaf"
  },
  {
   "id": "item_179_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゅりんこのおば[n]樹林子の特定の枝に[n]生えている葉",
-  "en": ""
+  "en": "A leaf that grows on one[n]special Jurinko branch"
  },
  {
   "id": "item_180_name",
   "box": "item_name",
   "size": 16,
   "jp": "鬼火の残り火",
-  "en": ""
+  "en": "Onibi Ember"
  },
  {
   "id": "item_180_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おにびののこりび[n]不思議と熱くない[n]鬼火の残り火",
-  "en": ""
+  "en": "What is left of an Onibi[n]Strangely, it isn't hot"
  },
  {
   "id": "item_181_name",
   "box": "item_name",
   "size": 16,
   "jp": "狂鬼の爪",
-  "en": ""
+  "en": "Mad Oni Claw"
  },
  {
   "id": "item_181_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きょうきのつめ[n]恨みのこもった[n]狂った鬼の爪",
-  "en": ""
+  "en": "The claw of a mad oni[n]Filled with hatred"
  },
  {
   "id": "item_182_name",
   "box": "item_name",
   "size": 16,
   "jp": "狂鬼の角",
-  "en": ""
+  "en": "Mad Oni Horn"
  },
  {
   "id": "item_182_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きょうきのつの[n]恨みのこもった[n]狂った鬼の角",
-  "en": ""
+  "en": "The horn of a mad oni[n]Filled with hatred"
  },
  {
   "id": "item_183_name",
   "box": "item_name",
   "size": 16,
   "jp": "狐火の残り火",
-  "en": ""
+  "en": "Kitsunebi Ember"
  },
  {
   "id": "item_183_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きつねびののこりび[n]ほんのりと温かい[n]狐火の残り火",
-  "en": ""
+  "en": "What is left of[n]a Kitsunebi[n]Faintly warm"
  },
  {
   "id": "item_184_name",
   "box": "item_name",
   "size": 16,
   "jp": "剛鬼の角",
-  "en": ""
+  "en": "Mighty Oni Horn"
  },
  {
   "id": "item_184_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ごうきのつの[n]恨みのこもった[n]剛き鬼の角",
-  "en": ""
+  "en": "A mighty oni's horn[n]Filled with hatred"
  },
  {
   "id": "item_185_name",
   "box": "item_name",
   "size": 16,
   "jp": "一つ目の皮",
-  "en": ""
+  "en": "One-Eye Hide"
  },
  {
   "id": "item_185_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひとつめのかわ[n]強い妖力を持った[n]妖怪の皮",
-  "en": ""
+  "en": "The hide of a yokai with[n]strong mystic power"
  },
  {
   "id": "item_186_name",
   "box": "item_name",
   "size": 16,
   "jp": "一つ目の爪",
-  "en": ""
+  "en": "One-Eye Claw"
  },
  {
   "id": "item_186_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひとつめのつめ[n]強い妖力を持った[n]妖怪の爪",
-  "en": ""
+  "en": "The claw of a yokai with[n]strong mystic power"
  },
  {
   "id": "item_187_name",
   "box": "item_name",
   "size": 16,
   "jp": "一つ目の骨",
-  "en": ""
+  "en": "One-Eye Bone"
  },
  {
   "id": "item_187_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひとつめのほね[n]強い妖力を持った[n]妖怪の骨",
-  "en": ""
+  "en": "The bone of a yokai with[n]strong mystic power"
  },
  {
   "id": "item_188_name",
   "box": "item_name",
   "size": 16,
   "jp": "一つ目の目",
-  "en": ""
+  "en": "One-Eye Eyeball"
  },
  {
   "id": "item_188_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひとつめのめ[n]強い妖力を持った[n]妖怪の目",
-  "en": ""
+  "en": "The eye of a yokai with[n]strong mystic power"
  },
  {
   "id": "item_189_name",
   "box": "item_name",
   "size": 16,
   "jp": "一つ目の腕",
-  "en": ""
+  "en": "One-Eye Arm"
  },
  {
   "id": "item_189_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひとつめのうで[n]強い妖力を持った[n]妖怪の腕",
-  "en": ""
+  "en": "The arm of a yokai with[n]strong mystic power"
  },
  {
   "id": "item_190_name",
   "box": "item_name",
   "size": 16,
   "jp": "べとべとした塊",
-  "en": ""
+  "en": "Sticky Lump"
  },
  {
   "id": "item_190_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "べとべとしたかたまり[n]腐った匂いのする[n]べとべとした塊",
-  "en": ""
+  "en": "A sticky lump that[n]smells rotten"
  },
  {
   "id": "item_191_name",
   "box": "item_name",
   "size": 16,
   "jp": "破れた大傘",
-  "en": ""
+  "en": "Torn Umbrella"
  },
  {
   "id": "item_191_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "やぶれたおおがさ[n]破れてしまっている[n]大きな傘",
-  "en": ""
+  "en": "A large umbrella[n]that is badly torn"
  },
  {
   "id": "item_192_name",
   "box": "item_name",
   "size": 16,
   "jp": "豪華な大傘",
-  "en": ""
+  "en": "Fancy Umbrella"
  },
  {
   "id": "item_192_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ごうかなおおがさ[n]とても豪華な大きな傘[n]まだ使えそう",
-  "en": ""
+  "en": "A large, very fancy[n]umbrella[n]It still looks usable"
  },
  {
   "id": "item_193_name",
   "box": "item_name",
   "size": 16,
   "jp": "彩色葉",
-  "en": ""
+  "en": "Colorful Leaf"
  },
  {
   "id": "item_193_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "さいしょくは[n]とても色鮮やかな[n]樹林子の葉",
-  "en": ""
+  "en": "A very colorful leaf[n]of a Jurinko"
  },
  {
   "id": "item_194_name",
   "box": "item_name",
   "size": 16,
   "jp": "豪華な灰",
-  "en": ""
+  "en": "Fancy Ashes"
  },
  {
   "id": "item_194_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ごうかなはい[n]価値がある物が燃えた[n]後に残った灰",
-  "en": ""
+  "en": "What was left after[n]something valuable[n]burned"
  },
  {
   "id": "item_195_name",
   "box": "item_name",
   "size": 16,
   "jp": "酒呑の酒",
-  "en": ""
+  "en": "Shuten's Sake"
  },
  {
   "id": "item_195_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しゅてんのさけ[n]酒呑童子が飲んだと[n]いわれる酒",
-  "en": ""
+  "en": "The sake Shuten Doji[n]is said to have drunk"
  },
  {
   "id": "item_196_name",
   "box": "item_name",
   "size": 16,
   "jp": "きれいな箱",
-  "en": ""
+  "en": "Pretty Box"
  },
  {
   "id": "item_196_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きれいなはこ[n]とてもきれいな箱[n]",
-  "en": ""
+  "en": "A very pretty box"
  },
  {
   "id": "item_197_name",
   "box": "item_name",
   "size": 16,
   "jp": "銅",
-  "en": ""
+  "en": "Copper"
  },
  {
   "id": "item_197_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "どう[n]合成素材として[n]使われる金属",
-  "en": ""
+  "en": "A metal used as[n]a synthesis material"
  },
  {
   "id": "item_198_name",
   "box": "item_name",
   "size": 16,
   "jp": "銀",
-  "en": ""
+  "en": "Silver"
  },
  {
   "id": "item_198_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぎん[n]合成素材として[n]使われる金属",
-  "en": ""
+  "en": "A metal used as[n]a synthesis material"
  },
  {
   "id": "item_199_name",
   "box": "item_name",
   "size": 16,
   "jp": "金",
-  "en": ""
+  "en": "Gold"
  },
  {
   "id": "item_199_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きん[n]合成素材として[n]使われる金属",
-  "en": ""
+  "en": "A metal used as[n]a synthesis material"
  },
  {
   "id": "item_200_name",
   "box": "item_name",
   "size": 16,
   "jp": "金剛石",
-  "en": ""
+  "en": "Diamond"
  },
  {
   "id": "item_200_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こんごうせき[n]合成素材として[n]使われる金属っぽい石",
-  "en": ""
+  "en": "A stone, sort of like[n]metal. Used as[n]a synthesis material"
  },
  {
   "id": "item_201_name",
   "box": "item_name",
   "size": 16,
   "jp": "黒曜石",
-  "en": ""
+  "en": "Obsidian"
  },
  {
   "id": "item_201_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こくようせき[n]合成素材として[n]使われる金属っぽい石",
-  "en": ""
+  "en": "A stone, sort of like[n]metal. Used as[n]a synthesis material"
  },
  {
   "id": "item_202_name",
   "box": "item_name",
   "size": 16,
   "jp": "真珠",
-  "en": ""
+  "en": "Pearl"
  },
  {
   "id": "item_202_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しんじゅ[n]光り輝いている真珠[n]",
-  "en": ""
+  "en": "A brightly shining pearl"
  },
  {
   "id": "item_203_name",
   "box": "item_name",
   "size": 16,
   "jp": "黒真珠",
-  "en": ""
+  "en": "Black Pearl"
  },
  {
   "id": "item_203_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "くろしんじゅ[n]黒光りする珍しい真珠[n]",
-  "en": ""
+  "en": "A rare pearl with[n]a black gleam"
  },
  {
   "id": "item_204_name",
   "box": "item_name",
   "size": 16,
   "jp": "賢者の石",
-  "en": ""
+  "en": "Philosopher's Stone"
  },
  {
   "id": "item_204_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "けんじゃのいし[n]知識を与えるとされる[n]石",
-  "en": ""
+  "en": "A stone said to[n]grant knowledge"
  },
  {
   "id": "item_205_name",
   "box": "item_name",
   "size": 16,
   "jp": "魅惑の欠片",
-  "en": ""
+  "en": "Shard of Allure"
  },
  {
   "id": "item_205_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "みわくのかけら[n]持つ者に魅惑を[n]感じさせる欠片",
-  "en": ""
+  "en": "Gives its bearer[n]a sense of allure"
  },
  {
   "id": "item_206_name",
   "box": "item_name",
   "size": 16,
   "jp": "雷鳴の欠片",
-  "en": ""
+  "en": "Shard of Thunder"
  },
  {
   "id": "item_206_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "らいめいのかけら[n]持つ者に雷鳴を[n]感じさせる欠片",
-  "en": ""
+  "en": "Gives its bearer[n]a sense of thunder"
  },
  {
   "id": "item_207_name",
   "box": "item_name",
   "size": 16,
   "jp": "雪原の欠片",
-  "en": ""
+  "en": "Shard of Snowfields"
  },
  {
   "id": "item_207_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "せつげんのかけら[n]持つ者に雪原を[n]感じさせる欠片",
-  "en": ""
+  "en": "Gives its bearer a sense[n]of snowy plains"
  },
  {
   "id": "item_208_name",
   "box": "item_name",
   "size": 16,
   "jp": "濃霧の欠片",
-  "en": ""
+  "en": "Shard of Thick Fog"
  },
  {
   "id": "item_208_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "のうむのかけら[n]持つ者に濃霧を[n]感じさせる欠片",
-  "en": ""
+  "en": "Gives its bearer a sense[n]of dense fog"
  },
  {
   "id": "item_209_name",
   "box": "item_name",
   "size": 16,
   "jp": "光明の欠片",
-  "en": ""
+  "en": "Shard of Light"
  },
  {
   "id": "item_209_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こうみょうのかけら[n]持つ者に光明を[n]感じさせる欠片",
-  "en": ""
+  "en": "Gives its bearer[n]a sense of bright light"
  },
  {
   "id": "item_210_name",
   "box": "item_name",
   "size": 16,
   "jp": "暗闇の欠片",
-  "en": ""
+  "en": "Shard of Darkness"
  },
  {
   "id": "item_210_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "くらやみのかけら[n]持つ者に暗闇を[n]感じさせる欠片",
-  "en": ""
+  "en": "Gives its bearer[n]a sense of darkness"
  },
  {
   "id": "item_211_name",
   "box": "item_name",
   "size": 16,
   "jp": "夢幻の欠片",
-  "en": ""
+  "en": "Shard of Dreams"
  },
  {
   "id": "item_211_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "むげんのかけら[n]持つ者に夢幻を[n]感じさせる欠片",
-  "en": ""
+  "en": "Gives its bearer a sense[n]of dreams and visions"
  },
  {
   "id": "item_212_name",
   "box": "item_name",
   "size": 16,
   "jp": "誠の心",
-  "en": ""
+  "en": "Heart of Sincerity"
  },
  {
   "id": "item_212_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "せいのこころ[n]武士道を示す心の一つ[n]",
-  "en": ""
+  "en": "One of the hearts that[n]make up bushido"
  },
  {
   "id": "item_213_name",
   "box": "item_name",
   "size": 16,
   "jp": "義の心",
-  "en": ""
+  "en": "Heart of Justice"
  },
  {
   "id": "item_213_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぎのこころ[n]武士道を示す心の一つ[n]",
-  "en": ""
+  "en": "One of the hearts that[n]make up bushido"
  },
  {
   "id": "item_214_name",
   "box": "item_name",
   "size": 16,
   "jp": "礼の心",
-  "en": ""
+  "en": "Heart of Courtesy"
  },
  {
   "id": "item_214_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "れいのこころ[n]武士道を示す心の一つ[n]",
-  "en": ""
+  "en": "One of the hearts that[n]make up bushido"
  },
  {
   "id": "item_215_name",
   "box": "item_name",
   "size": 16,
   "jp": "忠の心",
-  "en": ""
+  "en": "Heart of Loyalty"
  },
  {
   "id": "item_215_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ちゅうのこころ[n]武士道を示す心の一つ[n]",
-  "en": ""
+  "en": "One of the hearts that[n]make up bushido"
  },
  {
   "id": "item_216_name",
   "box": "item_name",
   "size": 16,
   "jp": "仁の心",
-  "en": ""
+  "en": "Heart of Mercy"
  },
  {
   "id": "item_216_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じんのこころ[n]武士道を示す心の一つ[n]",
-  "en": ""
+  "en": "One of the hearts that[n]make up bushido"
  },
  {
   "id": "item_217_name",
   "box": "item_name",
   "size": 16,
   "jp": "勇の心",
-  "en": ""
+  "en": "Heart of Courage"
  },
  {
   "id": "item_217_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ゆうのこころ[n]武士道を示す心の一つ[n]",
-  "en": ""
+  "en": "One of the hearts that[n]make up bushido"
  },
  {
   "id": "item_218_name",
   "box": "item_name",
   "size": 16,
   "jp": "名の心",
-  "en": ""
+  "en": "Heart of Honor"
  },
  {
   "id": "item_218_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "めいのこころ[n]武士道を示す心の一つ[n]",
-  "en": ""
+  "en": "One of the hearts that[n]make up bushido"
  },
  {
   "id": "item_219_name",
   "box": "item_name",
   "size": 16,
   "jp": "百獣の証",
-  "en": ""
+  "en": "Mark of the Beasts"
  },
  {
   "id": "item_219_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひゃくじゅうのあかし[n]百獣の王が[n]持っていたとされる証",
-  "en": ""
+  "en": "A mark that the king[n]of beasts is said[n]to have owned"
  },
  {
   "id": "item_220_name",
   "box": "item_name",
   "size": 16,
   "jp": "武士の証",
-  "en": ""
+  "en": "Mark of the Samurai"
  },
  {
   "id": "item_220_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぶしのあかし[n]有名な武士が[n]持っていたとされる証",
-  "en": ""
+  "en": "A mark that a famous[n]samurai is said[n]to have owned"
  },
  {
   "id": "item_221_name",
   "box": "item_name",
   "size": 16,
   "jp": "覇王の証",
-  "en": ""
+  "en": "Mark of the Overlord"
  },
  {
   "id": "item_221_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "はおうのあかし[n]古の覇王が[n]持っていたとされる証",
-  "en": ""
+  "en": "A mark that an ancient[n]overlord is said[n]to have owned"
  },
  {
   "id": "item_222_name",
   "box": "item_name",
   "size": 16,
   "jp": "嵐神の御魂",
-  "en": ""
+  "en": "Storm God's Soul"
  },
  {
   "id": "item_222_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "らんじんのみたま[n]嵐神の力が[n]宿っている珠",
-  "en": ""
+  "en": "A jewel that houses[n]the storm god's power"
  },
  {
   "id": "item_223_name",
   "box": "item_name",
   "size": 16,
   "jp": "魔神の御魂",
-  "en": ""
+  "en": "Demon God's Soul"
  },
  {
   "id": "item_223_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まじんのみたま[n]魔神の力が[n]宿っている珠",
-  "en": ""
+  "en": "A jewel that houses[n]the demon god's power"
  },
  {
   "id": "item_224_name",
   "box": "item_name",
   "size": 16,
   "jp": "武神の御魂",
-  "en": ""
+  "en": "War God's Soul"
  },
  {
   "id": "item_224_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぶじんのみたま[n]武神の力が[n]宿っている珠",
-  "en": ""
+  "en": "A jewel that houses[n]the war god's power"
  },
  {
   "id": "item_225_name",
   "box": "item_name",
   "size": 16,
   "jp": "風神の御魂",
-  "en": ""
+  "en": "Wind God's Soul"
  },
  {
   "id": "item_225_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふうじんのみたま[n]風神の力が[n]宿っている珠",
-  "en": ""
+  "en": "A jewel that houses[n]the wind god's power"
  },
  {
   "id": "item_226_name",
   "box": "item_name",
   "size": 16,
   "jp": "雷神の御魂",
-  "en": ""
+  "en": "Thunder God's Soul"
  },
  {
   "id": "item_226_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "らいじんのみたま[n]雷神の力が[n]宿っている珠",
-  "en": ""
+  "en": "A jewel that houses[n]the thunder god's power"
  },
  {
   "id": "item_227_name",
   "box": "item_name",
   "size": 16,
   "jp": "邪鬼払いの札",
-  "en": ""
+  "en": "Oni-Ward Talisman"
  },
  {
   "id": "item_227_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゃきはらいのふだ[n]鬼の力を払うとされる[n]お札",
-  "en": ""
+  "en": "A talisman said to[n]drive off an oni's power"
  },
  {
   "id": "item_228_name",
   "box": "item_name",
   "size": 16,
   "jp": "朱雀の羽",
-  "en": ""
+  "en": "Suzaku Feather"
  },
  {
   "id": "item_228_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "すざくのはね[n]聖獣朱雀の力が[n]宿った羽",
-  "en": ""
+  "en": "A feather with the power[n]of the sacred beast[n]Suzaku"
  },
  {
   "id": "item_229_name",
   "box": "item_name",
   "size": 16,
   "jp": "青龍の角",
-  "en": ""
+  "en": "Seiryu Horn"
  },
  {
   "id": "item_229_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "せいりゅうのつの[n]聖獣青龍の力が[n]宿った角",
-  "en": ""
+  "en": "A horn with the power[n]of the sacred beast[n]Seiryu"
  },
  {
   "id": "item_230_name",
   "box": "item_name",
   "size": 16,
   "jp": "白虎の牙",
-  "en": ""
+  "en": "Byakko Fang"
  },
  {
   "id": "item_230_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "びゃっこのきば[n]聖獣白虎の力が[n]宿った牙",
-  "en": ""
+  "en": "A fang with the power[n]of the sacred beast[n]Byakko"
  },
  {
   "id": "item_231_name",
   "box": "item_name",
   "size": 16,
   "jp": "玄武の甲羅",
-  "en": ""
+  "en": "Genbu Shell"
  },
  {
   "id": "item_231_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "げんぶのこうら[n]聖獣玄武の力が[n]宿った甲羅",
-  "en": ""
+  "en": "A shell with the power[n]of the sacred beast[n]Genbu"
  },
  {
   "id": "item_232_name",
   "box": "item_name",
   "size": 16,
   "jp": "百目の白目",
-  "en": ""
+  "en": "Hyakume's Eye White"
  },
  {
   "id": "item_232_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひゃくめのしろめ[n]百目の目の一つ[n]",
-  "en": ""
+  "en": "One of Hyakume's eyes"
  },
  {
   "id": "item_233_name",
   "box": "item_name",
   "size": 16,
   "jp": "百目の白眼",
-  "en": ""
+  "en": "Hyakume's White Eye"
  },
  {
   "id": "item_233_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ひゃくめのびゃくがん[n]百目の特別な力を[n]持つ目",
-  "en": ""
+  "en": "An eye that holds a[n]special power of[n]Hyakume's"
  },
  {
   "id": "item_234_name",
   "box": "item_name",
   "size": 16,
   "jp": "清姫の血",
-  "en": ""
+  "en": "Kiyohime's Blood"
  },
  {
   "id": "item_234_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きよひめのち[n]清姫の妖力が[n]こもっている血",
-  "en": ""
+  "en": "Blood filled with[n]Kiyohime's magic"
  },
  {
   "id": "item_235_name",
   "box": "item_name",
   "size": 16,
   "jp": "滝夜叉姫の血",
-  "en": ""
+  "en": "Takiyasha's Blood"
  },
  {
   "id": "item_235_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たきやしゃひめのち[n]滝夜叉姫の妖力が[n]こもっている血",
-  "en": ""
+  "en": "Blood filled with[n]Takiyasha-hime's magic"
  },
  {
   "id": "item_236_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_236_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_237_name",
   "box": "item_name",
   "size": 16,
   "jp": "古びた生地",
-  "en": ""
+  "en": "Old Cloth"
  },
  {
   "id": "item_237_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふるびたきじ[n]年代物の生地[n]とても汚い",
-  "en": ""
+  "en": "Cloth from long,[n]long ago[n]Very dirty"
  },
  {
   "id": "item_238_name",
   "box": "item_name",
   "size": 16,
   "jp": "古びた紐",
-  "en": ""
+  "en": "Old Cord"
  },
  {
   "id": "item_238_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふるびたひも[n]年代物の紐[n]とても汚い",
-  "en": ""
+  "en": "A cord from long,[n]long ago[n]Very dirty"
  },
  {
   "id": "item_239_name",
   "box": "item_name",
   "size": 16,
   "jp": "古風な袴",
-  "en": ""
+  "en": "Retro Hakama"
  },
  {
   "id": "item_239_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こふうなはかま[n]有名人が使っていた袴[n]とそっくりな袴",
-  "en": ""
+  "en": "A hakama just like[n]one a celebrity wore"
  },
  {
   "id": "item_240_name",
   "box": "item_name",
   "size": 16,
   "jp": "伝説のお面",
-  "en": ""
+  "en": "Legendary Mask"
  },
  {
   "id": "item_240_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "でんせつのおめん[n]売ると少しだけど[n]お金になりそう",
-  "en": ""
+  "en": "Looks like it might sell[n]for a little money"
  },
  {
   "id": "item_241_name",
   "box": "item_name",
   "size": 16,
   "jp": "宝の地図",
-  "en": ""
+  "en": "Treasure Map"
  },
  {
   "id": "item_241_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "たからのちず[n]売るとそこそこの[n]お金になりそう",
-  "en": ""
+  "en": "Looks like it might sell[n]for a fair bit of money"
  },
  {
   "id": "item_242_name",
   "box": "item_name",
   "size": 16,
   "jp": "お年玉",
-  "en": ""
+  "en": "New Year's Money"
  },
  {
   "id": "item_242_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おとしだま[n]売るとそれなりの[n]お金になりそう",
-  "en": ""
+  "en": "Looks like it might sell[n]for a good bit of money"
  },
  {
   "id": "item_243_name",
   "box": "item_name",
   "size": 16,
   "jp": "埋蔵金",
-  "en": ""
+  "en": "Buried Gold"
  },
  {
   "id": "item_243_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まいぞうきん[n]売るとかなりの[n]お金になりそう",
-  "en": ""
+  "en": "Looks like it might sell[n]for a whole lot of money"
  },
  {
   "id": "item_244_name",
   "box": "item_name",
   "size": 16,
   "jp": "かすてぃら",
-  "en": ""
+  "en": "Castella"
  },
  {
   "id": "item_244_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かすてぃら[n]ポルトガルから[n]伝わった南蛮菓子",
-  "en": ""
+  "en": "Castella, a foreign[n]sweet that came[n]from Portugal"
  },
  {
   "id": "item_245_name",
   "box": "item_name",
   "size": 16,
   "jp": "スキヤキ鍋",
-  "en": ""
+  "en": "Sukiyaki Pot"
  },
  {
   "id": "item_245_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "すきやきなべ[n]異国の料理の[n]スキヤキ用の鍋",
-  "en": ""
+  "en": "A pot for sukiyaki,[n]an exotic foreign dish"
  },
  {
   "id": "item_246_name",
   "box": "item_name",
   "size": 16,
   "jp": "ジャーキー",
-  "en": ""
+  "en": "Jerky"
  },
  {
   "id": "item_246_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "じゃーきー[n]犬がまっしぐらな[n]食べ物",
-  "en": ""
+  "en": "A food dogs make[n]a beeline for"
  },
  {
   "id": "item_247_name",
   "box": "item_name",
   "size": 16,
   "jp": "活貝臭",
-  "en": ""
+  "en": "Eau de Kaishu"
  },
  {
   "id": "item_247_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かつかいしゅう[n]良いかどうかは[n]微妙な貝の匂い袋",
-  "en": ""
+  "en": "A shellfish scent pouch[n]Hard to say whether[n]it smells good"
  },
  {
   "id": "item_248_name",
   "box": "item_name",
   "size": 16,
   "jp": "低糖かすてぃら",
-  "en": ""
+  "en": "Low-Sugar Castella"
  },
  {
   "id": "item_248_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ていとうかすてぃら[n]女の子に人気の[n]甘くておいしいお菓子",
-  "en": ""
+  "en": "A sweet and tasty treat[n]that's a hit with girls"
  },
  {
   "id": "item_249_name",
   "box": "item_name",
   "size": 16,
   "jp": "桂ママの写真",
-  "en": ""
+  "en": "Mama Katsura Photo"
  },
  {
   "id": "item_249_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かつらままのしゃしん[n]桂ママの昔の写真[n]どんな写真かはヒミツ",
-  "en": ""
+  "en": "Mama Katsura's photo[n]from long ago[n]What kind? It's a secret"
  },
  {
   "id": "item_250_name",
   "box": "item_name",
   "size": 16,
   "jp": "力の守り",
-  "en": ""
+  "en": "Power Charm"
  },
  {
   "id": "item_250_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ちからのまもり[n]少しだけ力が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Power a little"
  },
  {
   "id": "item_251_name",
   "box": "item_name",
   "size": 16,
   "jp": "剛力の守り",
-  "en": ""
+  "en": "Mighty Charm"
  },
  {
   "id": "item_251_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ごうりきのまもり[n]力が上がるお守り[n]",
-  "en": ""
+  "en": "A charm that raises[n]Power"
  },
  {
   "id": "item_252_name",
   "box": "item_name",
   "size": 16,
   "jp": "知の守り",
-  "en": ""
+  "en": "Wits Charm"
  },
  {
   "id": "item_252_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ちのまもり[n]少しだけ知恵が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Wits a little"
  },
  {
   "id": "item_253_name",
   "box": "item_name",
   "size": 16,
   "jp": "賢者の守り",
-  "en": ""
+  "en": "Sage's Charm"
  },
  {
   "id": "item_253_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "けんじゃのまもり[n]知恵が上がるお守り[n]",
-  "en": ""
+  "en": "A charm that raises[n]Wits"
  },
  {
   "id": "item_254_name",
   "box": "item_name",
   "size": 16,
   "jp": "速の守り",
-  "en": ""
+  "en": "Speed Charm"
  },
  {
   "id": "item_254_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "そくのまもり[n]少しだけ素早さが[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Speed a little"
  },
  {
   "id": "item_255_name",
   "box": "item_name",
   "size": 16,
   "jp": "快速の守り",
-  "en": ""
+  "en": "Express Charm"
  },
  {
   "id": "item_255_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かいそくのまもり[n]素早さが上がるお守り[n]",
-  "en": ""
+  "en": "A charm that raises[n]Speed"
  },
  {
   "id": "item_256_name",
   "box": "item_name",
   "size": 16,
   "jp": "運の守り",
-  "en": ""
+  "en": "Luck Charm"
  },
  {
   "id": "item_256_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "うんのまもり[n]少しだけ運が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Luck a little"
  },
  {
   "id": "item_257_name",
   "box": "item_name",
   "size": 16,
   "jp": "幸運の守り",
-  "en": ""
+  "en": "Fortune Charm"
  },
  {
   "id": "item_257_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こううんのまもり[n]運が上がるお守り[n]",
-  "en": ""
+  "en": "A charm that raises[n]Luck"
  },
  {
   "id": "item_258_name",
   "box": "item_name",
   "size": 16,
   "jp": "無の守り",
-  "en": ""
+  "en": "Void Charm"
  },
  {
   "id": "item_258_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "むのまもり[n]少しだけ力と知恵と[n]素早さが上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Power, Wits and Speed[n]a little"
  },
  {
   "id": "item_259_name",
   "box": "item_name",
   "size": 16,
   "jp": "攻適守",
-  "en": ""
+  "en": "Rival Charm"
  },
  {
   "id": "item_259_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こうてきしゅ[n]力と知恵が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Power and Wits"
  },
  {
   "id": "item_260_name",
   "box": "item_name",
   "size": 16,
   "jp": "走攻守",
-  "en": ""
+  "en": "Triple Play Charm"
  },
  {
   "id": "item_260_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "そうこうしゅ[n]力と素早さが[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Power and Speed"
  },
  {
   "id": "item_261_name",
   "box": "item_name",
   "size": 16,
   "jp": "運転守",
-  "en": ""
+  "en": "Driver Charm"
  },
  {
   "id": "item_261_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "うんてんしゅ[n]力と運が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Power and Luck"
  },
  {
   "id": "item_262_name",
   "box": "item_name",
   "size": 16,
   "jp": "走舵守",
-  "en": ""
+  "en": "Helmsman Charm"
  },
  {
   "id": "item_262_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "そうだしゅ[n]知恵と素早さが[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Wits and Speed"
  },
  {
   "id": "item_263_name",
   "box": "item_name",
   "size": 16,
   "jp": "鎧来守",
-  "en": ""
+  "en": "Invasive Charm"
  },
  {
   "id": "item_263_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "がいらいしゅ[n]知恵と運が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Wits and Luck"
  },
  {
   "id": "item_264_name",
   "box": "item_name",
   "size": 16,
   "jp": "遊撃守",
-  "en": ""
+  "en": "Shortstop Charm"
  },
  {
   "id": "item_264_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ゆうげきしゅ[n]素早さと運が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Speed and Luck"
  },
  {
   "id": "item_265_name",
   "box": "item_name",
   "size": 16,
   "jp": "素撃守",
-  "en": ""
+  "en": "Sniper Charm"
  },
  {
   "id": "item_265_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "そげきしゅ[n]力と知恵と素早さが[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Power, Wits and Speed"
  },
  {
   "id": "item_266_name",
   "box": "item_name",
   "size": 16,
   "jp": "容命守",
-  "en": ""
+  "en": "Life Tonic Charm"
  },
  {
   "id": "item_266_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ようめいしゅ[n]知恵と素早さと運が[n]上がるお守り",
-  "en": ""
+  "en": "A charm that raises[n]Wits, Speed and Luck"
  },
  {
   "id": "item_267_name",
   "box": "item_name",
   "size": 16,
   "jp": "花魁道中着",
-  "en": ""
+  "en": "Oiran Kimono"
  },
  {
   "id": "item_267_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おいらんどうちゅうぎ[n]花魁が着る[n]きれいな着物",
-  "en": ""
+  "en": "The beautiful kimono[n]an oiran wears"
  },
  {
   "id": "item_268_name",
   "box": "item_name",
   "size": 16,
   "jp": "金平糖",
-  "en": ""
+  "en": "Konpeito"
  },
  {
   "id": "item_268_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こんぺいとう[n]星の形をした[n]甘いお菓子",
-  "en": ""
+  "en": "A sweet candy shaped[n]like a star"
  },
  {
   "id": "item_269_name",
   "box": "item_name",
   "size": 16,
   "jp": "雑誌バクマツ",
-  "en": ""
+  "en": "Bakumatsu Magazine"
  },
  {
   "id": "item_269_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ざっしばくまつ[n]巷で話題の人気雑誌",
-  "en": ""
+  "en": "The popular magazine[n]everyone's talking about"
  },
  {
   "id": "item_270_name",
   "box": "item_name",
   "size": 16,
   "jp": "恋のあらい",
-  "en": ""
+  "en": "Lovestruck Koi"
  },
  {
   "id": "item_270_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "こいのあらい[n]食べた人をとりこに[n]するという鯉料理",
-  "en": ""
+  "en": "A carp dish said to[n]captivate all who eat it"
  },
  {
   "id": "item_271_name",
   "box": "item_name",
   "size": 16,
   "jp": "千葉の皆伝書",
-  "en": ""
+  "en": "Chiba Certificate"
  },
  {
   "id": "item_271_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かいでんしょ[n]裏に「りょーま」と[n]書いてある皆伝書",
-  "en": ""
+  "en": "A certificate of mastery[n]\"Ryoma\" is scribbled[n]on the back"
  },
  {
   "id": "item_272_name",
   "box": "item_name",
   "size": 16,
   "jp": "合格お守り",
-  "en": ""
+  "en": "Success Charm"
  },
  {
   "id": "item_272_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ごうかくおまもり[n]願いがかなうと[n]言われているお守り",
-  "en": ""
+  "en": "A charm said to make[n]your wish come true"
  },
  {
   "id": "item_273_name",
   "box": "item_name",
   "size": 16,
   "jp": "薬草",
-  "en": ""
+  "en": "Herb"
  },
  {
   "id": "item_273_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "やくそう[n]体力を少しだけ回復[n]する道具",
-  "en": ""
+  "en": "Restores a little HP"
  },
  {
   "id": "item_274_name",
   "box": "item_name",
   "size": 16,
   "jp": "回復薬",
-  "en": ""
+  "en": "Medicine"
  },
  {
   "id": "item_274_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かいふくやく[n]体力をそこそこ回復[n]する道具",
-  "en": ""
+  "en": "Restores a fair[n]amount of HP"
  },
  {
   "id": "item_275_name",
   "box": "item_name",
   "size": 16,
   "jp": "特効薬",
-  "en": ""
+  "en": "Wonder Drug"
  },
  {
   "id": "item_275_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "とっこうやく[n]体力をかなり回復[n]する道具",
-  "en": ""
+  "en": "Restores a lot of HP"
  },
  {
   "id": "item_276_name",
   "box": "item_name",
   "size": 16,
   "jp": "牛鍋",
-  "en": ""
+  "en": "Gyunabe"
  },
  {
   "id": "item_276_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぎゅうなべ[n]体力をいっぱい回復[n]する道具",
-  "en": ""
+  "en": "Restores a huge[n]amount of HP[n]Beef hot pot"
  },
  {
   "id": "item_277_name",
   "box": "item_name",
   "size": 16,
   "jp": "おにぎり",
-  "en": ""
+  "en": "Onigiri"
  },
  {
   "id": "item_277_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おにぎり　[n]技を少しだけ回復[n]する道具",
-  "en": ""
+  "en": "Restores a little SP"
  },
  {
   "id": "item_278_name",
   "box": "item_name",
   "size": 16,
   "jp": "贅沢おにぎり",
-  "en": ""
+  "en": "Deluxe Onigiri"
  },
  {
   "id": "item_278_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ぜいたくおにぎり[n]技をかなり回復[n]する道具",
-  "en": ""
+  "en": "Restores a lot of SP"
  },
  {
   "id": "item_279_name",
   "box": "item_name",
   "size": 16,
   "jp": "杏仁くずもち",
-  "en": ""
+  "en": "Almond Kuzumochi"
  },
  {
   "id": "item_279_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "あんにんくずもち[n]体力と技をそこそこ[n]回復する道具",
-  "en": ""
+  "en": "Restores a fair amount[n]of HP and SP"
  },
  {
   "id": "item_280_name",
   "box": "item_name",
   "size": 16,
   "jp": "新鮮グミ",
-  "en": ""
+  "en": "Freshen Gummies"
  },
  {
   "id": "item_280_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "しんせんぐみ[n]体力と技をかなり[n]回復する道具",
-  "en": ""
+  "en": "Restores a lot[n]of HP and SP"
  },
  {
   "id": "item_281_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒消し薬",
-  "en": ""
+  "en": "Antidote"
  },
  {
   "id": "item_281_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "どくけしやく[n]毒状態から回復[n]する道具",
-  "en": ""
+  "en": "Cures Poison"
  },
  {
   "id": "item_282_name",
   "box": "item_name",
   "size": 16,
   "jp": "気付け薬",
-  "en": ""
+  "en": "Smelling Salts"
  },
  {
   "id": "item_282_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "きつけやく[n]混乱状態から回復[n]する道具",
-  "en": ""
+  "en": "Cures Confusion"
  },
  {
   "id": "item_283_name",
   "box": "item_name",
   "size": 16,
   "jp": "解技の薬",
-  "en": ""
+  "en": "Unsealing Tonic"
  },
  {
   "id": "item_283_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かいぎのくすり[n]技封じ状態から回復[n]する道具",
-  "en": ""
+  "en": "Cures Skill Seal"
  },
  {
   "id": "item_284_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒の粉",
-  "en": ""
+  "en": "Poison Powder"
  },
  {
   "id": "item_284_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "どくのこな[n]毒状態にする道具[n]",
-  "en": ""
+  "en": "Inflicts Poison"
  },
  {
   "id": "item_285_name",
   "box": "item_name",
   "size": 16,
   "jp": "麻酔の粉",
-  "en": ""
+  "en": "Sleeping Powder"
  },
  {
   "id": "item_285_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ますいのこな[n]睡眠状態にする道具[n]",
-  "en": ""
+  "en": "Inflicts Sleep"
  },
  {
   "id": "item_286_name",
   "box": "item_name",
   "size": 16,
   "jp": "封技の粉",
-  "en": ""
+  "en": "Sealing Powder"
  },
  {
   "id": "item_286_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ふうぎのこな[n]技封じ状態にする道具[n]",
-  "en": ""
+  "en": "Inflicts Skill Seal"
  },
  {
   "id": "item_287_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_287_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_288_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_288_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_289_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_289_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_290_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_290_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_291_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_291_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_292_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_292_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_293_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_293_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_294_name",
   "box": "item_name",
   "size": 16,
   "jp": "お水のバラ道",
-  "en": ""
+  "en": "Primrose Path"
  },
  {
   "id": "item_294_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "おみずのばらみち[n]接客の極意が[n]書いてある本",
-  "en": ""
+  "en": "A book on the secrets[n]of pleasing customers"
  },
  {
   "id": "item_295_name",
   "box": "item_name",
   "size": 16,
   "jp": "鴨南蛮",
-  "en": ""
+  "en": "Duck Soba"
  },
  {
   "id": "item_295_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "かもなんばん[n]とてもおいしい鴨料理[n]鴨が苦手な人にも好評",
-  "en": ""
+  "en": "A very tasty duck dish[n]Even duck-haters like it"
  },
  {
   "id": "item_296_name",
   "box": "item_name",
   "size": 16,
   "jp": "薬草巻物",
-  "en": ""
+  "en": "Herb Scroll"
  },
  {
   "id": "item_296_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]薬草の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Herb"
  },
  {
   "id": "item_297_name",
   "box": "item_name",
   "size": 16,
   "jp": "回復薬巻物",
-  "en": ""
+  "en": "Medicine Scroll"
  },
  {
   "id": "item_297_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]回復薬の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Medicine"
  },
  {
   "id": "item_298_name",
   "box": "item_name",
   "size": 16,
   "jp": "特効薬巻物",
-  "en": ""
+  "en": "Wonder Drug Scroll"
  },
  {
   "id": "item_298_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]特効薬の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Wonder Drug"
  },
  {
   "id": "item_299_name",
   "box": "item_name",
   "size": 16,
   "jp": "贅沢おにぎり巻物",
-  "en": ""
+  "en": "Deluxe Onigiri Scroll"
  },
  {
   "id": "item_299_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]贅沢おにぎりの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Deluxe Onigiri"
  },
  {
   "id": "item_300_name",
   "box": "item_name",
   "size": 16,
   "jp": "短剣巻物",
-  "en": ""
+  "en": "Dagger Scroll"
  },
  {
   "id": "item_300_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]短剣の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Dagger"
  },
  {
   "id": "item_301_name",
   "box": "item_name",
   "size": 16,
   "jp": "雑刀巻物",
-  "en": ""
+  "en": "Rough Cut Scroll"
  },
  {
   "id": "item_301_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]雑刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Rough Cut"
  },
  {
   "id": "item_302_name",
   "box": "item_name",
   "size": 16,
   "jp": "雑刀・稟巻物",
-  "en": ""
+  "en": "Present Edge Scroll"
  },
  {
   "id": "item_302_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]雑刀・稟の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Present Edge"
  },
  {
   "id": "item_303_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒切巻物",
-  "en": ""
+  "en": "Toxicutter Scroll"
  },
  {
   "id": "item_303_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]毒切の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Toxicutter"
  },
  {
   "id": "item_304_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒切・腐襲巻物",
-  "en": ""
+  "en": "Toxic Spritzer Scroll"
  },
  {
   "id": "item_304_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]毒切・腐襲の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Toxic Spritzer"
  },
  {
   "id": "item_305_name",
   "box": "item_name",
   "size": 16,
   "jp": "風切巻物",
-  "en": ""
+  "en": "Windcutter Scroll"
  },
  {
   "id": "item_305_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]風切の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Windcutter"
  },
  {
   "id": "item_306_name",
   "box": "item_name",
   "size": 16,
   "jp": "初裂風切巻物",
-  "en": ""
+  "en": "Wind Shear Scroll"
  },
  {
   "id": "item_306_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]初裂風切の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Wind Shear"
  },
  {
   "id": "item_307_name",
   "box": "item_name",
   "size": 16,
   "jp": "日本刀巻物",
-  "en": ""
+  "en": "Katana Scroll"
  },
  {
   "id": "item_307_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]日本刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Katana"
  },
  {
   "id": "item_308_name",
   "box": "item_name",
   "size": 16,
   "jp": "虎鉄巻物",
-  "en": ""
+  "en": "Kotetsu Scroll"
  },
  {
   "id": "item_308_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]虎鉄の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Kotetsu"
  },
  {
   "id": "item_309_name",
   "box": "item_name",
   "size": 16,
   "jp": "虎鉄・張巻物",
-  "en": ""
+  "en": "Kotetsu-chan Scroll"
  },
  {
   "id": "item_309_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]虎鉄・張の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Kotetsu-chan"
  },
  {
   "id": "item_310_name",
   "box": "item_name",
   "size": 16,
   "jp": "畏奇刀巻物",
-  "en": ""
+  "en": "Kindred Edge Scroll"
  },
  {
   "id": "item_310_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]畏奇刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Kindred Edge"
  },
  {
   "id": "item_311_name",
   "box": "item_name",
   "size": 16,
   "jp": "畏奇刀・剛巻物",
-  "en": ""
+  "en": "Kindred Spirit Scroll"
  },
  {
   "id": "item_311_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]畏奇刀・剛の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Kindred Spirit"
  },
  {
   "id": "item_312_name",
   "box": "item_name",
   "size": 16,
   "jp": "酔華割巻物",
-  "en": ""
+  "en": "Melon Splitter Scroll"
  },
  {
   "id": "item_312_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]酔華割の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Melon Splitter"
  },
  {
   "id": "item_313_name",
   "box": "item_name",
   "size": 16,
   "jp": "魁酎伝刀巻物",
-  "en": ""
+  "en": "Lights Out Scroll"
  },
  {
   "id": "item_313_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]魁酎伝刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Lights Out"
  },
  {
   "id": "item_314_name",
   "box": "item_name",
   "size": 16,
   "jp": "羽侍刀巻物",
-  "en": ""
+  "en": "In One Ear Scroll"
  },
  {
   "id": "item_314_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]羽侍刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]In One Ear"
  },
  {
   "id": "item_315_name",
   "box": "item_name",
   "size": 16,
   "jp": "羽侍刀・封巻物",
-  "en": ""
+  "en": "Out the Other Scroll"
  },
  {
   "id": "item_315_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]羽侍刀・封の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Out the Other"
  },
  {
   "id": "item_316_name",
   "box": "item_name",
   "size": 16,
   "jp": "武刀巻物",
-  "en": ""
+  "en": "Free Swing Scroll"
  },
  {
   "id": "item_316_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]武刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Free Swing"
  },
  {
   "id": "item_317_name",
   "box": "item_name",
   "size": 16,
   "jp": "武刀・覇巻物",
-  "en": ""
+  "en": "Swing Vote Scroll"
  },
  {
   "id": "item_317_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]武刀・覇の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Swing Vote"
  },
  {
   "id": "item_318_name",
   "box": "item_name",
   "size": 16,
   "jp": "砲伏絶刀巻物",
-  "en": ""
+  "en": "Side Splitter Scroll"
  },
  {
   "id": "item_318_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]砲伏絶刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Side Splitter"
  },
  {
   "id": "item_319_name",
   "box": "item_name",
   "size": 16,
   "jp": "刀・大無双巻物",
-  "en": ""
+  "en": "Peerless Edge Scroll"
  },
  {
   "id": "item_319_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]刀・大無双の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Peerless Edge"
  },
  {
   "id": "item_320_name",
   "box": "item_name",
   "size": 16,
   "jp": "悪戦苦刀巻物",
-  "en": ""
+  "en": "Uphilt Battle Scroll"
  },
  {
   "id": "item_320_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]悪戦苦刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Uphilt Battle"
  },
  {
   "id": "item_321_name",
   "box": "item_name",
   "size": 16,
   "jp": "力戦奮刀巻物",
-  "en": ""
+  "en": "Might and Main Scroll"
  },
  {
   "id": "item_321_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]力戦奮刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Might and Main"
  },
  {
   "id": "item_322_name",
   "box": "item_name",
   "size": 16,
   "jp": "妖異拾刀巻物",
-  "en": ""
+  "en": "Boo Prepared Scroll"
  },
  {
   "id": "item_322_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]妖異拾刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Boo Prepared"
  },
  {
   "id": "item_323_name",
   "box": "item_name",
   "size": 16,
   "jp": "怪刀乱魔巻物",
-  "en": ""
+  "en": "Gordian Knife Scroll"
  },
  {
   "id": "item_323_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]怪刀乱魔の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Gordian Knife"
  },
  {
   "id": "item_324_name",
   "box": "item_name",
   "size": 16,
   "jp": "善神観刀巻物",
-  "en": ""
+  "en": "God Knows Scroll"
  },
  {
   "id": "item_324_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]善神観刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]God Knows"
  },
  {
   "id": "item_325_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐本裂刀巻物",
-  "en": ""
+  "en": "Island Cleaver Scroll"
  },
  {
   "id": "item_325_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]弐本裂刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Island Cleaver"
  },
  {
   "id": "item_326_name",
   "box": "item_name",
   "size": 16,
   "jp": "禍鱗刀巻物",
-  "en": ""
+  "en": "Karintooth Scroll"
  },
  {
   "id": "item_326_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]禍鱗刀の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Karintooth"
  },
  {
   "id": "item_327_name",
   "box": "item_name",
   "size": 16,
   "jp": "刀魔巻物",
-  "en": ""
+  "en": "Devil-May-Cut Scroll"
  },
  {
   "id": "item_327_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]刀魔の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Devil-May-Cut"
  },
  {
   "id": "item_328_name",
   "box": "item_name",
   "size": 16,
   "jp": "聖神刀逸巻物",
-  "en": ""
+  "en": "Holy Focus Scroll"
  },
  {
   "id": "item_328_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]聖神刀逸の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Holy Focus"
  },
  {
   "id": "item_329_name",
   "box": "item_name",
   "size": 16,
   "jp": "智鎧宝剣巻物",
-  "en": ""
+  "en": "Crown Immunity Scroll"
  },
  {
   "id": "item_329_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]智鎧宝剣の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Crown Immunity"
  },
  {
   "id": "item_330_name",
   "box": "item_name",
   "size": 16,
   "jp": "廃犯薙剣巻物",
-  "en": ""
+  "en": "Fiefdom Come Scroll"
  },
  {
   "id": "item_330_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]廃犯薙剣の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Fiefdom Come"
  },
  {
   "id": "item_331_name",
   "box": "item_name",
   "size": 16,
   "jp": "彩蝕剣・毘巻物",
-  "en": ""
+  "en": "Pretty Sharp Scroll"
  },
  {
   "id": "item_331_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]彩蝕剣・毘の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Pretty Sharp"
  },
  {
   "id": "item_332_name",
   "box": "item_name",
   "size": 16,
   "jp": "真剣・翔武巻物",
-  "en": ""
+  "en": "Dead Serious Scroll"
  },
  {
   "id": "item_332_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]真剣・翔武の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Dead Serious"
  },
  {
   "id": "item_333_name",
   "box": "item_name",
   "size": 16,
   "jp": "雷切巻物",
-  "en": ""
+  "en": "Raikiri Scroll"
  },
  {
   "id": "item_333_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]雷切の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Raikiri"
  },
  {
   "id": "item_334_name",
   "box": "item_name",
   "size": 16,
   "jp": "今剣巻物",
-  "en": ""
+  "en": "Imanotsurugi Scroll"
  },
  {
   "id": "item_334_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]今剣の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Imanotsurugi"
  },
  {
   "id": "item_335_name",
   "box": "item_name",
   "size": 16,
   "jp": "布都御魂剣巻物",
-  "en": ""
+  "en": "Futsunomitama Scroll"
  },
  {
   "id": "item_335_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]布都御魂剣の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Futsunomitama"
  },
  {
   "id": "item_336_name",
   "box": "item_name",
   "size": 16,
   "jp": "鬼夜秘命巻物",
-  "en": ""
+  "en": "Kiyohime Blade Scroll"
  },
  {
   "id": "item_336_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]鬼夜秘命の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Kiyohime Blade"
  },
  {
   "id": "item_337_name",
   "box": "item_name",
   "size": 16,
   "jp": "杖巻物",
-  "en": ""
+  "en": "Staff Scroll"
  },
  {
   "id": "item_337_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Staff"
  },
  {
   "id": "item_338_name",
   "box": "item_name",
   "size": 16,
   "jp": "転先杖巻物",
-  "en": ""
+  "en": "Just-in-Cane Scroll"
  },
  {
   "id": "item_338_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]転先杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Just-in-Cane"
  },
  {
   "id": "item_339_name",
   "box": "item_name",
   "size": 16,
   "jp": "亜下杖巻物",
-  "en": ""
+  "en": "Tomorrow's Jab Scroll"
  },
  {
   "id": "item_339_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]亜下杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Tomorrow's Jab"
  },
  {
   "id": "item_340_name",
   "box": "item_name",
   "size": 16,
   "jp": "日杖巻物",
-  "en": ""
+  "en": "Day Stick Scroll"
  },
  {
   "id": "item_340_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]日杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Day Stick"
  },
  {
   "id": "item_341_name",
   "box": "item_name",
   "size": 16,
   "jp": "日杖・鎖反磁巻物",
-  "en": ""
+  "en": "Day In, Day Out Scroll"
  },
  {
   "id": "item_341_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]日杖・鎖反磁の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Day In, Day Out"
  },
  {
   "id": "item_342_name",
   "box": "item_name",
   "size": 16,
   "jp": "頑杖巻物",
-  "en": ""
+  "en": "Sturdy Staff Scroll"
  },
  {
   "id": "item_342_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]頑杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Sturdy Staff"
  },
  {
   "id": "item_343_name",
   "box": "item_name",
   "size": 16,
   "jp": "大頑杖・呪巻物",
-  "en": ""
+  "en": "Sturdy Wish Scroll"
  },
  {
   "id": "item_343_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]大頑杖・呪の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Sturdy Wish"
  },
  {
   "id": "item_344_name",
   "box": "item_name",
   "size": 16,
   "jp": "呂杖巻物",
-  "en": ""
+  "en": "Low Road Scroll"
  },
  {
   "id": "item_344_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]呂杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Low Road"
  },
  {
   "id": "item_345_name",
   "box": "item_name",
   "size": 16,
   "jp": "呂杖・酎遮巻物",
-  "en": ""
+  "en": "No Parking Rod Scroll"
  },
  {
   "id": "item_345_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]呂杖・酎遮の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]No Parking Rod"
  },
  {
   "id": "item_346_name",
   "box": "item_name",
   "size": 16,
   "jp": "獅杖巻物",
-  "en": ""
+  "en": "Mane Staff Scroll"
  },
  {
   "id": "item_346_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]獅杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Mane Staff"
  },
  {
   "id": "item_347_name",
   "box": "item_name",
   "size": 16,
   "jp": "獅杖・命麗巻物",
-  "en": ""
+  "en": "Mane Directive Scroll"
  },
  {
   "id": "item_347_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]獅杖・命麗の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Mane Directive"
  },
  {
   "id": "item_348_name",
   "box": "item_name",
   "size": 16,
   "jp": "尾命変杖巻物",
-  "en": ""
+  "en": "Redemption Rod Scroll"
  },
  {
   "id": "item_348_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]尾命変杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Redemption Rod"
  },
  {
   "id": "item_349_name",
   "box": "item_name",
   "size": 16,
   "jp": "異哭杖・猪巻物",
-  "en": ""
+  "en": "Exotic Boar Scroll"
  },
  {
   "id": "item_349_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]異哭杖・猪の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Exotic Boar"
  },
  {
   "id": "item_350_name",
   "box": "item_name",
   "size": 16,
   "jp": "壱哭壱杖巻物",
-  "en": ""
+  "en": "King of Howls Scroll"
  },
  {
   "id": "item_350_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]壱哭壱杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]King of Howls"
  },
  {
   "id": "item_351_name",
   "box": "item_name",
   "size": 16,
   "jp": "初凝武杖巻物",
-  "en": ""
+  "en": "All Must Pass Scroll"
  },
  {
   "id": "item_351_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]初凝武杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]All Must Pass"
  },
  {
   "id": "item_352_name",
   "box": "item_name",
   "size": 16,
   "jp": "士気棒巻物",
-  "en": ""
+  "en": "Baton Scroll"
  },
  {
   "id": "item_352_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]士気棒の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Baton"
  },
  {
   "id": "item_353_name",
   "box": "item_name",
   "size": 16,
   "jp": "棒邪紅巻物",
-  "en": ""
+  "en": "Rude Rod Scroll"
  },
  {
   "id": "item_353_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]棒邪紅の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Rude Rod"
  },
  {
   "id": "item_354_name",
   "box": "item_name",
   "size": 16,
   "jp": "棒邪紅・無神巻物",
-  "en": ""
+  "en": "Rude Awakening Scroll"
  },
  {
   "id": "item_354_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]棒邪紅・無神の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Rude Awakening"
  },
  {
   "id": "item_355_name",
   "box": "item_name",
   "size": 16,
   "jp": "新棒巻物",
-  "en": ""
+  "en": "Patience Stick Scroll"
  },
  {
   "id": "item_355_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]新棒の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Patience Stick"
  },
  {
   "id": "item_356_name",
   "box": "item_name",
   "size": 16,
   "jp": "新棒・珠嵐巻物",
-  "en": ""
+  "en": "Out of Patience Scroll"
  },
  {
   "id": "item_356_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]新棒・珠嵐の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Out of Patience"
  },
  {
   "id": "item_357_name",
   "box": "item_name",
   "size": 16,
   "jp": "尊棒巻物",
-  "en": ""
+  "en": "Grave Club Scroll"
  },
  {
   "id": "item_357_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]尊棒の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Grave Club"
  },
  {
   "id": "item_358_name",
   "box": "item_name",
   "size": 16,
   "jp": "尊棒・奇鬼巻物",
-  "en": ""
+  "en": "Grave Crisis Scroll"
  },
  {
   "id": "item_358_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]尊棒・奇鬼の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Grave Crisis"
  },
  {
   "id": "item_359_name",
   "box": "item_name",
   "size": 16,
   "jp": "泥蛇棒巻物",
-  "en": ""
+  "en": "Dorotabo Club Scroll"
  },
  {
   "id": "item_359_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]泥蛇棒の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Dorotabo Club"
  },
  {
   "id": "item_360_name",
   "box": "item_name",
   "size": 16,
   "jp": "悔神棒巻物",
-  "en": ""
+  "en": "Humble Pie Scroll"
  },
  {
   "id": "item_360_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]悔神棒の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Humble Pie"
  },
  {
   "id": "item_361_name",
   "box": "item_name",
   "size": 16,
   "jp": "悔神棒・蛮罪巻物",
-  "en": ""
+  "en": "Just Desserts Scroll"
  },
  {
   "id": "item_361_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]悔神棒・蛮罪の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Just Desserts"
  },
  {
   "id": "item_362_name",
   "box": "item_name",
   "size": 16,
   "jp": "姫侍杖巻物",
-  "en": ""
+  "en": "Himeji Castaff Scroll"
  },
  {
   "id": "item_362_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]姫侍杖の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Himeji Castaff"
  },
  {
   "id": "item_363_name",
   "box": "item_name",
   "size": 16,
   "jp": "短銃巻物",
-  "en": ""
+  "en": "Pistol Scroll"
  },
  {
   "id": "item_363_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]短銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Pistol"
  },
  {
   "id": "item_364_name",
   "box": "item_name",
   "size": 16,
   "jp": "優銃巻物",
-  "en": ""
+  "en": "Gun-Shy Scroll"
  },
  {
   "id": "item_364_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]優銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Gun-Shy"
  },
  {
   "id": "item_365_name",
   "box": "item_name",
   "size": 16,
   "jp": "優銃・不断巻物",
-  "en": ""
+  "en": "Split Decision Scroll"
  },
  {
   "id": "item_365_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]優銃・不断の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Split Decision"
  },
  {
   "id": "item_366_name",
   "box": "item_name",
   "size": 16,
   "jp": "鋼銃巻物",
-  "en": ""
+  "en": "Brazen Barrel Scroll"
  },
  {
   "id": "item_366_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]鋼銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Brazen Barrel"
  },
  {
   "id": "item_367_name",
   "box": "item_name",
   "size": 16,
   "jp": "鋼銃武致巻物",
-  "en": ""
+  "en": "Utterly Brazen Scroll"
  },
  {
   "id": "item_367_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]鋼銃武致の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Utterly Brazen"
  },
  {
   "id": "item_368_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃巻物",
-  "en": ""
+  "en": "Gun Scroll"
  },
  {
   "id": "item_368_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Gun"
  },
  {
   "id": "item_369_name",
   "box": "item_name",
   "size": 16,
   "jp": "風覆銃巻物",
-  "en": ""
+  "en": "Rebel Wind Scroll"
  },
  {
   "id": "item_369_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]風覆銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Rebel Wind"
  },
  {
   "id": "item_370_name",
   "box": "item_name",
   "size": 16,
   "jp": "命霊風覆銃巻物",
-  "en": ""
+  "en": "Insubordigale Scroll"
  },
  {
   "id": "item_370_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]命霊風覆銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Insubordigale"
  },
  {
   "id": "item_371_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃覇巻物",
-  "en": ""
+  "en": "Gun Supreme Scroll"
  },
  {
   "id": "item_371_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]銃覇の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Gun Supreme"
  },
  {
   "id": "item_372_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃覇・鼓巻物",
-  "en": ""
+  "en": "Boom Box Scroll"
  },
  {
   "id": "item_372_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]銃覇・鼓の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Boom Box"
  },
  {
   "id": "item_373_name",
   "box": "item_name",
   "size": 16,
   "jp": "散銃巻物",
-  "en": ""
+  "en": "Scattergun Scroll"
  },
  {
   "id": "item_373_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]散銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Scattergun"
  },
  {
   "id": "item_374_name",
   "box": "item_name",
   "size": 16,
   "jp": "散銃・緑刑巻物",
-  "en": ""
+  "en": "36 Stratagems Scroll"
  },
  {
   "id": "item_374_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]散銃・緑刑の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]36 Stratagems"
  },
  {
   "id": "item_375_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐銃巻物",
-  "en": ""
+  "en": "Double Shot Scroll"
  },
  {
   "id": "item_375_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]弐銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Double Shot"
  },
  {
   "id": "item_376_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐銃・神角巻物",
-  "en": ""
+  "en": "Split Persona Scroll"
  },
  {
   "id": "item_376_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]弐銃・神角の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Split Persona"
  },
  {
   "id": "item_377_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃王武神巻物",
-  "en": ""
+  "en": "Free Reign Scroll"
  },
  {
   "id": "item_377_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]銃王武神の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Free Reign"
  },
  {
   "id": "item_378_name",
   "box": "item_name",
   "size": 16,
   "jp": "銃神雷牙巻物",
-  "en": ""
+  "en": "Thunder Liger Scroll"
  },
  {
   "id": "item_378_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]銃神雷牙の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Thunder Liger"
  },
  {
   "id": "item_379_name",
   "box": "item_name",
   "size": 16,
   "jp": "長銃巻物",
-  "en": ""
+  "en": "Rifle Scroll"
  },
  {
   "id": "item_379_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]長銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Rifle"
  },
  {
   "id": "item_380_name",
   "box": "item_name",
   "size": 16,
   "jp": "長銃・技牙巻物",
-  "en": ""
+  "en": "Frolic Fang Scroll"
  },
  {
   "id": "item_380_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]長銃・技牙の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Frolic Fang"
  },
  {
   "id": "item_381_name",
   "box": "item_name",
   "size": 16,
   "jp": "霞銃巻物",
-  "en": ""
+  "en": "100% Juice Scroll"
  },
  {
   "id": "item_381_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]霞銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]100% Juice"
  },
  {
   "id": "item_382_name",
   "box": "item_name",
   "size": 16,
   "jp": "武霞銃巻物",
-  "en": ""
+  "en": "0% Juice Scroll"
  },
  {
   "id": "item_382_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]武霞銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]0% Juice"
  },
  {
   "id": "item_383_name",
   "box": "item_name",
   "size": 16,
   "jp": "燃銃巻物",
-  "en": ""
+  "en": "Yearly Round Scroll"
  },
  {
   "id": "item_383_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]燃銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Yearly Round"
  },
  {
   "id": "item_384_name",
   "box": "item_name",
   "size": 16,
   "jp": "念殻燃銃巻物",
-  "en": ""
+  "en": "All Year Round Scroll"
  },
  {
   "id": "item_384_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]念殻燃銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]All Year Round"
  },
  {
   "id": "item_385_name",
   "box": "item_name",
   "size": 16,
   "jp": "百銃巻物",
-  "en": ""
+  "en": "Hundred Eyes Scroll"
  },
  {
   "id": "item_385_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]百銃の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Hundred Eyes"
  },
  {
   "id": "item_386_name",
   "box": "item_name",
   "size": 16,
   "jp": "弾巻物",
-  "en": ""
+  "en": "Bullet Scroll"
  },
  {
   "id": "item_386_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Bullet"
  },
  {
   "id": "item_387_name",
   "box": "item_name",
   "size": 16,
   "jp": "毒の弾巻物",
-  "en": ""
+  "en": "Poison Bullet Scroll"
  },
  {
   "id": "item_387_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]毒の弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Poison Bullet"
  },
  {
   "id": "item_388_name",
   "box": "item_name",
   "size": 16,
   "jp": "眠りの弾巻物",
-  "en": ""
+  "en": "Sleep Bullet Scroll"
  },
  {
   "id": "item_388_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]眠りの弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Sleep Bullet"
  },
  {
   "id": "item_389_name",
   "box": "item_name",
   "size": 16,
   "jp": "封技の弾巻物",
-  "en": ""
+  "en": "Sealing Bullet Scroll"
  },
  {
   "id": "item_389_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]封技の弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Sealing Bullet"
  },
  {
   "id": "item_390_name",
   "box": "item_name",
   "size": 16,
   "jp": "大弾巻物",
-  "en": ""
+  "en": "Big Bullet Scroll"
  },
  {
   "id": "item_390_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]大弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Big Bullet"
  },
  {
   "id": "item_391_name",
   "box": "item_name",
   "size": 16,
   "jp": "大弾・燕巻物",
-  "en": ""
+  "en": "Grand Finale Scroll"
  },
  {
   "id": "item_391_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]大弾・燕の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Grand Finale"
  },
  {
   "id": "item_392_name",
   "box": "item_name",
   "size": 16,
   "jp": "逸致弾・血巻物",
-  "en": ""
+  "en": "United Front Scroll"
  },
  {
   "id": "item_392_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]逸致弾・血の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]United Front"
  },
  {
   "id": "item_393_name",
   "box": "item_name",
   "size": 16,
   "jp": "一投猟弾巻物",
-  "en": ""
+  "en": "One Fell Shot Scroll"
  },
  {
   "id": "item_393_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]一投猟弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]One Fell Shot"
  },
  {
   "id": "item_394_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐本獣弾巻物",
-  "en": ""
+  "en": "Tip to Tip Scroll"
  },
  {
   "id": "item_394_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]弐本獣弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Tip to Tip"
  },
  {
   "id": "item_395_name",
   "box": "item_name",
   "size": 16,
   "jp": "弐本王弾巻物",
-  "en": ""
+  "en": "Coast to Coast Scroll"
  },
  {
   "id": "item_395_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]弐本王弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Coast to Coast"
  },
  {
   "id": "item_396_name",
   "box": "item_name",
   "size": 16,
   "jp": "厳護道弾巻物",
-  "en": ""
+  "en": "Unspeakable Scroll"
  },
  {
   "id": "item_396_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]厳護道弾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Unspeakable"
  },
  {
   "id": "item_397_name",
   "box": "item_name",
   "size": 16,
   "jp": "小盾巻物",
-  "en": ""
+  "en": "Small Shield Scroll"
  },
  {
   "id": "item_397_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]小盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Small Shield"
  },
  {
   "id": "item_398_name",
   "box": "item_name",
   "size": 16,
   "jp": "月盾巻物",
-  "en": ""
+  "en": "Moon Shield Scroll"
  },
  {
   "id": "item_398_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]月盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Moon Shield"
  },
  {
   "id": "item_399_name",
   "box": "item_name",
   "size": 16,
   "jp": "月盾・重智巻物",
-  "en": ""
+  "en": "Mochi Shield Scroll"
  },
  {
   "id": "item_399_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]月盾・重智の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Mochi Shield"
  },
  {
   "id": "item_400_name",
   "box": "item_name",
   "size": 16,
   "jp": "金盾巻物",
-  "en": ""
+  "en": "Gold Plate Scroll"
  },
  {
   "id": "item_400_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]金盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Gold Plate"
  },
  {
   "id": "item_401_name",
   "box": "item_name",
   "size": 16,
   "jp": "狂金盾巻物",
-  "en": ""
+  "en": "Today's Special Scroll"
  },
  {
   "id": "item_401_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]狂金盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Today's Special"
  },
  {
   "id": "item_402_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾巻物",
-  "en": ""
+  "en": "Shield Scroll"
  },
  {
   "id": "item_402_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Shield"
  },
  {
   "id": "item_403_name",
   "box": "item_name",
   "size": 16,
   "jp": "鬼盾与志巻物",
-  "en": ""
+  "en": "Oni Too Kind Scroll"
  },
  {
   "id": "item_403_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]鬼盾与志の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Oni Too Kind"
  },
  {
   "id": "item_404_name",
   "box": "item_name",
   "size": 16,
   "jp": "新鮮捕盾巻物",
-  "en": ""
+  "en": "Fresh Catch Scroll"
  },
  {
   "id": "item_404_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]新鮮捕盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Fresh Catch"
  },
  {
   "id": "item_405_name",
   "box": "item_name",
   "size": 16,
   "jp": "大盾巻物",
-  "en": ""
+  "en": "Large Shield Scroll"
  },
  {
   "id": "item_405_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]大盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Large Shield"
  },
  {
   "id": "item_406_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾・魔奇巻物",
-  "en": ""
+  "en": "Magic Datemaki Scroll"
  },
  {
   "id": "item_406_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]盾・魔奇の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Magic Datemaki"
  },
  {
   "id": "item_407_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾・芽鐘巻物",
-  "en": ""
+  "en": "Blind Date Scroll"
  },
  {
   "id": "item_407_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]盾・芽鐘の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Blind Date"
  },
  {
   "id": "item_408_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾・雅宗巻物",
-  "en": ""
+  "en": "Masamune Date Scroll"
  },
  {
   "id": "item_408_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]盾・雅宗の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Masamune Date"
  },
  {
   "id": "item_409_name",
   "box": "item_name",
   "size": 16,
   "jp": "散怪盾巻物",
-  "en": ""
+  "en": "3-Story Shield Scroll"
  },
  {
   "id": "item_409_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]散怪盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]3-Story Shield"
  },
  {
   "id": "item_410_name",
   "box": "item_name",
   "size": 16,
   "jp": "護界盾巻物",
-  "en": ""
+  "en": "5-Story Shield Scroll"
  },
  {
   "id": "item_410_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]護界盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]5-Story Shield"
  },
  {
   "id": "item_411_name",
   "box": "item_name",
   "size": 16,
   "jp": "百戒盾巻物",
-  "en": ""
+  "en": "100-Story Shield Scroll"
  },
  {
   "id": "item_411_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]百戒盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]100-Story Shield"
  },
  {
   "id": "item_412_name",
   "box": "item_name",
   "size": 16,
   "jp": "盾無の盾巻物",
-  "en": ""
+  "en": "Shieldless Shield Scroll"
  },
  {
   "id": "item_412_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]盾無の盾の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Shieldless Shield"
  },
  {
   "id": "item_413_name",
   "box": "item_name",
   "size": 16,
   "jp": "浄玻璃鏡巻物",
-  "en": ""
+  "en": "Johari Mirror Scroll"
  },
  {
   "id": "item_413_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]浄玻璃鏡の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Johari Mirror"
  },
  {
   "id": "item_414_name",
   "box": "item_name",
   "size": 16,
   "jp": "八咫鏡巻物",
-  "en": ""
+  "en": "Yata Mirror Scroll"
  },
  {
   "id": "item_414_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]八咫鏡の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Yata Mirror"
  },
  {
   "id": "item_415_name",
   "box": "item_name",
   "size": 16,
   "jp": "力の守り巻物",
-  "en": ""
+  "en": "Power Charm Scroll"
  },
  {
   "id": "item_415_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]力の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Power Charm"
  },
  {
   "id": "item_416_name",
   "box": "item_name",
   "size": 16,
   "jp": "剛力の守り巻物",
-  "en": ""
+  "en": "Mighty Charm Scroll"
  },
  {
   "id": "item_416_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]剛力の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Mighty Charm"
  },
  {
   "id": "item_417_name",
   "box": "item_name",
   "size": 16,
   "jp": "知の守り巻物",
-  "en": ""
+  "en": "Wits Charm Scroll"
  },
  {
   "id": "item_417_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]知の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Wits Charm"
  },
  {
   "id": "item_418_name",
   "box": "item_name",
   "size": 16,
   "jp": "賢者の守り巻物",
-  "en": ""
+  "en": "Sage's Charm Scroll"
  },
  {
   "id": "item_418_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]賢者の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Sage's Charm"
  },
  {
   "id": "item_419_name",
   "box": "item_name",
   "size": 16,
   "jp": "速の守り巻物",
-  "en": ""
+  "en": "Speed Charm Scroll"
  },
  {
   "id": "item_419_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]速の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Speed Charm"
  },
  {
   "id": "item_420_name",
   "box": "item_name",
   "size": 16,
   "jp": "快速の守り巻物",
-  "en": ""
+  "en": "Express Charm Scroll"
  },
  {
   "id": "item_420_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]快速の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Express Charm"
  },
  {
   "id": "item_421_name",
   "box": "item_name",
   "size": 16,
   "jp": "運の守り巻物",
-  "en": ""
+  "en": "Luck Charm Scroll"
  },
  {
   "id": "item_421_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]運の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Luck Charm"
  },
  {
   "id": "item_422_name",
   "box": "item_name",
   "size": 16,
   "jp": "幸運の守り巻物",
-  "en": ""
+  "en": "Fortune Charm Scroll"
  },
  {
   "id": "item_422_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]幸運の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Fortune Charm"
  },
  {
   "id": "item_423_name",
   "box": "item_name",
   "size": 16,
   "jp": "無の守り巻物",
-  "en": ""
+  "en": "Void Charm Scroll"
  },
  {
   "id": "item_423_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]無の守りの[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Void Charm"
  },
  {
   "id": "item_424_name",
   "box": "item_name",
   "size": 16,
   "jp": "攻適守巻物",
-  "en": ""
+  "en": "Rival Charm Scroll"
  },
  {
   "id": "item_424_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]攻適守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Rival Charm"
  },
  {
   "id": "item_425_name",
   "box": "item_name",
   "size": 16,
   "jp": "走攻守巻物",
-  "en": ""
+  "en": "Triple Play Charm Scroll"
  },
  {
   "id": "item_425_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]走攻守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Triple Play Charm"
  },
  {
   "id": "item_426_name",
   "box": "item_name",
   "size": 16,
   "jp": "運転守巻物",
-  "en": ""
+  "en": "Driver Charm Scroll"
  },
  {
   "id": "item_426_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]運転守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Driver Charm"
  },
  {
   "id": "item_427_name",
   "box": "item_name",
   "size": 16,
   "jp": "走舵守巻物",
-  "en": ""
+  "en": "Helmsman Charm Scroll"
  },
  {
   "id": "item_427_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]走舵守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Helmsman Charm"
  },
  {
   "id": "item_428_name",
   "box": "item_name",
   "size": 16,
   "jp": "鎧来守巻物",
-  "en": ""
+  "en": "Invasive Charm Scroll"
  },
  {
   "id": "item_428_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]鎧来守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Invasive Charm"
  },
  {
   "id": "item_429_name",
   "box": "item_name",
   "size": 16,
   "jp": "遊撃守巻物",
-  "en": ""
+  "en": "Shortstop Charm Scroll"
  },
  {
   "id": "item_429_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]遊撃守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Shortstop Charm"
  },
  {
   "id": "item_430_name",
   "box": "item_name",
   "size": 16,
   "jp": "素撃守巻物",
-  "en": ""
+  "en": "Sniper Charm Scroll"
  },
  {
   "id": "item_430_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]素撃守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Sniper Charm"
  },
  {
   "id": "item_431_name",
   "box": "item_name",
   "size": 16,
   "jp": "容命守巻物",
-  "en": ""
+  "en": "Life Tonic Charm Scroll"
  },
  {
   "id": "item_431_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]容命守の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Life Tonic Charm"
  },
  {
   "id": "item_432_name",
   "box": "item_name",
   "size": 16,
   "jp": "鉄巻物",
-  "en": ""
+  "en": "Iron Scroll"
  },
  {
   "id": "item_432_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]鉄の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Iron"
  },
  {
   "id": "item_433_name",
   "box": "item_name",
   "size": 16,
   "jp": "玉鋼巻物",
-  "en": ""
+  "en": "Tamahagane Scroll"
  },
  {
   "id": "item_433_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]玉鋼の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Tamahagane"
  },
  {
   "id": "item_434_name",
   "box": "item_name",
   "size": 16,
   "jp": "木片巻物",
-  "en": ""
+  "en": "Wood Block Scroll"
  },
  {
   "id": "item_434_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]木片の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Wood Block"
  },
  {
   "id": "item_435_name",
   "box": "item_name",
   "size": 16,
   "jp": "朴の木巻物",
-  "en": ""
+  "en": "Magnolia Wood Scroll"
  },
  {
   "id": "item_435_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]朴の木の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Magnolia Wood"
  },
  {
   "id": "item_436_name",
   "box": "item_name",
   "size": 16,
   "jp": "朱雀の羽巻物",
-  "en": ""
+  "en": "Suzaku Feather Scroll"
  },
  {
   "id": "item_436_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]朱雀の羽の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Suzaku Feather"
  },
  {
   "id": "item_437_name",
   "box": "item_name",
   "size": 16,
   "jp": "青龍の角巻物",
-  "en": ""
+  "en": "Seiryu Horn Scroll"
  },
  {
   "id": "item_437_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]青龍の角の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Seiryu Horn"
  },
  {
   "id": "item_438_name",
   "box": "item_name",
   "size": 16,
   "jp": "白虎の牙巻物",
-  "en": ""
+  "en": "Byakko Fang Scroll"
  },
  {
   "id": "item_438_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]白虎の牙の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Byakko Fang"
  },
  {
   "id": "item_439_name",
   "box": "item_name",
   "size": 16,
   "jp": "玄武の甲羅巻物",
-  "en": ""
+  "en": "Genbu Shell Scroll"
  },
  {
   "id": "item_439_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]玄武の甲羅の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Genbu Shell"
  },
  {
   "id": "item_440_name",
   "box": "item_name",
   "size": 16,
   "jp": "古風な袴巻物",
-  "en": ""
+  "en": "Retro Hakama Scroll"
  },
  {
   "id": "item_440_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]古風な袴の[n]作り方が書いてある",
-  "en": ""
+  "en": "Tells you how to make:[n]Retro Hakama"
  },
  {
   "id": "item_441_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_441_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_442_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_442_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_443_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_443_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_444_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_444_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_445_name",
   "box": "item_name",
   "size": 16,
   "jp": "ダミー",
-  "en": ""
+  "en": "Dummy"
  },
  {
   "id": "item_445_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "ダミー[n][n]",
-  "en": ""
+  "en": "Dummy"
  }
 ]

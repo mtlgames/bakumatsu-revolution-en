@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r薬草@1rや@3rおにぎり@1rみたいに[n]ダンジョンで役に立つ道具が[n]いっぱいあるんだよ。",
-  "en": ""
+  "en": "There are lots and lots of items[n]that help you out in a dungeon,[n]like @3rHerbs@1r and @3rOnigiri@1r!"
  },
  {
   "id": "T09_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "そういった道具は[n]@3rメニューウィンドウ@1rの[n]@3r道具@1rから@3r使う@1rんだ。",
-  "en": ""
+  "en": "To use those, open the @3rmenu window@1r,[n]pick @3rItems@1r,[n]and then pick @3rUse@1r!"
  },
  {
   "id": "T09_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "武器や防具の装備も[n]@3r道具@1rから行うんだよ。",
-  "en": ""
+  "en": "@3rItems@1r is where you equip[n]weapons and shields, too."
  },
  {
   "id": "T09_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "持っているだけでは[n]宝の持ち腐れだからね。[n]気をつけてね！",
-  "en": ""
+  "en": "Just carrying them around is[n]a waste of good treasure.[n]Don't forget, okay?"
  },
  {
   "id": "T09_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "複数の武器や防具を持ち込んで[n]状況に合わせて切り替えるのも[n]手だからね。",
-  "en": ""
+  "en": "You can also bring lots of weapons[n]and shields, and switch to whichever[n]one's best."
  },
  {
   "id": "T09_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "そうそう、職業によっては[n]装備できない武器や防具もあるから[n]気をつけてね！",
-  "en": ""
+  "en": "Oh, right! There are weapons and[n]shields some jobs can't equip,[n]so be careful!"
  }
 ]

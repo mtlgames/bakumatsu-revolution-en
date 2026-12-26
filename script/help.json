@@ -4,125 +4,125 @@
   "box": "help_title",
   "size": 32,
   "jp": "　一　依頼の受け方",
-  "en": ""
+  "en": " 1. How to Take On Quests"
  },
  {
   "id": "help_001_title",
   "box": "help_title",
   "size": 32,
   "jp": "　二　職業の違い",
-  "en": ""
+  "en": " 2. How the Jobs Differ"
  },
  {
   "id": "help_002_title",
   "box": "help_title",
   "size": 32,
   "jp": "　三　ダンジョンとは",
-  "en": ""
+  "en": " 3. What Is a Dungeon?"
  },
  {
   "id": "help_003_title",
   "box": "help_title",
   "size": 32,
   "jp": "　四　基本操作",
-  "en": ""
+  "en": " 4. Basic Controls"
  },
  {
   "id": "help_004_title",
   "box": "help_title",
   "size": 32,
   "jp": "　五　遠距離攻撃",
-  "en": ""
+  "en": " 5. Ranged Attacks"
  },
  {
   "id": "help_005_title",
   "box": "help_title",
   "size": 32,
   "jp": "　六　足踏み",
-  "en": ""
+  "en": " 6. Marching in Place"
  },
  {
   "id": "help_006_title",
   "box": "help_title",
   "size": 32,
   "jp": "　七　冒険記録",
-  "en": ""
+  "en": " 7. Adventure Log"
  },
  {
   "id": "help_007_title",
   "box": "help_title",
   "size": 32,
   "jp": "　八　メニューウィンドウ",
-  "en": ""
+  "en": " 8. The Menu Window"
  },
  {
   "id": "help_008_title",
   "box": "help_title",
   "size": 32,
   "jp": "　九　道具",
-  "en": ""
+  "en": " 9. Items"
  },
  {
   "id": "help_009_title",
   "box": "help_title",
   "size": 32,
   "jp": "　十　技",
-  "en": ""
+  "en": " 10. Skills"
  },
  {
   "id": "help_010_title",
   "box": "help_title",
   "size": 32,
   "jp": "十一　合成",
-  "en": ""
+  "en": "11. Synthesis"
  },
  {
   "id": "help_011_title",
   "box": "help_title",
   "size": 32,
   "jp": "十二　協力プレイ",
-  "en": ""
+  "en": "12. Co-op Play"
  },
  {
   "id": "help_012_title",
   "box": "help_title",
   "size": 32,
   "jp": "十三　よろず屋とは",
-  "en": ""
+  "en": "13. About the General Store"
  },
  {
   "id": "help_013_title",
   "box": "help_title",
   "size": 32,
   "jp": "十四　寄宿舎とは",
-  "en": ""
+  "en": "14. About the Lodgings"
  },
  {
   "id": "help_014_title",
   "box": "help_title",
   "size": 32,
   "jp": "十五　倉庫・宅配箱",
-  "en": ""
+  "en": "15. Storage and Parcel Box"
  },
  {
   "id": "help_015_title",
   "box": "help_title",
   "size": 32,
   "jp": "十六　金庫",
-  "en": ""
+  "en": "16. Vault"
  },
  {
   "id": "help_016_title",
   "box": "help_title",
   "size": 32,
   "jp": "十七　プロフィール",
-  "en": ""
+  "en": "17. Profile"
  },
  {
   "id": "help_017_title",
   "box": "help_title",
   "size": 32,
   "jp": "十八　状態",
-  "en": ""
+  "en": "18. Status"
  }
 ]

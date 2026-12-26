@@ -4,216 +4,216 @@
   "box": "enemy_name",
   "size": 16,
   "jp": "カラカサ",
-  "en": ""
+  "en": "Karakasa"
  },
  {
   "id": "enemy_01",
   "box": "enemy_name",
   "size": 16,
   "jp": "鬼火",
-  "en": ""
+  "en": "Onibi"
  },
  {
   "id": "enemy_02",
   "box": "enemy_name",
   "size": 16,
   "jp": "べとべとさん",
-  "en": ""
+  "en": "Betobeto-san"
  },
  {
   "id": "enemy_03",
   "box": "enemy_name",
   "size": 16,
   "jp": "樹木子",
-  "en": ""
+  "en": "Jubokko"
  },
  {
   "id": "enemy_04",
   "box": "enemy_name",
   "size": 16,
   "jp": "狂骨",
-  "en": ""
+  "en": "Kyokotsu"
  },
  {
   "id": "enemy_05",
   "box": "enemy_name",
   "size": 16,
   "jp": "ツチノコ",
-  "en": ""
+  "en": "Tsuchinoko"
  },
  {
   "id": "enemy_06",
   "box": "enemy_name",
   "size": 16,
   "jp": "百目",
-  "en": ""
+  "en": "Hyakume"
  },
  {
   "id": "enemy_07",
   "box": "enemy_name",
   "size": 16,
   "jp": "ざしきわらし",
-  "en": ""
+  "en": "Zashiki-warashi"
  },
  {
   "id": "enemy_08",
   "box": "enemy_name",
   "size": 16,
   "jp": "ツマオレ",
-  "en": ""
+  "en": "Tsumaore"
  },
  {
   "id": "enemy_09",
   "box": "enemy_name",
   "size": 16,
   "jp": "狐火",
-  "en": ""
+  "en": "Kitsunebi"
  },
  {
   "id": "enemy_10",
   "box": "enemy_name",
   "size": 16,
   "jp": "一つ目入道",
-  "en": ""
+  "en": "One-Eyed Nyudo"
  },
  {
   "id": "enemy_11",
   "box": "enemy_name",
   "size": 16,
   "jp": "霊魂",
-  "en": ""
+  "en": "Spirit"
  },
  {
   "id": "enemy_12",
   "box": "enemy_name",
   "size": 16,
   "jp": "樹林子",
-  "en": ""
+  "en": "Jurinko"
  },
  {
   "id": "enemy_13",
   "box": "enemy_name",
   "size": 16,
   "jp": "木魚達磨",
-  "en": ""
+  "en": "Mokugyo Daruma"
  },
  {
   "id": "enemy_14",
   "box": "enemy_name",
   "size": 16,
   "jp": "トビヘビ",
-  "en": ""
+  "en": "Tobihebi"
  },
  {
   "id": "enemy_15",
   "box": "enemy_name",
   "size": 16,
   "jp": "ざしきわらら",
-  "en": ""
+  "en": "Zashiki-warara"
  },
  {
   "id": "enemy_16",
   "box": "enemy_name",
   "size": 16,
   "jp": "一つ目大道",
-  "en": ""
+  "en": "One-Eyed Daido"
  },
  {
   "id": "enemy_17",
   "box": "enemy_name",
   "size": 16,
   "jp": "一つ目天道",
-  "en": ""
+  "en": "One-Eyed Tendo"
  },
  {
   "id": "enemy_18",
   "box": "enemy_name",
   "size": 16,
   "jp": "ぽくぽく",
-  "en": ""
+  "en": "Pokupoku"
  },
  {
   "id": "enemy_19",
   "box": "enemy_name",
   "size": 16,
   "jp": "百目鬼",
-  "en": ""
+  "en": "Domeki"
  },
  {
   "id": "enemy_20",
   "box": "enemy_name",
   "size": 16,
   "jp": "ぺちゃぺちゃさん",
-  "en": ""
+  "en": "Pechapecha-san"
  },
  {
   "id": "enemy_21",
   "box": "enemy_name",
   "size": 16,
   "jp": "不夜の達磨",
-  "en": ""
+  "en": "Sleepless Daruma"
  },
  {
   "id": "enemy_22",
   "box": "enemy_name",
   "size": 16,
   "jp": "不知火",
-  "en": ""
+  "en": "Shiranui"
  },
  {
   "id": "enemy_23",
   "box": "enemy_name",
   "size": 16,
   "jp": "樹森子",
-  "en": ""
+  "en": "Jushinko"
  },
  {
   "id": "enemy_24",
   "box": "enemy_name",
   "size": 16,
   "jp": "テマリ",
-  "en": ""
+  "en": "Temari"
  },
  {
   "id": "enemy_25",
   "box": "enemy_name",
   "size": 16,
   "jp": "ぺたぺたさん",
-  "en": ""
+  "en": "Petapeta-san"
  },
  {
   "id": "enemy_26",
   "box": "enemy_name",
   "size": 16,
   "jp": "ジャノメ",
-  "en": ""
+  "en": "Janome"
  },
  {
   "id": "enemy_27",
   "box": "enemy_name",
   "size": 16,
   "jp": "地縛霊",
-  "en": ""
+  "en": "Earthbound Spirit"
  },
  {
   "id": "enemy_28",
   "box": "enemy_name",
   "size": 16,
   "jp": "ミズチ",
-  "en": ""
+  "en": "Mizuchi"
  },
  {
   "id": "enemy_29",
   "box": "enemy_name",
   "size": 16,
   "jp": "清姫",
-  "en": ""
+  "en": "Kiyohime"
  },
  {
   "id": "enemy_30",
   "box": "enemy_name",
   "size": 16,
   "jp": "滝夜叉姫",
-  "en": ""
+  "en": "Takiyasha-hime"
  }
 ]

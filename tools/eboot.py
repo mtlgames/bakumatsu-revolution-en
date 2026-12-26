@@ -6,6 +6,7 @@
     elf.jal(site, target)                retarget an existing jal/j
     elf.hook(site, target)               overwrite two instructions with "j target; nop"
     elf.repoint({old: new})              every reference to the string at old now reads new
+    elf.point(site, new)                 only the reference at this code site does
     blob = elf.build()
 
 Segment 0 grows by GROW bytes and segment 1 (.bss) moves up by as much: every pointer into it carries a relocation
@@ -164,6 +165,17 @@ class Eboot:
                                          "move them together")
                     self.put(lui, self.word(lui) & 0xFFFF0000 | hi)
                 self.put(low, self.word(low) & 0xFFFF0000 | lo)
+
+    def point(self, site, new):
+        """The one reference whose lower half is at site now reads new; its luis must serve nothing else."""
+        luis = next(ref[1] for found in self.references().values() for ref in found if ref[0] == "code" and ref[2] == site)
+        users = [ref for found in self.references().values() for ref in found if ref[0] == "code" and set(ref[1]) & set(luis)]
+        if len(users) > 1:
+            raise ValueError(f"the lui of {site:#x} serves {len(users)} references")
+        hi, lo = hi_lo(new)
+        for lui in luis:
+            self.put(lui, self.word(lui) & 0xFFFF0000 | hi)
+        self.put(site, self.word(site) & 0xFFFF0000 | lo)
 
     # ---- output ----
     def build(self):

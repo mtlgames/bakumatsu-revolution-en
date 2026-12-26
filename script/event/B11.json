@@ -4,62 +4,62 @@
   "box": "event",
   "speaker": "小松帯刀",
   "jp": "生麦ブリッジ封鎖できません！",
-  "en": ""
+  "en": "We can't seal off Namamugi Bridge!"
  },
  {
   "id": "B11_p01",
   "box": "event",
   "speaker": "小松帯刀",
   "jp": "どうして現場に血が流れるんだ！",
-  "en": ""
+  "en": "Why must blood be spilled[n]at the scene!?"
  },
  {
   "id": "B11_p02",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "う～ん、困っちゃったなぁ～",
-  "en": ""
+  "en": "Hmmm, oh, what to dooo..."
  },
  {
   "id": "B11_p03",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "ＢＫＭ４８、オーディションの～[n]２次審査が、あるんだけど～",
-  "en": ""
+  "en": "You see, it's the second round of[n]the BKM48 auditions, buuut..."
  },
  {
   "id": "B11_p04",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "生麦ブリッジが～[n]通れないみたいでぇ～",
-  "en": ""
+  "en": "It looks like nobody can get across[n]Namamugi Bridge..."
  },
  {
   "id": "B11_p05",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "でもぉ～[n]絶対に～　参加したくて♪",
-  "en": ""
+  "en": "Buuut...[n]I absolutely, totally want to[n]be there♪"
  },
  {
   "id": "B11_p06",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "またぁ～[n]助けてくれる？",
-  "en": ""
+  "en": "Could you maaaybe...[n]help me out again?"
  },
  {
   "id": "B11_p07",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "うふふ、ありがとう～",
-  "en": ""
+  "en": "Tee-hee, thank yooou!"
  },
  {
   "id": "B11_p08",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "でもぉ～[n]怪我とかぁ～　しないでね♪",
-  "en": ""
+  "en": "Buuut...[n]Don't go getting hurt, okaaay♪"
  }
 ]

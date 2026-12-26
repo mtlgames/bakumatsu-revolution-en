@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r倉庫@1rには所持品を預けたり[n]取り出したりすることができるんだ。",
-  "en": ""
+  "en": "In @3rStorage@1r, you can leave your items[n]and take them out again."
  },
  {
   "id": "T15_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "依頼から帰ってきたら[n]道具袋を整理した方がいいよ！",
-  "en": ""
+  "en": "When you get back from a quest,[n]you should tidy up your item bag!"
  },
  {
   "id": "T15_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "道具袋がいっぱいだと[n]素材を拾えなくなっちゃうからね！",
-  "en": ""
+  "en": "If your item bag's full, you can't[n]pick up any more materials!"
  },
  {
   "id": "T15_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "それに倉庫に預けておけば[n]ダンジョンで力尽きても[n]無くならないよ！",
-  "en": ""
+  "en": "Plus, if you leave things in Storage,[n]they won't disappear even if you[n]collapse in a dungeon!"
  },
  {
   "id": "T15_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "そうそう、ダウンロードした物は[n]@3r宅配箱@1rから取り出さないと[n]使えないものがあるよ。",
-  "en": ""
+  "en": "Oh, right! Some things you download[n]can't be used until you take them[n]out of the @3rParcel Box@1r."
  },
  {
   "id": "T15_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "取り出さないとダメなんだよっ！",
-  "en": ""
+  "en": "So you've got to take them out!"
  }
 ]

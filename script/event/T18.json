@@ -4,13 +4,13 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rメニューウィンドウ@1rから@3r状態@1rを選ぶと、[n]きみの現在の状態を確認できるよ。",
-  "en": ""
+  "en": "Pick @3rStatus@1r in the @3rmenu window@1r,[n]and you can see how you're doing[n]right now."
  },
  {
   "id": "T18_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "現在の体力とか、技ポイントとか[n]装備とかも見れるから[n]気になったら確認してね！",
-  "en": ""
+  "en": "It shows your HP, your SP, what[n]you've got equipped and stuff,[n]so check it if you're curious!"
  }
 ]

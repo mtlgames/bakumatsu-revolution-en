@@ -9,786 +9,786 @@
   "id": "td_001",
   "box": "textdata",
   "jp": "職員室",
-  "en": ""
+  "en": "Staff Room"
  },
  {
   "id": "td_002",
   "box": "textdata",
   "jp": "図書室",
-  "en": ""
+  "en": "Library"
  },
  {
   "id": "td_003",
   "box": "textdata",
   "jp": "購買部",
-  "en": ""
+  "en": "School Store"
  },
  {
   "id": "td_004",
   "box": "textdata",
   "jp": "学生寮",
-  "en": ""
+  "en": "Dormitory"
  },
  {
   "id": "td_005",
   "box": "textdata",
   "jp": "迷宮入り口",
-  "en": ""
+  "en": "Dungeon Entrance"
  },
  {
   "id": "td_006",
   "box": "textdata",
   "jp": "記録メディアが差し込まれていません[n]本ゲームのセーブデータを作成にするには[n]480KB以上の空き容量が必要になります[n][n]このままゲームを進めますか？",
-  "en": ""
+  "en": "No storage media is inserted.[n]To create save data for this game,[n]you need at least 480 KB of free space.[n][n]Do you want to continue anyway?"
  },
  {
   "id": "td_007",
   "box": "textdata",
   "jp": "記録メディアの空き容量が足りません[n]本ゲームのセーブデータを作成にするには[n]480KB以上の空き容量が必要になります[n][n]不要なデータを削除しますか？",
-  "en": ""
+  "en": "There is not enough free space on the storage media.[n]To create save data for this game,[n]you need at least 480 KB of free space.[n][n]Do you want to delete data you don't need?"
  },
  {
   "id": "td_008",
   "box": "textdata",
   "jp": "本ゲームのセーブデータを作成にするには[n]480KB以上の空き容量が必要になります[n][n]セーブデータの作成に必要な空き容量を[n]確保しなければゲームを進行することが出来ません",
-  "en": ""
+  "en": "To create save data for this game,[n]you need at least 480 KB of free space.[n][n]You can't go on with the game[n]until you free up enough space for the save data."
  },
  {
   "id": "td_009",
   "box": "textdata",
   "jp": "記録メディアの空き容量が足りません[n]本ゲームのセーブデータを作成にするには[n]480KB以上の空き容量が必要になります[n][n]不要なデータを削除しますか？",
-  "en": ""
+  "en": "There is not enough free space on the storage media.[n]To create save data for this game,[n]you need at least 480 KB of free space.[n][n]Do you want to delete data you don't need?"
  },
  {
   "id": "td_010",
   "box": "textdata",
   "jp": "記録メディアに空き容量が足りないので[n]ゲームに戻りますがよろしいですか？",
-  "en": ""
+  "en": "There is not enough free space on the storage media.[n]Is it all right to return to the game?"
  },
  {
   "id": "td_011",
   "box": "textdata",
   "jp": "新規作成プレイデータ",
-  "en": ""
+  "en": "New Save Data"
  },
  {
   "id": "td_012",
   "box": "textdata",
   "jp": "バクマツ☆維新伝",
-  "en": ""
+  "en": "Bakumatsu Revolution"
  },
  {
   "id": "td_013",
   "box": "textdata",
   "jp": "追加コンテンツがインストールされている[n]記録メディアが挿入されていません[n]選択した追加コンテンツがインストールされている[n]記録メディアを差し直して[n]ゲームを再起動してください",
-  "en": ""
+  "en": "The storage media that holds the add-on content[n]is not inserted.[n]Please reinsert the storage media[n]where the selected add-on content is installed,[n]then restart the game."
  },
  {
   "id": "td_014",
   "box": "textdata",
   "jp": "本ゲームはオートセーブ機能に対応しています[n]オートセーブ中にはメモリースティックデュオ™アクセスランプが点滅しますので[n]その間は記録メディアを抜いたり、本体の電源を切ったりしないでください",
-  "en": ""
+  "en": "This game has an autosave feature.[n]While it saves, the Memory Stick Duo™ access indicator blinks.[n]Do not remove the storage media or turn off the system."
  },
  {
   "id": "td_015",
   "box": "textdata",
   "jp": "記録メディアをチェックしています[n]記録メディアを抜いたり[n]電源を切ったりしないでください",
-  "en": ""
+  "en": "Checking the storage media.[n]Do not remove the storage media[n]or turn off the power."
  },
  {
   "id": "td_016",
   "box": "textdata",
   "jp": "記録メディアが差し込まれていません[n]ゲームを続けるには記録メディアが[n]必要です",
-  "en": ""
+  "en": "No storage media is inserted.[n]You need storage media[n]to continue the game."
  },
  {
   "id": "td_017",
   "box": "textdata",
   "jp": "ゲーム中に記録メディアを抜き差しすると[n]セーブデータや追加コンテンツなど保存されているデータが[n]正しく実行されない可能性があります[n]ご注意ください",
-  "en": ""
+  "en": "If you remove or insert storage media during the game,[n]save data, add-on content and other stored data[n]may not work correctly.[n]Please be careful."
  },
  {
   "id": "td_018",
   "box": "textdata",
   "jp": "追加コンテンツのチェックをしています[n]記録メディアを抜いたり[n]電源を切ったりしないでください",
-  "en": ""
+  "en": "Checking the add-on content.[n]Do not remove the storage media[n]or turn off the power."
  },
  {
   "id": "td_019",
   "box": "textdata",
   "jp": "追加コンテンツのデータが読み込めませんでした[n]記録メディアを入れてください",
-  "en": ""
+  "en": "The add-on content data could not be read.[n]Please insert the storage media."
  },
  {
   "id": "td_020",
   "box": "textdata",
   "jp": "道具袋がいっぱいです[n]道具袋の中身を整理して下さい",
-  "en": ""
+  "en": "Your item bag is full.[n]Make some room in it."
  },
  {
   "id": "td_021",
   "box": "textdata",
   "jp": "倉庫がいっぱいです[n]倉庫の中身を整理して下さい",
-  "en": ""
+  "en": "Your storage is full.[n]Make some room in it."
  },
  {
   "id": "td_022",
   "box": "textdata",
   "jp": "道具袋に同一のアイテムが存在します[n]ダウンロードアイテムは同一のアイテムを[n]複数個所持することが出来ません",
-  "en": ""
+  "en": "You already have this item in your item bag.[n]You can't own more than one[n]of the same downloaded item."
  },
  {
   "id": "td_023",
   "box": "textdata",
   "jp": "倉庫に同一のアイテムが存在します[n]ダウンロードアイテムは同一のアイテムを[n]複数個所持することが出来ません",
-  "en": ""
+  "en": "You already have this item in storage.[n]You can't own more than one[n]of the same downloaded item."
  },
  {
   "id": "td_024",
   "box": "textdata",
   "jp": "このゲームをプレイするには記録メディアが必須です[n]また、ゲーム開始後に記録メディアを抜いたり[n]他の記録メディアへの抜き返えを行うと[n]ゲームが進行できなくなる場合もあります",
-  "en": ""
+  "en": "You need storage media to play this game.[n]If you remove the storage media or swap it for another[n]after the game has started,[n]you may not be able to continue the game."
  },
  {
   "id": "td_025",
   "box": "textdata",
   "jp": "セーブデータを記録しています[n]電源を切ったり記録メディアを[n]抜いたりしないでください",
-  "en": ""
+  "en": "Saving your data.[n]Do not turn off the power[n]or remove the storage media."
  },
  {
   "id": "td_026",
   "box": "textdata",
   "jp": "セーブデータを作成して休みますか？",
-  "en": ""
+  "en": "Create save data and take a break?"
  },
  {
   "id": "td_027",
   "box": "textdata",
   "jp": "中断しているところから再開します[n]再開すると中断データは削除されます[n]よろしいですか？",
-  "en": ""
+  "en": "You will resume from where you left off.[n]The suspend data is deleted when you resume.[n]Is this all right?"
  },
  {
   "id": "td_028",
   "box": "textdata",
   "jp": "中断データを消しています[n]電源を切ったり記録メディアを[n]抜いたりしないでください",
-  "en": ""
+  "en": "Deleting the suspend data.[n]Do not turn off the power[n]or remove the storage media."
  },
  {
   "id": "td_029",
   "box": "textdata",
   "jp": "セーブデータが存在しません[n]正しいセーブデータが保存された[n]記録メディアを入れてください[n]また、PSボタン（HOMEボタン）を押して[n]ホームメニューに戻ることが出来ます",
-  "en": ""
+  "en": "There is no save data.[n]Please insert the storage media[n]that holds the correct save data.[n]You can also press the PS button (HOME button)[n]to return to the home menu."
  },
  {
   "id": "td_030",
   "box": "textdata",
   "jp": "セーブデータを作成して休みますか？",
-  "en": ""
+  "en": "Create save data and take a break?"
  },
  {
   "id": "td_031",
   "box": "textdata",
   "jp": "現在までの冒険の記録を行いますか？",
-  "en": ""
+  "en": "Record your adventure up to now?"
  },
  {
   "id": "td_032",
   "box": "textdata",
   "jp": "記録メディアエラー",
-  "en": ""
+  "en": "Storage media error"
  },
  {
   "id": "td_033",
   "box": "textdata",
   "jp": "セーブが終了しました[n]お疲れ様でした　ごゆっくりお休みください[n][n]　ボタンでタイトルへ戻ります",
-  "en": ""
+  "en": "Your game has been saved.[n]Thank you for playing. Have a good rest![n][n]  button: return to the title screen"
  },
  {
   "id": "td_034",
   "box": "textdata",
   "jp": "記録メディアが差し込まれていない為[n]ダウンロードコンテンツのチェックを行うことが[n]出来ません[n]ダウンロードコンテンツのチェックを行わずに[n]ゲームを進めますか？",
-  "en": ""
+  "en": "No storage media is inserted,[n]so the downloadable content[n]can't be checked.[n]Do you want to continue the game[n]without checking the downloadable content?"
  },
  {
   "id": "td_035",
   "box": "textdata",
   "jp": "セーブデータを読み込んでいます[n]電源を切ったり記録メディアを[n]抜いたりしないでください",
-  "en": ""
+  "en": "Loading your save data.[n]Do not turn off the power[n]or remove the storage media."
  },
  {
   "id": "td_036",
   "box": "textdata",
   "jp": "セーブデータを読み込みました",
-  "en": ""
+  "en": "Your save data has been loaded."
  },
  {
   "id": "td_037",
   "box": "textdata",
   "jp": "所持金がないので[n]預けることが出来ません",
-  "en": ""
+  "en": "You have no money[n]to deposit."
  },
  {
   "id": "td_038",
   "box": "textdata",
   "jp": "預金がないので[n]引き出すことが出来ません",
-  "en": ""
+  "en": "You have no savings[n]to withdraw."
  },
  {
   "id": "td_039",
   "box": "textdata",
   "jp": "預金上限額に達しています[n]これ以上預けられません",
-  "en": ""
+  "en": "Your savings are at the limit.[n]You can't deposit any more."
  },
  {
   "id": "td_040",
   "box": "textdata",
   "jp": "両",
-  "en": ""
+  "en": "ryo"
  },
  {
   "id": "td_041",
   "box": "textdata",
   "jp": "上限額",
-  "en": ""
+  "en": "Limit"
  },
  {
   "id": "td_042",
   "box": "textdata",
   "jp": "預金額",
-  "en": ""
+  "en": "Savings"
  },
  {
   "id": "td_043",
   "box": "textdata",
   "jp": "金庫",
-  "en": ""
+  "en": "Vault"
  },
  {
   "id": "td_044",
   "box": "textdata",
   "jp": "預ける",
-  "en": ""
+  "en": "Deposit"
  },
  {
   "id": "td_045",
   "box": "textdata",
   "jp": "引き出す",
-  "en": ""
+  "en": "Withdraw"
  },
  {
   "id": "td_046",
   "box": "textdata",
   "jp": "いくら引き出しますか？",
-  "en": ""
+  "en": "How much do you want to withdraw?"
  },
  {
   "id": "td_047",
   "box": "textdata",
   "jp": "いくら預けますか？",
-  "en": ""
+  "en": "How much do you want to deposit?"
  },
  {
   "id": "td_048",
   "box": "textdata",
   "jp": "預金から引き出しました",
-  "en": ""
+  "en": "withdrawn from your savings"
  },
  {
   "id": "td_049",
   "box": "textdata",
   "jp": "所持金から預けました",
-  "en": ""
+  "en": "deposited in your savings"
  },
  {
   "id": "td_050",
   "box": "textdata",
   "jp": "正常にセーブ完了しました",
-  "en": ""
+  "en": "Your game was saved successfully."
  },
  {
   "id": "td_051",
   "box": "textdata",
   "jp": "所持品やお金の出入や[n]職業を変更出来ます",
-  "en": ""
+  "en": "Manage items and money,[n]or change your job."
  },
  {
   "id": "td_052",
   "box": "textdata",
   "jp": "依頼を受ける事が[n]出来ます",
-  "en": ""
+  "en": "Take on quests here.[n] "
  },
  {
   "id": "td_053",
   "box": "textdata",
   "jp": "所持品の売買が出来ます[n]追加アイテム配信中",
-  "en": ""
+  "en": "Buy and sell goods here.[n]Extra items to download!"
  },
  {
   "id": "td_054",
   "box": "textdata",
   "jp": "ゲームの説明を[n]聞く事が出来ます",
-  "en": ""
+  "en": "Hear how the game works.[n] "
  },
  {
   "id": "td_055",
   "box": "textdata",
   "jp": "所持品を確認したり[n]使用する事が出来ます",
-  "en": ""
+  "en": "Check your items[n]and use them."
  },
  {
   "id": "td_056",
   "box": "textdata",
   "jp": "技を確認したり[n]使用する事が出来ます",
-  "en": ""
+  "en": "Check your skills[n]and use them."
  },
  {
   "id": "td_057",
   "box": "textdata",
   "jp": "入手した素材で[n]合成する事が出来ます",
-  "en": ""
+  "en": "Synthesize items from the[n]materials you have found."
  },
  {
   "id": "td_058",
   "box": "textdata",
   "jp": "現在の状態を[n]確認する事が出来ます",
-  "en": ""
+  "en": "Check your current[n]status."
  },
  {
   "id": "td_059",
   "box": "textdata",
   "jp": "セーブデータを[n]記録する事が出来ます",
-  "en": ""
+  "en": "Save your progress[n]so far."
  },
  {
   "id": "td_060",
   "box": "textdata",
   "jp": "タイトルへ戻ります",
-  "en": ""
+  "en": "Return to the title screen."
  },
  {
   "id": "td_061",
   "box": "textdata",
   "jp": "通信中",
-  "en": ""
+  "en": "Communicating"
  },
  {
   "id": "td_062",
   "box": "textdata",
   "jp": "入室中",
-  "en": ""
+  "en": "Entering the room"
  },
  {
   "id": "td_063",
   "box": "textdata",
   "jp": "接続準備中です",
-  "en": ""
+  "en": "Preparing to connect"
  },
  {
   "id": "td_064",
   "box": "textdata",
   "jp": "協力プレイヤーの参加待ちです[n]しばらくお待ちください",
-  "en": ""
+  "en": "Waiting for co-op players to join.[n]Please wait a moment."
  },
  {
   "id": "td_065",
   "box": "textdata",
   "jp": "協力プレイヤーを探しています",
-  "en": ""
+  "en": "Searching for co-op players"
  },
  {
   "id": "td_066",
   "box": "textdata",
   "jp": "接続を開始しています",
-  "en": ""
+  "en": "Connecting"
  },
  {
   "id": "td_067",
   "box": "textdata",
   "jp": "WLAN/WIRELESSスイッチがオフになっています[n]接続するにはスイッチをオンにしてください",
-  "en": ""
+  "en": "The WLAN/WIRELESS switch is off.[n]Please turn it on to connect."
  },
  {
   "id": "td_068",
   "box": "textdata",
   "jp": "通信エラーが発生しました",
-  "en": ""
+  "en": "A communication error occurred."
  },
  {
   "id": "td_069",
   "box": "textdata",
   "jp": "通信が切断されました",
-  "en": ""
+  "en": "The connection was lost."
  },
  {
   "id": "td_070",
   "box": "textdata",
   "jp": "WLAN/WIRELESSスイッチがオフになっています[n]通信相手と接続できません",
-  "en": ""
+  "en": "The WLAN/WIRELESS switch is off.[n]You can't connect to the other player."
  },
  {
   "id": "td_071",
   "box": "textdata",
   "jp": "通信エラーが発生しました[n]通信相手と接続できません",
-  "en": ""
+  "en": "A communication error occurred.[n]You can't connect to the other player."
  },
  {
   "id": "td_072",
   "box": "textdata",
   "jp": "協力プレイヤーに接続を拒否されました",
-  "en": ""
+  "en": "The co-op player refused the connection."
  },
  {
   "id": "td_073",
   "box": "textdata",
   "jp": "協力プレイヤーに切断されました",
-  "en": ""
+  "en": "The co-op player disconnected."
  },
  {
   "id": "td_074",
   "box": "textdata",
   "jp": "メンバーが解散されました",
-  "en": ""
+  "en": "The party has been disbanded."
  },
  {
   "id": "td_075",
   "box": "textdata",
   "jp": "ゲームのバージョンが古いため[n]協力プレイが行えません",
-  "en": ""
+  "en": "Your version of the game is too old[n]for co-op play."
  },
  {
   "id": "td_076",
   "box": "textdata",
   "jp": "募集主のゲームのバージョンが古いため[n]協力プレイが行えません",
-  "en": ""
+  "en": "The host's version of the game is too old[n]for co-op play."
  },
  {
   "id": "td_077",
   "box": "textdata",
   "jp": "参加者のゲームのバージョンが古いため[n]協力プレイが行えません",
-  "en": ""
+  "en": "A guest's version of the game is too old[n]for co-op play."
  },
  {
   "id": "td_078",
   "box": "textdata",
   "jp": "応答待ちです",
-  "en": ""
+  "en": "Waiting for a reply"
  },
  {
   "id": "td_079",
   "box": "textdata",
   "jp": "通信切断中",
-  "en": ""
+  "en": "Disconnecting"
  },
  {
   "id": "td_080",
   "box": "textdata",
   "jp": "この部屋は募集主がいません",
-  "en": ""
+  "en": "This room has no host."
  },
  {
   "id": "td_081",
   "box": "textdata",
   "jp": "協力依頼は１人では始められません",
-  "en": ""
+  "en": "You can't start a co-op quest alone."
  },
  {
   "id": "td_082",
   "box": "textdata",
   "jp": "　　　　【弩級フロア！】　　　　[n]　　　雑魚を全て倒さないと　　　[n]　　超弩級妖怪は倒せないぞ！　　",
-  "en": ""
+  "en": "              [Dreadnought Floor!][n]Defeat all the small fry, or you can't[n]beat the Super-Dreadnought yokai! "
  },
  {
   "id": "td_083",
   "box": "textdata",
   "jp": "　　　　【弩級フロア！】　　　　[n]　　　雑魚を全て倒さないと　　　[n]　　超弩級妖怪は倒せないぞ！　　[n]　　協力プレイ時は行動決定の　[n]　　制限時間に気をつけろっ！　　",
-  "en": ""
+  "en": "              [Dreadnought Floor!][n]Defeat all the small fry, or you can't[n] beat the Super-Dreadnought yokai![n]  In co-op play, watch the time limit[n]        for choosing your actions! "
  },
  {
   "id": "td_084",
   "box": "textdata",
   "jp": "　　　依頼は失敗しました　　　[n]　　　　町に戻ります　　　　　[n][n] 「プレイステーション ストア」[n]　　で便利なアイテム配信中",
-  "en": ""
+  "en": "         The quest has failed.[n]           Returning to town.[n][n]Handy items are now available[n]      at the PlayStation Store."
  },
  {
   "id": "td_085",
   "box": "textdata",
   "jp": "他の人が上がるのを待っています",
-  "en": ""
+  "en": "Waiting for the others to go up"
  },
  {
   "id": "td_086",
   "box": "textdata",
   "jp": "達成条件：",
-  "en": ""
+  "en": "Goal:"
  },
  {
   "id": "td_087",
   "box": "textdata",
   "jp": "指定場所：",
-  "en": ""
+  "en": "Place:"
  },
  {
   "id": "td_088",
   "box": "textdata",
   "jp": "達成報酬：",
-  "en": ""
+  "en": "Reward:"
  },
  {
   "id": "td_089",
   "box": "textdata",
   "jp": "どこからか恐ろしい気配を感じる・・・",
-  "en": ""
+  "en": "You sense an eerie presence..."
  },
  {
   "id": "td_090",
   "box": "textdata",
   "jp": "近くから恐ろしい気配を感じる・・・",
-  "en": ""
+  "en": "You sense an eerie presence nearby..."
  },
  {
   "id": "td_091",
   "box": "textdata",
   "jp": "ザコを先に倒さなければいけない！",
-  "en": ""
+  "en": "You must defeat the small fry first!"
  },
  {
   "id": "td_092",
   "box": "textdata",
   "jp": "妖気が強く攻撃が届かなった！！",
-  "en": ""
+  "en": "Its aura is too strong! Your attack fell short!!"
  },
  {
   "id": "td_093",
   "box": "textdata",
   "jp": "にクリティカル！",
-  "en": ""
+  "en": " takes a critical hit!"
  },
  {
   "id": "td_094",
   "box": "textdata",
   "jp": "にクリティカル！",
-  "en": ""
+  "en": " takes a critical hit!"
  },
  {
   "id": "td_095",
   "box": "textdata",
   "jp": "に有効な攻撃！",
-  "en": ""
+  "en": " takes an effective hit!"
  },
  {
   "id": "td_096",
   "box": "textdata",
   "jp": "に有効な攻撃！",
-  "en": ""
+  "en": " takes an effective hit!"
  },
  {
   "id": "td_097",
   "box": "textdata",
   "jp": "今は使えない",
-  "en": ""
+  "en": "You can't use it now"
  },
  {
   "id": "td_098",
   "box": "textdata",
   "jp": "は目を覚ました",
-  "en": ""
+  "en": " wakes up"
  },
  {
   "id": "td_099",
   "box": "textdata",
   "jp": "は眠っている",
-  "en": ""
+  "en": " is asleep"
  },
  {
   "id": "td_100",
   "box": "textdata",
   "jp": "は力尽きた",
-  "en": ""
+  "en": " collapses"
  },
  {
   "id": "td_101",
   "box": "textdata",
   "jp": "刀を使って戦う、[n]近接攻撃が得意な職業",
-  "en": ""
+  "en": "Fights with a sword. This job[n]is good at close combat."
  },
  {
   "id": "td_102",
   "box": "textdata",
   "jp": "錫杖を使って戦う、[n]技を主として敵と戦う職業",
-  "en": ""
+  "en": "Fights with a priest's staff. This job[n]relies on skills to beat enemies."
  },
  {
   "id": "td_103",
   "box": "textdata",
   "jp": "銃を使って戦う、[n]弾による遠距離攻撃ができる職業",
-  "en": ""
+  "en": "Fights with a gun. This job can[n]attack from a distance with bullets."
  },
  {
   "id": "td_104",
   "box": "textdata",
   "jp": "職業を変更すると装備は外れます[n]職業を@5r%s@0rから@5r%s@0rに変更しますか？",
-  "en": ""
+  "en": "Changing jobs removes your equipment.[n]Change from @5r%s@0r to @5r%s@0r?"
  },
  {
   "id": "td_105",
   "box": "textdata",
   "jp": "ダウンロードデータが見つかりません[n]ダウンロードデータを再取得してください[n][n]該当のアイテムは一時的に「不明アイテム」として[n]扱われ使用不可になります[n]このままゲームを続けますか？",
-  "en": ""
+  "en": "Some downloaded data can't be found.[n]Please download it again.[n][n]Until then, the items in question are shown[n]as \"Unknown Item\" and can't be used.[n]Do you want to continue the game?"
  },
  {
   "id": "td_106",
   "box": "textdata",
   "jp": "不明アイテム",
-  "en": ""
+  "en": "Unknown Item"
  },
  {
   "id": "td_107",
   "box": "textdata",
   "jp": "ふめいあいてむ[n]必要なデータを[n]再取得してください",
-  "en": ""
+  "en": "Please download[n]the required data[n]once more"
  },
  {
   "id": "td_108",
   "box": "textdata",
   "jp": "ロードに失敗しました[n]セーブデータが壊れています",
-  "en": ""
+  "en": "Loading failed.[n]The save data is corrupted."
  },
  {
   "id": "td_109",
   "box": "textdata",
   "jp": "セーブに失敗しました[n]記録メディアがロックされています[n]ロックを解除してからセーブを行ってください[n]また、PSボタン（HOMEボタン）を押して[n]ホームメニューに戻ることが出来ます",
-  "en": ""
+  "en": "Saving failed.[n]The storage media is locked.[n]Please unlock it before you save.[n]You can also press the PS button (HOME button)[n]to return to the home menu."
  },
  {
   "id": "td_110",
   "box": "textdata",
   "jp": "このセーブデータではゲームを続けることは[n]出来ません 正しいセーブデータが保存された[n]記録メディアを入れてください[n]また、PSボタン（HOMEボタン）を押して[n]ホームメニューに戻ることが出来ます",
-  "en": ""
+  "en": "You can't continue the game with this save data.[n]Please insert the storage media[n]that holds the correct save data.[n]You can also press the PS button (HOME button)[n]to return to the home menu."
  },
  {
   "id": "td_111",
   "box": "textdata",
   "jp": "セーブデータを正常にロード出来ませんでした[n]このままゲームを進めますか？",
-  "en": ""
+  "en": "The save data could not be loaded correctly.[n]Do you want to continue anyway?"
  },
  {
   "id": "td_112",
   "box": "textdata",
   "jp": "セーブデータが壊れています[n]正しいセーブデータが保存された[n]記録メディアを入れてください[n]また、PSボタン（HOMEボタン）を押して[n]ホームメニューに戻る事が出来ます",
-  "en": ""
+  "en": "The save data is corrupted.[n]Please insert the storage media[n]that holds the correct save data.[n]You can also press the PS button (HOME button)[n]to return to the home menu."
  },
  {
   "id": "td_113",
   "box": "textdata",
   "jp": "合成費",
-  "en": ""
+  "en": "Synthesis Fee"
  },
  {
   "id": "td_114",
   "box": "textdata",
   "jp": "道具袋で合成",
-  "en": ""
+  "en": "From Item Bag"
  },
  {
   "id": "td_115",
   "box": "textdata",
   "jp": "倉庫で合成",
-  "en": ""
+  "en": "From Storage"
  },
  {
   "id": "td_116",
   "box": "textdata",
   "jp": "合成方法",
-  "en": ""
+  "en": "Recipes"
  },
  {
   "id": "td_117",
   "box": "textdata",
   "jp": "必要素材",
-  "en": ""
+  "en": "Required Materials"
  },
  {
   "id": "td_118",
   "box": "textdata",
   "jp": "合成に失敗しました",
-  "en": ""
+  "en": "The synthesis failed."
  },
  {
   "id": "td_119",
   "box": "textdata",
   "jp": "この組み合わせでは合成出来ません",
-  "en": ""
+  "en": "This combination can't be synthesized."
  },
  {
   "id": "td_120",
   "box": "textdata",
   "jp": "所持品が一杯です",
-  "en": ""
+  "en": "You can't carry any more items."
  },
  {
   "id": "td_121",
   "box": "textdata",
   "jp": "倉庫が一杯です",
-  "en": ""
+  "en": "Your storage is full."
  },
  {
   "id": "td_122",
   "box": "textdata",
   "jp": "９９個以上持てません",
-  "en": ""
+  "en": "You can't hold more than 99."
  },
  {
   "id": "td_123",
   "box": "textdata",
   "jp": "所持金が足りません",
-  "en": ""
+  "en": "You don't have enough money."
  },
  {
   "id": "td_124",
   "box": "textdata",
   "jp": "素材が足りません",
-  "en": ""
+  "en": "You don't have enough materials."
  },
  {
   "id": "td_125",
   "box": "textdata",
   "jp": "合成",
-  "en": ""
+  "en": "Synthesis"
  },
  {
   "id": "td_126",
   "box": "textdata",
   "jp": "強化",
-  "en": ""
+  "en": "Upgrade"
  },
  {
   "id": "td_127",
   "box": "textdata",
   "jp": "属性付与",
-  "en": ""
+  "en": "Imbue"
  },
  {
   "id": "td_128",
   "box": "textdata",
   "jp": "合成してもよろしいですか？",
-  "en": ""
+  "en": "Do you want to synthesize this?"
  },
  {
   "id": "td_129",
   "box": "textdata",
   "jp": "この内容で強化しますか？",
-  "en": ""
+  "en": "Do you want to upgrade it like this?"
  },
  {
   "id": "td_130",
   "box": "textdata",
   "jp": "ダウンロードデータが見つかりません[n]ダウンロードデータを再取得してください[n][n]拡張された上限が一時的に制限されます[n]取り出すことは可能ですが[n]上限を超えて預けることはできません[n]このままゲームを続けますか？",
-  "en": ""
+  "en": "Some downloaded data can't be found.[n]Please download it again.[n][n]Until then, your expanded limit is reduced.[n]You can still take things out,[n]but you can't store more than the limit.[n]Do you want to continue the game?"
  },
  {
   "id": "td_131",
   "box": "textdata",
   "jp": "「不明アイテム」が存在する為[n]中断データで再開出来ません[n][n]進行データはそのままで拠点から再開します[n]よろしいですか？",
-  "en": ""
+  "en": "You have an \"Unknown Item\",[n]so you can't resume your suspended game.[n][n]You will restart in town with your progress intact.[n]Is this all right?"
  }
 ]

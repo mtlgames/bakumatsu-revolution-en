@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "おっと、今回はお仲間と一緒か。[n]・・・それでもこの依頼は[n]オススメできないんだけどなぁ。",
-  "en": ""
+  "en": "Well, well, with your crew this time?[n]...Even so, I can't really[n]recommend this quest."
  },
  {
   "id": "B27_p01",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "まあ、やるって言うなら[n]止めないけどな。",
-  "en": ""
+  "en": "Though if you say you'll do it,[n]I won't stop you."
  },
  {
   "id": "B27_p02",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "奥深き山道にとてつもない超弩級妖怪が[n]出現したんだ。",
-  "en": ""
+  "en": "A monstrous Super-Dreadnought yokai[n]has turned up on the[n]Deep Mountain Path."
  },
  {
   "id": "B27_p03",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "名前だけはわかってるんだ。[n]滝夜叉姫というらしい。",
-  "en": ""
+  "en": "All we know is the name.[n]They call her Takiyasha-hime."
  },
  {
   "id": "B27_p04",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "今までにも挑んだやつはいるんだが[n]這々の体で逃げ帰るのがやっとだ。",
-  "en": ""
+  "en": "Others have taken her on before you.[n]It was all they could do[n]to crawl back alive."
  },
  {
   "id": "B27_p05",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "危ないと思ったら逃げるんだぞ。",
-  "en": ""
+  "en": "If it gets dangerous, run."
  }
 ]

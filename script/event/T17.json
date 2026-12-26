@@ -4,27 +4,27 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rプロフィール@1rでは[n]きみ自身や、一緒に遊んだお友達の[n]経歴を確認することができるんだよ！",
-  "en": ""
+  "en": "Your @3rProfile@1r shows your record,[n]and the records of friends[n]you've played with, too!"
  },
  {
   "id": "T17_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "プロフィールには@3r一言@1rを[n]記入しておくことができるから[n]何か書いておくといいよね。",
-  "en": ""
+  "en": "You can write a little @3rNote@1r[n]in your Profile, so put something[n]nice there!"
  },
  {
   "id": "T17_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "一言が書いてあると[n]もらった方もうれしくなっちゃう！",
-  "en": ""
+  "en": "When there's a Note in it, whoever[n]gets your Profile is happy, too!"
  },
  {
   "id": "T17_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "プロフィールには[n]いろんな情報が載っているから[n]一度見てみるといいよ！",
-  "en": ""
+  "en": "There's all sorts of information in[n]a Profile, so take a look sometime!"
  }
 ]

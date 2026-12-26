@@ -4,27 +4,27 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "この町では様々な人が[n]色々と困ってるんだ。[n]だからそれを解決する依頼がくるよ。",
-  "en": ""
+  "en": "All kinds of people in this town[n]have all kinds of problems. They[n]post quests to get them fixed!"
  },
  {
   "id": "T01_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "依頼は町にある@3r瓦版@1rから[n]受けるんだよ。",
-  "en": ""
+  "en": "You take on quests[n]at the @3rNewsstand@1r in town."
  },
  {
   "id": "T01_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "依頼には難易度があるから[n]実力に合ったものを選ぶといいよ。",
-  "en": ""
+  "en": "Quests have difficulty levels, so[n]pick one that's right for how[n]strong you are, okay?"
  },
  {
   "id": "T01_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "依頼には当然目標があるから[n]その目標をがんばって達成してね！",
-  "en": ""
+  "en": "And of course, every quest has[n]a goal. Do your best to reach it!"
  }
 ]

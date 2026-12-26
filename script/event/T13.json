@@ -4,34 +4,34 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rよろず屋@1rには冒険の役に立つ品物が[n]いろいろと売ってるよ。",
-  "en": ""
+  "en": "The @3rGeneral Store@1r sells all kinds[n]of goods that help you out[n]on an adventure."
  },
  {
   "id": "T13_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "武器とか防具、[n]それにいろんな道具が[n]あるんだ。",
-  "en": ""
+  "en": "Weapons, and shields,[n]and lots of different items, too!"
  },
  {
   "id": "T13_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "薬草とかおにぎりは[n]道具袋の中にあると[n]安心するよね。",
-  "en": ""
+  "en": "When there are Herbs and Onigiri[n]in your item bag, you feel[n]nice and safe, right?"
  },
  {
   "id": "T13_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "お菓子も売ってれば[n]いいんだけどなぁ……",
-  "en": ""
+  "en": "If only they sold sweets, too..."
  },
  {
   "id": "T13_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "買い取りもしてくれるから[n]いらない所持品は@3rよろず屋@1rに[n]売るのもいいかもね。",
-  "en": ""
+  "en": "They'll buy things from you, so it's[n]a good idea to sell stuff you don't[n]need at the @3rGeneral Store@1r."
  }
 ]

@@ -5,6 +5,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py`        -> build/bakumatsu_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, in parallel; the pre-commit hook runs this)
+- Text:     `python -X utf8 tools/batches.py fix FILE.tsv` (`id<TAB>English` rows into `script/`), then `batches.py lint`
+- Pictures: edit `tools/gfx_labels.py`, `python -X utf8 tools/gfx_draw.py NAME`, `tools/gfx.py check` (`docs/re/graphics.md`)
+- Review:   `python -X utf8 tools/review.py batches OUTDIR since:DIR` or `story OUTDIR` (codex reads, you write verdicts)
 - Fits:     `python -X utf8 tools/fit.py` (English vs `docs/boxes.tsv`; `--list ID` prints a string's box and pixels)
 - Tour:     `python -X utf8 tools/debug/visit.py ISO OUT [name..]` (shot + draw log per scene, any build); `build.py --marker`
   / `--stress` for engine or box changes, `tools/debug/marker_check.py` for the whole proof (~2 min).

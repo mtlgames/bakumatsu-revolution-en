@@ -4,55 +4,55 @@
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "よぉ、また会ったな。",
-  "en": ""
+  "en": "Yo, we meet again."
  },
  {
   "id": "B15_p01",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "そういやぁ、[n]相変わらず、「ペリー」の野郎、[n]人気があるみたいだな。",
-  "en": ""
+  "en": "Seems that jerk \"Perry\"[n]is as popular as ever."
  },
  {
   "id": "B15_p02",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "この前出た、[n]『@3rバクマツ@1r』って雑誌で、[n]特集まで組まれたらしい。",
-  "en": ""
+  "en": "That magazine that just came out,[n]\"@3rBakumatsu@1r\"? They even ran[n]a big feature on him."
  },
  {
   "id": "B15_p03",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "お前、[n]その記事、読んだか？",
-  "en": ""
+  "en": "So, did you read the article?"
  },
  {
   "id": "B15_p04",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ふ～ん、そっか、まだ読んでねぇのか。",
-  "en": ""
+  "en": "Huh. Haven't read it yet, then."
  },
  {
   "id": "B15_p05",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "売り切れ店、続出で、[n]手に入らないって聞いたが・・・",
-  "en": ""
+  "en": "I hear it's selling out everywhere,[n]and you can't get a copy[n]for love or money..."
  },
  {
   "id": "B15_p06",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "う～ん、[n]ライバルの情報を手に入れておいて、[n]損はないか・・・",
-  "en": ""
+  "en": "Hmm...[n]Knowing a bit more about my rival[n]couldn't hurt..."
  },
  {
   "id": "B15_p07",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "よし！　本を手に入れに行くぞ！",
-  "en": ""
+  "en": "All right![n]Let's go get us that magazine!"
  }
 ]

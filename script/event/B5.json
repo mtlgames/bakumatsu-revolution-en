@@ -4,34 +4,34 @@
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "おい、そこのお前。",
-  "en": ""
+  "en": "Hey. Yeah, you."
  },
  {
   "id": "B5_p01",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "今、巷で有名な[n]「ペリー」って男・・・[n]・・・知ってるか？",
-  "en": ""
+  "en": "There's this guy, \"Perry.\"[n]He's the talk of the town right now...[n]Heard of him?"
  },
  {
   "id": "B5_p02",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "聞いた話だと、[n]かなりのイケメンらしいんだが・・・",
-  "en": ""
+  "en": "Word is he's one seriously[n]good-looking fella..."
  },
  {
   "id": "B5_p03",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "俺も一度、そいつに会ってみたくてね。",
-  "en": ""
+  "en": "Me, I'd kinda like to meet the guy."
  },
  {
   "id": "B5_p04",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "悪いんだが、案内してくれないか？",
-  "en": ""
+  "en": "Sorry to ask, but would you[n]show me the way?"
  }
 ]

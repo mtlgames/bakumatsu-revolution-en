@@ -4,34 +4,34 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "依頼を受けると[n]@3rダンジョン@1rに行くことになるんだよ。",
-  "en": ""
+  "en": "When you take on a quest,[n]you get to go into a @3rdungeon@1r!"
  },
  {
   "id": "T03_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3rダンジョン@1rには敵が沢山いるから[n]気を抜いたらダメだよっ！",
-  "en": ""
+  "en": "There are lots and lots of enemies[n]in a @3rdungeon@1r, so stay on your toes!"
  },
  {
   "id": "T03_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "ちなみにダンジョンは[n]毎回マップや配置が変わるから[n]迷わないように気をつけてね！",
-  "en": ""
+  "en": "Oh, and the map and where things are[n]change every single time,[n]so don't get lost, okay?"
  },
  {
   "id": "T03_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "ダンジョンで力尽きてしまうと[n]持っていた所持品やお金を[n]失っちゃうんだよ。",
-  "en": ""
+  "en": "If you collapse in a dungeon,[n]you lose the items and money[n]you had with you."
  },
  {
   "id": "T03_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "だから、本当に気をつけなきゃね！",
-  "en": ""
+  "en": "So you've got to be really careful!"
  }
 ]

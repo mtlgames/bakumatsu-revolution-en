@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "職業には@3r剣客@1r、@3r法僧@1r、@3r銃士@1rの[n]３種類があってね、[n]それぞれに特徴があるんだ。",
-  "en": ""
+  "en": "There are three kinds of jobs:[n]@3rBlade@1r, @3rMonk@1r and @3rGunner@1r.[n]Each one has something special!"
  },
  {
   "id": "T02_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "違いを簡単に説明すると[n]攻撃の仕方が違うんだよ。",
-  "en": ""
+  "en": "What's different about them?[n]It's how they attack!"
  },
  {
   "id": "T02_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "剣客は剣を使って[n]法僧は法力を使って[n]銃士は銃と弾を使うんだ。",
-  "en": ""
+  "en": "Blades use swords, Monks use[n]holy magic, and Gunners use[n]guns and bullets!"
  },
  {
   "id": "T02_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "職業は@3r寄宿舎@1rでいつでも[n]変更することができるんだよ。",
-  "en": ""
+  "en": "You can change your job whenever[n]you like at the @3rLodgings@1r."
  },
  {
   "id": "T02_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "職業の変更はその名の通り[n]@3r職業変更@1rから行うんだよ。",
-  "en": ""
+  "en": "To change your job, you pick...[n]@3rChange Job@1r!"
  },
  {
   "id": "T02_p05",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "依頼ごとに職業を変更するのも[n]いいかもしれないね。",
-  "en": ""
+  "en": "It might be fun to change your job[n]for every quest, too!"
  }
 ]

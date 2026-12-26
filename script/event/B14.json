@@ -4,167 +4,167 @@
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "う～ん、困っちゃったなぁ・・・",
-  "en": ""
+  "en": "Hmmm, oh, what to dooo..."
  },
  {
   "id": "B14_p01",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ん！？　どうしたんだ？[n]元気がないな。",
-  "en": ""
+  "en": "Hm!? What's wrong?[n]You're lookin' down."
  },
  {
   "id": "B14_p02",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "あ～　りょうまさ～ん。",
-  "en": ""
+  "en": "Aaah, Ryoma-saaan..."
  },
  {
   "id": "B14_p03",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "あの～　えっと～　わたし～[n]アルバイトがしたいんだけど～[n]いい仕事先がなくて～",
-  "en": ""
+  "en": "Ummm, sooo, you see...[n]I'd like to get a part-time job, but[n]I can't find a good plaaace..."
  },
  {
   "id": "B14_p04",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ふ～ん、なんだそんなことか。[n]なんなら、知り合いの店、[n]紹介してやるよ。",
-  "en": ""
+  "en": "Huh, is that all?[n]I know somebody with a bar.[n]I could introduce you."
  },
  {
   "id": "B14_p05",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "え～　ほんとですか～[n]ありがとう～♪",
-  "en": ""
+  "en": "Ooooh, really?[n]Thank yooou♪"
  },
  {
   "id": "B14_p06",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "はぁ～　暇だわねぇ～[n]あら！　いらっしゃいませ～[n]って、なんだ、あんたなの。",
-  "en": ""
+  "en": "Haaah... It's so dead in here...[n]Oh! Welcome, come right iiin![n]...Oh, please. It's only you."
  },
  {
   "id": "B14_p07",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "よぉ、ママ。[n]相変わらず、元気そうだな。",
-  "en": ""
+  "en": "Yo, Mama.[n]Full of energy as always, I see."
  },
  {
   "id": "B14_p08",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "まぁね、元気だけが取り柄よ。[n]で、今日はどうしたのよ？",
-  "en": ""
+  "en": "Well, energy's all I've got, honey.[n]So, what brings you here today?"
  },
  {
   "id": "B14_p09",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ママ、この店、[n]バイト募集してたよな？",
-  "en": ""
+  "en": "Mama, weren't you looking for[n]part-timers for this place?"
  },
  {
   "id": "B14_p10",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "え、そりゃあ、まぁ、[n]募集はしてるけど・・・",
-  "en": ""
+  "en": "Hm? Well, yes, I suppose I am..."
  },
  {
   "id": "B14_p11",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "あの～　えっと～[n]この店で～　働きたいんですけど～[n]わたしじゃあ、だめですかぁ～",
-  "en": ""
+  "en": "Ummm, sooo...[n]I'd love to work here at this bar...[n]Would you maybe have meee?"
  },
  {
   "id": "B14_p12",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "あら、なに？　この子。",
-  "en": ""
+  "en": "Oh? And who's this girl?"
  },
  {
   "id": "B14_p13",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "ふ～ん、[n]まぁ、ルックスはまぁまぁじゃないの。[n]あたしよりは・・・だけど・・・",
-  "en": ""
+  "en": "Hmm... Well, the looks aren't[n]half bad. Not as good as mine,[n]of course..."
  },
  {
   "id": "B14_p14",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "・・・",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "B14_p15",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "な、なに！　なんなのよ、今の沈黙！",
-  "en": ""
+  "en": "Wh-What!?[n]What was that silence for!?"
  },
  {
   "id": "B14_p16",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "ははは、まぁ、[n]ママの美貌の話は、また別の機会に、[n]それより、どうだいこの子は？",
-  "en": ""
+  "en": "Hahaha! Well, let's save the talk[n]about Mama's beauty for another day.[n]So, how about this girl?"
  },
  {
   "id": "B14_p17",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "ふん！　まぁいいわ・・・[n]そうねぇ・・・、いいわよ、[n]働いてもらおうかしらねぇ。",
-  "en": ""
+  "en": "Hmph! Oh, all right...[n]Let me see... Very well.[n]I'll have you work for me, dear."
  },
  {
   "id": "B14_p18",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "え～[n]ほんとですか～[n]わ～　うれしいです～♪",
-  "en": ""
+  "en": "Ooooh![n]Really and truly?[n]Yaaay, I'm so haaappy♪"
  },
  {
   "id": "B14_p19",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "よかったな。[n]じゃあ、おれはここで。",
-  "en": ""
+  "en": "Good for you.[n]Well, see ya around."
  },
  {
   "id": "B14_p20",
   "box": "event",
   "speaker": "桂小五郎",
   "jp": "ちょ、ちょっと待ちなさいよ。[n]この子が@3rお店で着る服@1r、[n]ついでに持ってきてくれないかしら？",
-  "en": ""
+  "en": "W-Wait just a minute! While you're[n]at it, you'll fetch the girl's[n]@3rwork outfit@1r, won't you?"
  },
  {
   "id": "B14_p21",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "はぁ？[n]なんでおれがそんなことまで？",
-  "en": ""
+  "en": "Huh?[n]Why do I gotta do that, too?"
  },
  {
   "id": "B14_p22",
   "box": "event",
   "speaker": "西郷隆盛",
   "jp": "おねがいしますぅ～♪",
-  "en": ""
+  "en": "Pretty pleeease♪"
  },
  {
   "id": "B14_p23",
   "box": "event",
   "speaker": "坂本龍馬",
   "jp": "はぁ・・・　しょうがねぇなぁ・・・[n]よし、行くぞ。",
-  "en": ""
+  "en": "(Sigh)... Well, what can you do...[n]All right, let's go."
  }
 ]

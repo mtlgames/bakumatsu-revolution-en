@@ -4,34 +4,34 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "@3r金庫@1rにはお金を預けたり[n]取り出したりすることができるんだ。",
-  "en": ""
+  "en": "You can put money in the @3rVault@1r[n]and take it out again!"
  },
  {
   "id": "T16_p01",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "お金がいっぱいあると[n]お菓子がいっぱい買えるよね！",
-  "en": ""
+  "en": "If you've got lots of money,[n]you can buy lots of sweets, right!?"
  },
  {
   "id": "T16_p02",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "いいなぁ、お菓子いいなぁ。",
-  "en": ""
+  "en": "Sweets... I want some sweets..."
  },
  {
   "id": "T16_p03",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "金庫に預けておいたお金は[n]ダンジョンで力尽きても[n]無くならないよ！",
-  "en": ""
+  "en": "Money you've left in the Vault[n]won't disappear even if you[n]collapse in a dungeon!"
  },
  {
   "id": "T16_p04",
   "box": "event",
   "speaker": "沖田総司",
   "jp": "いざって時のために[n]お金は預けておいた方がいいかもね！",
-  "en": ""
+  "en": "You never know what might happen,[n]so it's a good idea to deposit[n]your money!"
  }
 ]

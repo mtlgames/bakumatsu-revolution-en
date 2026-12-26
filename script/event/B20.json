@@ -4,41 +4,41 @@
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "ん？[n]お前さん・・・[n]しばらく会わねえうちに、変わったな。",
-  "en": ""
+  "en": "Hm?[n]Well, friend... You've changed since[n]I saw you last."
  },
  {
   "id": "B20_p01",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "そうかい、そうかい、[n]いろんな人に会ったんだな。",
-  "en": ""
+  "en": "I see, I see.[n]Met all sorts of people, have you?"
  },
  {
   "id": "B20_p02",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "でもな、この町には、[n]お前さんがあったことのねえ奴が、[n]まだまだいるはずだ。",
-  "en": ""
+  "en": "But you know, there must be plenty[n]more folks in this town that you[n]haven't met yet."
  },
  {
   "id": "B20_p03",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "これからも、[n]みんなの力になってやってくれよ！",
-  "en": ""
+  "en": "Keep on lending folks a hand,[n]just like you've been doing!"
  },
  {
   "id": "B20_p04",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "それと、この依頼をこなすには、[n]相当の力量がねぇと厳しいはずだぜ。[n]気を付けるんだぞ！",
-  "en": ""
+  "en": "One more thing: this quest will be[n]rough unless you've got some real[n]skill. Watch yourself out there!"
  },
  {
   "id": "B20_p05",
   "box": "event",
   "speaker": "瓦版屋",
   "jp": "おっと、さぁさぁ、早くいってきな。",
-  "en": ""
+  "en": "Oops, look at me, chatting away.[n]Go on, off you go!"
  }
 ]
