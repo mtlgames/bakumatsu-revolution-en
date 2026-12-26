@@ -32,7 +32,7 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "タイトル画面で@3rつづきから@1rを選ぶと[n]@3r冒険記録@1rを記録したところから[n]再開できるんだ。",
-  "en": "Pick @3rContinue@1r on the title screen,[n]and you start again from where you[n]wrote your @3rAdventure Log@1r."
+  "en": "Pick @3rContinue@1r on the title screen[n]to pick up where you last saved[n]in your @3rAdventure Log@1r!"
  },
  {
   "id": "T07_p05",
@@ -53,6 +53,6 @@
   "box": "event",
   "speaker": "沖田総司",
   "jp": "怖いよね！　怖いよね！[n]だからダンジョンに入る時は[n]十分に注意してほしいんだ。",
-  "en": "Scary, isn't it!? So scary![n]So please be super careful[n]when you go into a dungeon."
+  "en": "Scary, huh!? Scary, huh!?[n]So please be super careful[n]when you go into a dungeon."
  }
 ]

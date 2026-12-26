@@ -690,7 +690,7 @@
   "refs": 1,
   "dup": "を捨てますか？",
   "jp": "を捨てますか？",
-  "en": "Do you want to throw this away?"
+  "en": "Do you want to discard this?"
  },
  {
   "id": "eb_151f9c",
@@ -2652,7 +2652,7 @@
   "refs": 1,
   "dup": "募集結果",
   "jp": "募集結果",
-  "en": "Party members"
+  "en": "Party Members"
  },
  {
   "id": "eb_1598a8",
@@ -3525,7 +3525,7 @@
   "refs": 1,
   "dup": "混乱のワナにかかった！",
   "jp": "混乱のワナにかかった！",
-  "en": "You set off a Confusion trap!"
+  "en": "You stepped on a Confusion trap!"
  },
  {
   "id": "eb_15a3ec",
@@ -3543,7 +3543,7 @@
   "refs": 1,
   "dup": "技封じのワナにかかった！",
   "jp": "技封じのワナにかかった！",
-  "en": "You set off a Skill Seal trap!"
+  "en": "You stepped on a Skill Seal trap!"
  },
  {
   "id": "eb_15a420",
@@ -3561,7 +3561,7 @@
   "refs": 1,
   "dup": "眠りのワナにかかった！",
   "jp": "眠りのワナにかかった！",
-  "en": "You set off a Sleep trap!"
+  "en": "You stepped on a Sleep trap!"
  },
  {
   "id": "eb_15a450",
@@ -3579,7 +3579,7 @@
   "refs": 1,
   "dup": "装備外しのワナにかかった！",
   "jp": "装備外しのワナにかかった！",
-  "en": "You set off a trap that strips gear!"
+  "en": "You stepped on a trap that strips gear!"
  },
  {
   "id": "eb_15a484",
@@ -3597,7 +3597,7 @@
   "refs": 1,
   "dup": "トゲトゲのワナにかかった！",
   "jp": "トゲトゲのワナにかかった！",
-  "en": "You set off a spike trap!"
+  "en": "You stepped on a spike trap!"
  },
  {
   "id": "eb_15a4b8",
@@ -3615,7 +3615,7 @@
   "refs": 1,
   "dup": "毒のワナにかかった！",
   "jp": "毒のワナにかかった！",
-  "en": "You set off a Poison trap!"
+  "en": "You stepped on a Poison trap!"
  },
  {
   "id": "eb_15a4e8",
@@ -3633,7 +3633,7 @@
   "refs": 1,
   "dup": "転送のワナにかかった！",
   "jp": "転送のワナにかかった！",
-  "en": "You set off a warp trap!"
+  "en": "You stepped on a warp trap!"
  },
  {
   "id": "eb_15a514",
@@ -3730,7 +3730,7 @@
   "refs": 1,
   "dup": "しかし、攻撃はかわされた",
   "jp": "しかし、攻撃はかわされた",
-  "en": "But the attack was dodged"
+  "en": "But the target dodges!"
  },
  {
   "id": "eb_15a5bc",

@@ -189,7 +189,7 @@
   "id": "td_031",
   "box": "textdata",
   "jp": "現在までの冒険の記録を行いますか？",
-  "en": "Record your adventure up to now?"
+  "en": "Save your progress so far?"
  },
  {
   "id": "td_032",
@@ -615,7 +615,7 @@
   "id": "td_102",
   "box": "textdata",
   "jp": "錫杖を使って戦う、[n]技を主として敵と戦う職業",
-  "en": "Fights with a priest's staff. This job[n]relies on skills to beat enemies."
+  "en": "Fights with a monk's staff. This job[n]relies on skills to beat enemies."
  },
  {
   "id": "td_103",

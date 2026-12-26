@@ -1012,7 +1012,7 @@
   "box": "item_name",
   "size": 16,
   "jp": "大頑杖・呪",
-  "en": "Sturdy Wish"
+  "en": "Wish Granted"
  },
  {
   "id": "item_072_desc",
@@ -1621,7 +1621,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "むかじゅう[n]霞銃の威力をさらに[n]強化した長銃",
-  "en": "An even stronger[n]100% Juice"
+  "en": "A rifle stronger than[n]100% Juice"
  },
  {
   "id": "item_116_name",
@@ -1957,7 +1957,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "つきたてのおもち[n]月盾をさらに強化した[n]盾",
-  "en": "The Moon Shield, made[n]even stronger"
+  "en": "The Moon Shield,[n]pounded even stronger"
  },
  {
   "id": "item_140_name",
@@ -3497,7 +3497,7 @@
   "box": "item_desc",
   "size": 128,
   "jp": "かつらままのしゃしん[n]桂ママの昔の写真[n]どんな写真かはヒミツ",
-  "en": "Mama Katsura's photo[n]from long ago[n]What kind? It's a secret"
+  "en": "An old photo of[n]Mama Katsura[n]What kind? It's a secret"
  },
  {
   "id": "item_250_name",
@@ -4806,14 +4806,14 @@
   "box": "item_name",
   "size": 16,
   "jp": "大頑杖・呪巻物",
-  "en": "Sturdy Wish Scroll"
+  "en": "Wish Granted Scroll"
  },
  {
   "id": "item_343_desc",
   "box": "item_desc",
   "size": 128,
   "jp": "まきもの[n]大頑杖・呪の[n]作り方が書いてある",
-  "en": "Tells you how to make:[n]Sturdy Wish"
+  "en": "Tells you how to make:[n]Wish Granted"
  },
  {
   "id": "item_344_name",

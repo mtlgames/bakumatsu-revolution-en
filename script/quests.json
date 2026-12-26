@@ -501,7 +501,7 @@
   "box": "quest_goal",
   "size": 32,
   "jp": "合格お守り、入手",
-  "en": "Get Lucky Exam Charm"
+  "en": "Get Success Charm"
  },
  {
   "id": "quest_018_title",
@@ -627,7 +627,7 @@
   "box": "quest_desc",
   "size": 128,
   "jp": "行けるとこまでどこまでも！[n]止まらず進め、行けるだけ。[n]どこまで行けるか確認だ。",
-  "en": "Go as far as you can, and beyond![n]Don't stop, press on, all you can.[n]Let's see how far you get."
+  "en": "Go as far as you can, and beyond![n]Keep going! Don't stop now![n]Let's see how far you get."
  },
  {
   "id": "quest_022_place",
@@ -732,7 +732,7 @@
   "box": "quest_title",
   "size": 32,
   "jp": "魑魅魍魎の長",
-  "en": "Lord of All Evil Spirits"
+  "en": "Ruler of All Evil Spirits"
  },
  {
   "id": "quest_026_desc",

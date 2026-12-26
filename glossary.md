@@ -98,6 +98,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 鉄くず | Iron Scrap / Iron Scraps | | | |
 | 短剣 | Dagger | | | |
 | 帰還呪符 | Return Talisman | | "Charm" is kept for the stat charms (守り) | |
+| 合格お守り | Success Charm | | Saigo's, for the BKM48 audition: no school exam | Exam Charm |
 | 巻物 | Scroll | | recipe scrolls | |
 | 弩級 | Dreadnought | | short for 超弩級妖怪 | |
 | 超弩級妖怪 | Super-Dreadnought / Super Dreadnought | | 弩級 is literally "Dreadnought class" | |
