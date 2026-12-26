@@ -1,15 +1,18 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Every finding says how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **guess** - and why it seems likely. Promote it to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` unless a note says otherwise. `python -X utf8 tools/recon_check.py`
+re-proves the structural claims against the dump.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `eboot.md` | decrypting and signing EBOOT.BIN, string references, font drawing, free space | verified, buffer limits guessed |
+| `text.md` | encodings, control codes, every data file that holds text, record layouts | verified, control codes partly guessed |
+| `archives.md` | `.enc` archives (LZO1X) | verified (unpack); packing not written yet |
+| `events.md` | `.evt` event scripts | verified (parse), loader limits guessed |
+| `graphics.md` | graphics-text survey: every image with Japanese on it | verified against the decoded images |
