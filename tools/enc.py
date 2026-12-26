@@ -32,6 +32,27 @@ def unpack(blob):
     return files
 
 
+def pack(files, compressed):
+    """An archive from each entry's bytes and its LZO1X flag; data starts on 0x40 boundaries."""
+    table = bytearray(struct.pack("<I", len(files)))
+    body = bytearray()
+    start = -(-(4 + 12 * len(files)) // 64) * 64
+    for data, packed in zip(files, compressed, strict=True):
+        stored = lzo1x.compress(data) if packed else data
+        body.extend(bytes(-len(body) % 64))
+        table += struct.pack("<III", len(stored) | (0x80000000 if packed else 0), len(data), start + len(body))
+        body += stored
+    return bytes(table) + bytes(start - len(table)) + bytes(body)
+
+
+def repack(blob, changes=None):
+    """The archive with entries {index: new bytes} replaced, each entry keeping its LZO1X flag."""
+    files = unpack(blob)
+    for i, data in (changes or {}).items():
+        files[i] = data
+    return pack(files, [e[3] for e in entries(blob)])
+
+
 def main():
     src, dst = Path(sys.argv[2]), Path(sys.argv[3])
     for p in sorted(src.rglob("*.enc")):
