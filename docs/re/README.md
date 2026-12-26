@@ -16,3 +16,4 @@ re-proves the structural claims against the dump.
 | `archives.md` | `.enc` archives (LZO1X) | verified (unpack); packing not written yet |
 | `events.md` | `.evt` event scripts | verified (parse), loader limits guessed |
 | `graphics.md` | graphics-text survey: every image with Japanese on it | verified against the decoded images |
+| `debug.md` | the debug tool: warp addresses, game facts the scene routes depend on | verified by `tools/debug/scenes.py regen` |

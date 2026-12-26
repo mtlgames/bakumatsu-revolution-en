@@ -6,6 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/bakumatsu_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, in parallel; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/bakumatsu_en.iso --out work/qa/smoke --frames 900 --smoke`
+- Scenes:   `python -X utf8 tools/debug/scenes.py regen [name..]` (debug tool, ~10 min for all; env `ROM_UNDER_TEST`
+  for a build). Reach any screen with it, never ask for saves. Strings: `tools/debug/viewer.py OUT --id items:0-9`.
 - Release:  `python -X utf8 tools/release.py` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then `python tools/skill.py fetch_emu.py ppsspp-headless` (also `ppsspp`, `xdelta3`).

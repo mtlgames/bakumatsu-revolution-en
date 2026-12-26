@@ -2,17 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool next (phase 1, recon, done 2026-12-27; notes in `docs/re/`). Last build: unmodified copy.
-- **Done:** repo wired (phase 0). Recon: every text source, its encoding and record layout; `.enc` archives unpack
-  (`tools/enc.py`); event scripts parse (`tools/evt.py`); EBOOT references (`tools/eboot_refs.py`); graphics survey.
-- **Next:** phase 2, the debug tool (warp to any scene, menu or ending from a cold boot). Leads:
-  - `text/debug.bin` is a debug menu's strings (中継点, エンカウント率, warp-like entries): find the code that uses
-    it in the EBOOT; if it can be switched on, that is the tool.
-  - A patched EBOOT re-signed with pyeboot boots (`docs/re/eboot.md`), so hooks are possible. No Lua on PSP: probes
-    use the skill's `psp.py`.
-  - From a cold boot: circle past the notices, Start on the title, はじめから opens hero creation (about frame 2000).
-    Name entry is the firmware keyboard.
-- **For phase 5:** ASCII renders but each character takes a full-width cell; a half-width/VWF hook is needed.
+- **Phase:** 3. Identity build next (phase 2, debug tool, done 2026-12-27). Last build: unmodified copy.
+- **Done:** repo wired (phase 0). Recon (phase 1, `docs/re/`): text sources, formats, `.enc` unpack (`tools/enc.py`),
+  event scripts (`tools/evt.py`), EBOOT references (`tools/eboot_refs.py`), graphics survey.
+  Debug tool (phase 2, `docs/re/debug.md`): `tools/debug/scenes.py regen` reaches 122 scenes from cold boot (menus,
+  shops, dungeons, results, all 46 events) with states in `work/states/` and shots in `work/qa/shots/`;
+  `tools/debug/viewer.py` shows any string in the dialogue box.
+- **Next:** phase 3, unpack and repack the disc and `.enc` archives byte-identically (LZO1X packing is not written).
+- **Debug tool limits:** RAM writes and breakpoints instead of a save editor (PSP saves are encrypted), so there
+  is no `--sav-cases`; phase 8 stress cases are more hooks or routes. Not reachable: a second player's screens,
+  DL quests, synthesis with materials in hand. The viewer uses the dialogue box only; real boxes come from scenes.
+  After text changes the route timings and `tools/debug/flags.json` may need a look (`regen --record`, then check
+  the shots).
+- **For phase 5:** ASCII renders but each character takes a full-width cell; a half-width/VWF hook is needed. The
+  opening dialogue box holds 3 lines; a long ASCII line runs past its right edge.
 - **Not tested:** keyboard input in the windowed `tools/ppsspp/` (would need the owner's desktop); headless input works.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

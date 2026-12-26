@@ -1,0 +1,302 @@
+{
+ "coop": [
+  14,
+  27
+ ],
+ "coop_normal": [
+  18,
+  21
+ ],
+ "create": [
+  85,
+  14
+ ],
+ "create_confirm": [
+  102,
+  8
+ ],
+ "dojo": [
+  59,
+  17
+ ],
+ "dojo_01": [
+  83,
+  10
+ ],
+ "dojo_02": [
+  78,
+  24
+ ],
+ "dojo_03": [
+  71,
+  8
+ ],
+ "dojo_04": [
+  71,
+  22
+ ],
+ "dojo_05": [
+  75,
+  6
+ ],
+ "dojo_06": [
+  74,
+  20
+ ],
+ "dojo_07": [
+  74,
+  4
+ ],
+ "dojo_08": [
+  70,
+  18
+ ],
+ "dojo_09": [
+  75,
+  2
+ ],
+ "dojo_10": [
+  72,
+  16
+ ],
+ "dojo_11": [
+  106,
+  4
+ ],
+ "dojo_12": [
+  100,
+  18
+ ],
+ "dojo_13": [
+  97,
+  2
+ ],
+ "dojo_14": [
+  102,
+  16
+ ],
+ "dojo_15": [
+  105,
+  30
+ ],
+ "dojo_16": [
+  103,
+  14
+ ],
+ "dojo_17": [
+  105,
+  28
+ ],
+ "dojo_18": [
+  95,
+  12
+ ],
+ "dorm": [
+  14,
+  5
+ ],
+ "dungeon_menu": [
+  160,
+  7
+ ],
+ "dungeon_oboro": [
+  130,
+  30
+ ],
+ "dungeon_okufukaki": [
+  130,
+  29
+ ],
+ "dungeon_oumagatouge": [
+  130,
+  2
+ ],
+ "equip_choice": [
+  86,
+  16
+ ],
+ "exchange": [
+  150,
+  14
+ ],
+ "floor_card_oboro": [
+  130,
+  30
+ ],
+ "floor_card_okufukaki": [
+  130,
+  29
+ ],
+ "floor_card_oumagatouge": [
+  130,
+  2
+ ],
+ "game_over": [
+  142,
+  15
+ ],
+ "go_home": [
+  145,
+  29
+ ],
+ "job": [
+  58,
+  11
+ ],
+ "job_confirm": [
+  78,
+  19
+ ],
+ "kawara": [
+  7,
+  19
+ ],
+ "kawara_personal": [
+  11,
+  13
+ ],
+ "load": [
+  29,
+  6
+ ],
+ "menu": [
+  63,
+  5
+ ],
+ "menu_item_use": [
+  78,
+  29
+ ],
+ "menu_items": [
+  74,
+  5
+ ],
+ "name_keyboard": [
+  85,
+  2
+ ],
+ "notice": [
+  0,
+  0
+ ],
+ "profile": [
+  18,
+  27
+ ],
+ "profile_view": [
+  38,
+  21
+ ],
+ "quest_clear": [
+  145,
+  28
+ ],
+ "quest_confirm": [
+  87,
+  31
+ ],
+ "quest_list": [
+  81,
+  7
+ ],
+ "record": [
+  79,
+  25
+ ],
+ "shop": [
+  8,
+  3
+ ],
+ "shop_confirm": [
+  65,
+  5
+ ],
+ "shop_items": [
+  58,
+  11
+ ],
+ "shop_sell": [
+  41,
+  3
+ ],
+ "shop_sell_confirm": [
+  48,
+  27
+ ],
+ "shop_weapons": [
+  57,
+  27
+ ],
+ "skills": [
+  97,
+  12
+ ],
+ "stairs": [
+  143,
+  14
+ ],
+ "status": [
+  90,
+  11
+ ],
+ "status_equipped": [
+  107,
+  10
+ ],
+ "store": [
+  24,
+  29
+ ],
+ "store_deposit": [
+  24,
+  23
+ ],
+ "store_deposit_done": [
+  62,
+  21
+ ],
+ "store_deposit_items": [
+  58,
+  27
+ ],
+ "store_parcel": [
+  24,
+  21
+ ],
+ "store_withdraw": [
+  24,
+  7
+ ],
+ "store_withdraw_items": [
+  64,
+  4
+ ],
+ "synth": [
+  70,
+  27
+ ],
+ "synth_howto": [
+  71,
+  19
+ ],
+ "synth_howto_weapons": [
+  87,
+  13
+ ],
+ "title_menu": [
+  69,
+  0
+ ],
+ "title_start": [
+  69,
+  0
+ ],
+ "town": [
+  45,
+  11
+ ],
+ "vault": [
+  21,
+  13
+ ]
+}
