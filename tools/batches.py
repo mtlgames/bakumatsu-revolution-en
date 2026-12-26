@@ -38,7 +38,7 @@ SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
 MAX_ENTRIES = 150
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
-JAPANESE = re.compile(r"[぀-ヿ一-鿿！-～]")  # fullwidth forms too: ？？？ and ％ hold no kana
+JAPANESE = re.compile(r"[぀-ヿ一-鿿々！-～｡-ﾟ]")  # fullwidth forms too (？？？ and ％ hold no kana), and half-width kana
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----

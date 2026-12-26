@@ -2,6 +2,7 @@
 and every string reads back from the built files as its translation, with no other Japanese left in them.
 
 What may change and what has to be there is worked out from the dump and script/, never from the built files."""
+import re
 import struct
 import sys
 from pathlib import Path
@@ -45,11 +46,11 @@ def built(tmp_path_factory):
     the English)."""
     files, elf = extract.originals()
     english = build.english()
-    writes = []
-    out = build.collect(lambda e: english.get(e["id"], e["jp"]), writes)
+    writes, appended = [], []
+    out = build.collect(lambda e: english.get(e["id"], e["jp"]), writes, appended)
     iso = tmp_path_factory.mktemp("romdiff") / "en.iso"
     iso9660.patch(str(build.ISO), str(iso), out)
-    return files, elf, gametext.run(files, elf), out, iso, writes, english
+    return files, elf, gametext.run(files, elf), out, iso, writes, english, appended
 
 
 def listing(path):
@@ -72,7 +73,7 @@ def test_files(built):
 
 def test_disc(built):
     """Outside the changed files' places, their directory records and the volume size, the image is the dump."""
-    *_, out, iso, _, _ = built
+    _, _, _, out, iso, *_ = built
     old, new = listing(build.ISO), listing(iso)
     allowed = [range(16 * SECTOR + 80, 16 * SECTOR + 88)]
     for name in out:
@@ -236,7 +237,126 @@ def test_stray_writes_are_seen(built, programs, at, word):
     assert romdiff.check(elf[:cut], bytes(bad), [], built[5])[0]
 
 
+# ---- the relocation table the loader reads ----
+def sections(data):
+    shoff = struct.unpack_from("<I", data, 0x20)[0]
+    return [struct.unpack_from("<10I", data, shoff + 40 * i) for i in range(struct.unpack_from("<H", data, 0x30)[0])]
+
+
+def intended_relocations(elf, new):
+    """(problems, [(site, kind)] the build has to add): one for every hook, and in our code (walked from each patched
+    call or hook, in the built file) one for every jump and both halves of every address."""
+    _, base, size, _ = eboot_refs.segments(elf)[0]
+    start = base + size  # the new space
+    segs = eboot_refs.segments(new)[:1]
+    word = lambda vaddr: struct.unpack_from("<I", new, eboot_refs.to_off(segs, vaddr))[0]
+    rect_xy, rect_pos, advance_xy, advance_pos, measure = vwf.HOOKS
+    entries = [(site, 3, {vwf.CONVERT}) for site in vwf.CONVERT_CALLS]
+    entries += [(site, 3, {vwf.NEW_GLYPH}) for site in vwf.NEW_GLYPH_CALLS]
+    entries += [(site, 3, set()) for site in (*vwf.LENGTH_INSIDE, vwf.MENU_TEXT[1])]
+    entries.append((gfx.FLOOR_DRAW_CALL, 3, {gfx.FLOOR_DRAW}))
+    entries += [(site, 2, {site + 8}) for site in (rect_xy, rect_pos, advance_xy, advance_pos)]
+    entries += [(measure, 2, {0x29E0C, measure + 8}), (vwf.LENGTH, 2, {vwf.WIDTH})]
+    bad, want, seen = [], [], set()
+    for site, opcode, exits in entries:
+        first = word(site)
+        dest = (first & 0x3FFFFFF) << 2
+        if first >> 26 != opcode or dest < start:
+            bad.append(f"{site:#x}: {first:#010x} does not lead into the new space")
+            continue
+        if opcode == 2:  # a hook: a jump of ours where there was none, so a record of ours
+            want.append((site, eboot.R_26))
+        out, todo = set(), [(dest, True)]  # (address, whether the next instruction follows)
+        while todo:
+            pc, on = todo.pop()
+            if (pc, on) in seen:
+                continue
+            seen.add((pc, on))
+            w = word(pc)
+            op, rs, rt = w >> 26, w >> 21 & 31, w >> 16 & 31
+            if op in (2, 3):
+                to = (w & 0x3FFFFFF) << 2
+                want.append((pc, eboot.R_26))
+                todo.append((pc + 4, False))
+                if to >= start:
+                    todo.append((to, True))
+                else:
+                    out.add(to)
+                if op == 3:
+                    todo.append((pc + 8, True))
+            elif op == 0 and w & 0x3F == 8:  # jr
+                todo.append((pc + 4, False))
+            elif op in (4, 5, 6, 7, 20, 21, 22, 23) or op == 1 or op == 0x11 and rs == 8:
+                todo += [(pc + 4, False), (pc + 4 + (((w & 0xFFFF) ^ 0x8000) - 0x8000) * 4, True)]
+                if not (op == 4 and rs == rt == 0):
+                    todo.append((pc + 8, True))
+            else:
+                if op == 0x0F:  # lui: the upper half of an address
+                    low = word(pc + 4)
+                    address = ((w & 0xFFFF) << 16) + (low & 0xFFFF) - ((low & 0x8000) << 1)
+                    if low >> 16 != 0x2400 | rt << 5 | rt or not (address >= start or address == vwf.SCALES):
+                        bad.append(f"{pc:#x}: lui without its addiu, or an address that isn't ours: {address:#x}")
+                    want += [(pc, eboot.R_HI16), (pc + 4, eboot.R_LO16)]
+                if on:
+                    todo.append((pc + 4, True))
+        if out - exits:
+            bad.append(f"{site:#x}: our code leaves for {[hex(x) for x in out - exits]}")
+    return bad, sorted(set(want))  # code two entries share is walked once, a delay slot maybe twice
+
+
+def relocation_problems(elf, new, logged):
+    """What is wrong with the built program's relocations: .rel.text has to sit at the end of the file, hold the
+    original records unchanged and in order, then exactly the intended ones, each in the build's log."""
+    old, now = sections(elf), sections(new)
+    tables = [i for i, s in enumerate(old) if s[1] == eboot_refs.SHT_PSP_REL]
+    first = tables[0]
+    bad = [f"section {i}: relocations changed" for i in tables[1:]
+           if elf[old[i][4]:old[i][4] + old[i][5]] != new[now[i][4]:now[i][4] + now[i][5]]]
+    offset, size = now[first][4], now[first][5]
+    was = elf[old[first][4]:old[first][4] + old[first][5]]
+    if offset != len(elf) + eboot.GROW + 3 & ~3 or any(new[offset + size:]) or len(new) < offset + size or size % 8:
+        return bad + [f".rel.text at {offset:#x}, {size:#x} bytes, in a file of {len(new):#x}"]
+    if new[offset:offset + len(was)] != was:
+        bad.append("the original relocation records changed")
+    added = [struct.unpack_from("<II", new, at) for at in range(offset + len(was), offset + size, 8)]
+    problems, want = intended_relocations(elf, new)
+    bad += problems
+    bad += [f"relocation added twice: {x}" for x in {x for x in added if added.count(x) > 1}]
+    bad += [f"missing relocation {site:#x} kind {kind}" for site, kind in want if (site, kind) not in added]
+    bad += [f"unrelated relocation {site:#x} info {info:#x}" for site, info in added if (site, info) not in want]
+    bad += [f"{site:#x}: HI16 without its LO16 after it" for i, (site, kind) in enumerate(added)
+            if kind == eboot.R_HI16 and added[i + 1:i + 2] != [(site + 4, eboot.R_LO16)]]
+    records = [(offset + len(was) + 8 * i, new[offset + len(was) + 8 * i:][:8]) for i in range(len(added))]
+    if records != [(at, raw) for at, raw, _ in logged]:
+        bad.append("the added records differ from the build's log")
+    return bad
+
+
+def test_relocations(built, programs):
+    elf, new, _ = programs
+    bad = relocation_problems(elf, new, built[7])
+    assert not bad, bad[:20]
+
+
+@pytest.mark.parametrize("record, value", [
+    (-1, (0x1000, eboot.R_26)),  # an added record sent to an unrelated instruction, the count unchanged
+    (-1, None),  # an added record twice
+    (0, (0x1000, eboot.R_26)),  # an original record replaced
+])
+def test_relocation_changes_are_seen(built, programs, record, value):
+    elf, new, _ = programs
+    bad = bytearray(new)
+    first = next(i for i, s in enumerate(sections(elf)) if s[1] == eboot_refs.SHT_PSP_REL)
+    offset = sections(new)[first][4]
+    at = offset + record * 8 if record >= 0 else built[7][record][0]
+    bad[at:at + 8] = struct.pack("<II", *value) if value else bad[built[7][0][0]:built[7][0][0] + 8]
+    assert relocation_problems(elf, bytes(bad), built[7])
+
+
 # ---- reading the build back ----
+def japanese(s):
+    """Any kana (half-width too) or kanji, or full-width form but the two signs the build writes for % and @."""
+    return batches.JAPANESE.search(s.replace("％", "").replace("＠", ""))
 def string(data, at):
     """The NUL-terminated bytes at a file offset; None when there is no such string."""
     end = data.find(b"\0", at) if at is not None and 0 <= at < len(data) else -1
@@ -284,6 +404,8 @@ def read_back(built, out, new):
         """raw: the bytes the build holds. A string that stays Japanese needs its line in keep_jp.txt."""
         if raw != expected(english, id_, jp, codec):
             bad.append(f"{where}: {id_} reads {raw!r}, not {expected(english, id_, jp, codec)!r}")
+        elif id_ not in keep and japanese(raw.decode(codec)):
+            bad.append(f"{where}: {id_} is Japanese and keep_jp.txt gives no reason")
 
     def kept(name, start, end, id_, jp):
         if english.get(id_, gametext.shown(jp)) == gametext.shown(jp) and id_ in keep:
@@ -431,6 +553,100 @@ def test_no_japanese(built, programs):
     _, skip = read_back(built, built[3], programs[1])
     found = leftovers(built[0], built[3], programs[1], skip)
     assert not found, f"{len(found)} hits: {found[:20]}"
+
+
+# half-width kana and lone kanji too: two characters of either in a data file, any one in a string of the program
+NARROW = re.compile(rb"(?:\x82[\x9f-\xf1]|\x83[\x40-\x96]|[\x88-\x9f\xe0][\x40-\x7e\x80-\xfc]|[\xa6-\xdf]){2,}")
+
+
+def narrow_leftovers(built, out):
+    """[(name, offset, text)] in the files that hold text, outside the text fields (read back above)."""
+    files, spans = built[0], built[2].spans
+    found = []
+    for name in spans:
+        if name in (gametext.EBOOT, TEXTDATA):  # the program below; TextData is read back to its last byte
+            continue
+        path, _, k = name.partition("#")
+        blob = out.get(path, files[path])
+        data = bytearray(enc.unpack(blob)[int(k)] if k else blob)
+        if path.endswith(".evt"):  # rebuilt: its records have moved
+            fields = [(off + 8, off + 8 + len(args)) for off, op, args in evt.records(bytes(data)) if op in evt.TEXT_OPS]
+        else:
+            fields = spans[name]
+        for a, b in fields:
+            data[a:b] = bytes(len(data[a:b]))
+        found += [(name, hex(m.start()), m.group().decode("cp932", "replace")) for m in NARROW.finditer(bytes(data))]
+    return found
+
+
+def not_text():
+    """{file offset: reason} of script/not_text.txt: program bytes that read as Japanese and are no text."""
+    lines = (ROOT / "script/not_text.txt").read_text(encoding="utf-8").splitlines()
+    rows = [line.split(None, 1) for line in lines if line.strip() and not line.startswith("#")]
+    return {int(r[0], 16): r[1] if len(r) > 1 else "" for r in rows}
+
+
+def program_japanese(new):
+    """{file offset: string} with any Japanese: the strings the built program's relocations point at, and every other
+    word-aligned one of two or more Japanese characters in its data."""
+    segs = eboot_refs.segments(new)[:1]
+    start, end = gametext.EBOOT_TEXT
+    offsets = {eboot_refs.to_off(segs, v) for v in eboot_refs.refs(new)}
+    offsets = {x for x in offsets if x is not None and x >= start}
+    pos = start
+    for raw in new[start:end].split(b"\0"):
+        if pos % 4 == 0 and len(batches.JAPANESE.findall(raw.decode("cp932", "ignore"))) >= 2:
+            offsets.add(pos)
+        pos += len(raw) + 1
+    found = {}
+    for at in sorted(offsets):
+        if gametext.within(gametext.EBOOT_NOT_TEXT, at):
+            continue
+        try:
+            s = string(new, at).decode("cp932")
+        except UnicodeDecodeError:
+            continue
+        if japanese(s) and all(c.isprintable() or c in "\n　" for c in s):
+            found[at] = s
+    return found
+
+
+def unexplained(elf, new):
+    """[problem]: program strings holding Japanese that neither keep_jp.txt (as eb_ id) nor not_text.txt explains,
+    and lines of not_text.txt that explain nothing."""
+    keep, data, found = batches.kept_japanese(), not_text(), program_japanese(new)
+    bad = [f"not_text.txt: {at:#x}: no reason" for at, why in data.items() if not why]
+    bad += [f"not_text.txt: {at:#x}: nothing there reads as Japanese" for at in data.keys() - found.keys()]
+    bad += [f"EBOOT {at:#x}: {s!r}" for at, s in found.items()
+            if not ((f"eb_{at:06x}" in keep or at in data) and string(new, at) == string(elf, at))]
+    return bad
+
+
+def test_no_narrow_japanese(built, programs):
+    """Half-width kana and kanji alone too, each exception named with its reason."""
+    elf, new, _ = programs
+    found = narrow_leftovers(built, built[3])
+    assert not found, f"{len(found)} hits: {found[:20]}"
+    bad = unexplained(elf, new)
+    assert not bad, f"{len(bad)} problems: {bad[:40]}"
+
+
+@pytest.mark.parametrize("text", ["倉庫", "ﾒﾆｭｰ", "剣"])
+def test_narrow_japanese_is_seen(programs, text):
+    elf, new, _ = programs
+    bad = bytearray(new)
+    raw = text.encode("cp932") + b"\0"
+    bad[0x15255C:0x15255C + len(raw)] = raw  # over "Total", a translated string that stays in its place
+    assert any(text in p for p in unexplained(elf, bytes(bad)))
+
+
+@pytest.mark.parametrize("id_", ["eb_1525bc", "eb_1525c4"])
+def test_missing_reason_is_seen(built, programs, monkeypatch, id_):
+    keep = batches.kept_japanese()
+    del keep[id_]
+    monkeypatch.setattr(batches, "kept_japanese", lambda: keep)
+    assert any(id_[3:] in p for p in unexplained(programs[0], programs[1]))
+    assert batches.check_all(batches.index(), batches.glossary(), True) == 1
 
 
 def test_broken_offset_and_skipped_insert_are_seen(built, programs):

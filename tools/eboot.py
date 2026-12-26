@@ -246,4 +246,7 @@ class Eboot:
         extra = b"".join(struct.pack("<II", site, kind) for site, kind in self.relocs)
         out.extend(bytes(-len(out) % 4))
         struct.pack_into("<II", out, at + 16, len(out), size + len(extra))
+        # the log of the records added: (offset in the new file, bytes, writer)
+        self.appended = [(len(out) + size + 8 * i, extra[8 * i:8 * i + 8], f"relocation {site:#x}")
+                         for i, (site, _) in enumerate(self.relocs)]
         return bytes(out + out[offset:offset + size] + extra)

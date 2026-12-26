@@ -53,9 +53,10 @@ def sign(elf):
     return signed
 
 
-def collect(sub, writes=None):
+def collect(sub, writes=None, appended=None):
     """{ISO path: new bytes} with every string passed through sub(entry). writes: a list that gets every write into
-    the original program bytes, as (offset, original, new, writer)."""
+    the original program bytes, as (offset, original, new, writer). appended: a list that gets every relocation
+    record added to the program, as (offset, bytes, writer)."""
     import eboot
     import extract
     import gametext
@@ -72,6 +73,8 @@ def collect(sub, writes=None):
     out[gametext.EBOOT] = sign(patched.build())
     if writes is not None:
         writes += r.writes + patched.writes + patched.header
+    if appended is not None:
+        appended += patched.appended
     return out
 
 

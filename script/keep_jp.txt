@@ -1,6 +1,6 @@
 # Japanese left in the game on purpose, one "id reason" per string. batches.py lint fails on any other untranslated
-# string and on a line here that has no reason or no Japanese string; tests/test_readback.py finds no other Japanese in
-# the build. Addresses are EBOOT vaddrs. "No tour": no draw log of the 133-scene marker tour holds the string.
+# string and on a line here that has no reason or no Japanese string; tests/test_romdiff.py finds no other Japanese in
+# the build (strings of the program that only read as Japanese: script/not_text.txt). Addresses are EBOOT vaddrs. "No tour": no draw log of the 133-scene marker tour holds the string.
 
 # no relocation points at it: no code can reach it
 eb_14ec8c unreferenced: volume file error message
@@ -37,8 +37,14 @@ eb_15032c network test screen (function 0x1d1dc, not a screen of the game); no t
 eb_150358 network test screen (function 0x1d1dc); no tour
 eb_150374 network test screen (function 0x1d1dc); no tour
 eb_15baf8 developer screen "scrap box, pick a character" (function 0x96000); no tour
-eb_1525cc soft-key label of the phone original (function 0x4f4d8), which the PSP screen has no place for; no tour
-eb_1525d4 soft-key label of the phone original (function 0x4f4d8); no tour
+
+# soft-key labels of the phone original: function 0x4f4d8 hands them to 0xa1984, which stores them at window+0x14 and
+# +0x24; only the window's draw (0xa19c0) reads those, and passes them to the virtual method at vtable+0x3c, which is
+# the empty function 0xa1be8 in all four window classes (vtables 0x220e08, 0x2209d8, 0x220a20, 0x220d08)
+eb_1525bc soft key "menu", drawn by an empty method (0xa1be8); no tour
+eb_1525c4 soft key "map", drawn by an empty method (0xa1be8); no tour
+eb_1525cc soft key "back", drawn by an empty method (0xa1be8); no tour
+eb_1525d4 soft key "alchemy", drawn by an empty method (0xa1be8); no tour
 eb_1526bc dungeon record name (table 0x1982e8): the name on screen is a picture; no tour
 eb_1526d0 dungeon record name (table 0x1982e8); no tour
 eb_1526dc dungeon record name (table 0x1982e8); no tour
