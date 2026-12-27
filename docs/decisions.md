@@ -16,7 +16,8 @@ D1-D9 are the owner's standing answers, given in the harness prompt on 2026-12-2
 | D6 | 2026-12-27 | Specs and plans | need approval, pre-approved | Pre-approved, every checkpoint included |
 | D7 | 2026-12-27 | Existing saves | given, none | None: build the debug tool as usual |
 | D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` (`tools/review.py`; model: see below) |
-| D9 | 2026-12-27 | Publishing | release, stop at the zip | Never run `gh release create` or change the repo's visibility; the run ends at a built and verified release zip |
+| D9 | 2026-12-27 | Publishing | release, stop at the zip | Never run `gh release create` or change the repo's visibility; the run ends at a built and verified release zip. Replaced by D10 |
+| D10 | 2026-12-27 | Publishing v1.0, and the repo's visibility | public with everything, keep private, public without the art | The owner asked to publish v1.0 and make the repo public, with the redrawn pictures in `gfx/` and the screenshots, like the sibling games. Later releases still need the owner's word |
 
 ## Choices made while translating (phase 6, 2026-12-27, pre-approved run; the owner can change any of them)
 

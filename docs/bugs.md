@@ -13,3 +13,7 @@ and a cold boot through hero creation, the town menus and the first dungeon). Ea
 - [x] Boot notice: faint soft patches where the Japanese was painted out - waived: the background is left-right mirrored, so where the centred Japanese covered both sides there is nothing to copy (no other repeat in it: checked by shifting it over itself)
 - [x] Black screen after the last page of an event started from a test state - waived: the original does the same; a forced event has no quest to go to
 - [x] "1/715827883" in the loot exchange - waived: the original does the same
+
+Human QA (the owner, 2026-12-27, first look at the title screen):
+
+- [x] Title menu: "New Game" sits above the middle of the selection bar, the original is centred - fixed: both labels 5 px lower (`gfx_labels.title_menu`)

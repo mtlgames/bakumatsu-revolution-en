@@ -206,8 +206,10 @@ def title_menu(im):
     plain = [(0.8, (250, 247, 240, 90), (0, 0)), (0, (255, 255, 255, 255), (0, 0))]
     label(im, (256, 178, 240, 30), "Press the START Button", picked, size=19)
     for y, text in ((208, "New Game"), (240, "Continue")):
-        label(im, (304, y, 96, 32), text, plain, size=19, squeeze=0.95, line=LINE)
-        label(im, (400, y, 96, 32), text, picked, size=19, squeeze=0.95, line=LINE)
+        # centred on row 17.5 of the cell, like the original, so the text sits in the middle of the selection bar;
+        # no line=LINE: neither label has a descender, and room for one would lift both
+        for x, layers in ((304, plain), (400, picked)):
+            label(im, (x, y + 4, 96, 28), text, layers, size=19, squeeze=0.95, clear=(x, y, 96, 32))
     return im
 
 
