@@ -17,7 +17,7 @@ PY = [sys.executable, "-X", "utf8"]
 GAME = "Bakumatsu_Revolution_EN"
 ORIGINAL = "rom/Bakumatsu Revolution.iso"   # the clean dump; rom.sha1 pins it
 BUILT = "build/bakumatsu_en.iso"            # the playable patched image; stays in build/ for the user
-ZIP_README = "docs/release-readme.md"       # {VERSION}, {BASE}, {PATCHED} become the version and the original's and
+ZIP_README = "docs/release/README.md"       # {VERSION}, {BASE}, {PATCHED} become the version and the original's and
                                             # the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
