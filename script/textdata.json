@@ -609,19 +609,19 @@
   "id": "td_101",
   "box": "textdata",
   "jp": "刀を使って戦う、[n]近接攻撃が得意な職業",
-  "en": "Fights with a sword. This job[n]is good at close combat."
+  "en": "Fights with a sword. This job [n]is good at close combat."
  },
  {
   "id": "td_102",
   "box": "textdata",
   "jp": "錫杖を使って戦う、[n]技を主として敵と戦う職業",
-  "en": "Fights with a monk's staff. This job[n]relies on skills to beat enemies."
+  "en": "Fights with a monk's staff. This job [n]relies on skills to beat enemies."
  },
  {
   "id": "td_103",
   "box": "textdata",
   "jp": "銃を使って戦う、[n]弾による遠距離攻撃ができる職業",
-  "en": "Fights with a gun. This job can[n]attack from a distance with bullets."
+  "en": "Fights with a gun. This job can [n]attack from a distance with bullets."
  },
  {
   "id": "td_104",

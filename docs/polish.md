@@ -25,3 +25,6 @@ Minor findings of the reviews that were not simply applied. Tick each: fixed, or
 - [x] td_026, td_030 - "Save and suspend your game?" - waived: 休みますか is "take a break"
 - [x] B6_p17, B14_p13, B19_p10, B20_p00 - other wordings for Kondo, Mama, the Newsman - waived: taste; earlier rounds passed them
 - [x] item_144_desc, item_190_name, skill_062_name, eb_15a514, eb_15a450, td_101, td_102, td_103 - other wordings from the last phase 8 story round - waived: taste; earlier rounds passed them
+- [x] B21_p02 - back to "Review, preview, self-study, conversion..." - waived: a playtester read "conversion" as a file conversion and missed the joke
+- [x] eb_159b6c, td_122 - "You can carry 99 of each" - waived: the Japanese says only 99 can be held, and the message shows when one item is at 99
+- [x] td_064 - "Waiting for co-op players to join." - waived: taste

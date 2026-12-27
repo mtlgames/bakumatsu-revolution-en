@@ -32,3 +32,5 @@ One line each: the skill file it belongs in, then the fact.
 - `references/emulator-qa.md` §Debug tool: showing a popup's text in another popup does not test its own window; three pieces joined in the real one ran over the border. Open each real popup (sell the needed items through the shop's stock in memory).
 - `references/emulator-qa.md` §Debug tool: a scratch script named like a standard module (typing.py) breaks every script run from its folder.
 - `references/emulator-qa.md` §Hooks: a wait of 1000 frames can outlast psp.py's 30 s socket limit on a busy machine and looks like a hang; run long waits in steps.
+- `references/emulator-qa.md` §Debug tool (PSP): a box whose text depends on the cursor (the Create Hero job hint) was only shot by a forced job in another box, so every gate passed "This jobis"; tour each cursor position of a hint bar.
+- `references/emulator-qa.md` §Agent playtest (PSP): savestates need their memory stick (`play.py --sav .../SAVEDATA/<id>`), and an event forced from new game ends on a black screen, in the original too.

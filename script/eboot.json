@@ -2202,7 +2202,7 @@
   "refs": 1,
   "dup": "%d万石",
   "jp": "%d万石",
-  "en": "%d×10,000 koku"
+  "en": "%d (×10,000 koku)"
  },
  {
   "id": "eb_1594e0",
@@ -3192,7 +3192,7 @@
   "refs": 1,
   "dup": "遊戯時間: %s[n]名前: %s[n]町の大きさ: %5d万石[n]クエスト進行度: %4d／%4d(%3d％)",
   "jp": "遊戯時間: %s[n]名前: %s[n]町の大きさ: %5d万石[n]クエスト進行度: %4d／%4d(%3d％)",
-  "en": "Playtime: %s[n]Name: %s[n]Town size: %5d×10,000 koku[n]Quest progress: %4d/%4d (%3d%)"
+  "en": "Playtime: %s[n]Name: %s[n]Town size: %5d (×10,000 koku)[n]Quest progress: %4d/%4d (%3d%)"
  },
  {
   "id": "eb_159ee8",

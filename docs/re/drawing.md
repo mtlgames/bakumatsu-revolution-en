@@ -24,7 +24,9 @@ Flags: bits 8-11 pick the size (scales at `0x197410`: 0.88, 0.80, 0.62, 1.0, 0.7
 ## Changes
 - **Proportional font.** Noto Sans, rendered per size, replaces the glyph of any ASCII character in a text with a letter
   in it; texts with only digits keep the game's wide digits, so the number columns still line up. `‘ ’ “ ” … ― ×`
-  change too when a letter is beside them.
+  change too when a letter is beside them. A full-width Latin letter counts as the plain one: the PSP keyboard only
+  types those, so a hero's name would read "M i n a" (the conversion swaps the code, `LENGTH_STUB` counts it).
+- **The Create Hero job hint ignores `[n]`** and draws both lines as one: `td_101`-`td_103` keep a space before it.
 - **Length in cells.** About 80 layouts put the next text at length() x cell width. length() now answers with the drawn
   width in cells of 12 px, except inside the string class (`LENGTH_INSIDE`), which indexes characters with it.
 - **Texts longer than their field** (items, skills, quests...): byte `1F` and three letters (`A` + 5 bits each) stand

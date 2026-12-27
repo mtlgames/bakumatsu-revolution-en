@@ -19,6 +19,9 @@ except your one verdict file: no edits to the repo, no git, no subagents.
   at sheet scale. To measure one: `python -X utf8 $SKILL/scripts/inkbox.py SHOT.png x,y,w,h`.
 
 ## Judge
+Not an issue: in `stress_*` sheets the test writes the hero's name as six solid squares `■■■■■■` (the widest a name
+can be), so squares where the player's name goes are expected; judge only whether they fit their field.
+
 An `issue` is any of:
 - Japanese still visible;
 - text overflowing a box, clipped by a frame, or running off screen;

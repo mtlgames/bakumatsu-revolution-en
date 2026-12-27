@@ -144,6 +144,16 @@ scan:
     lhu $t1, 0($t0)
     beqz $t1, scanned
     addiu $t0, $t0, 2
+    ori $t5, $zero, 0xff21      # a full-width Latin letter (a typed name): draw the plain one
+    subu $t2, $t1, $t5
+    addiu $t6, $zero, -33       # either case
+    and $t2, $t2, $t6
+    sltiu $t2, $t2, 26
+    beqz $t2, narrow
+    ori $t5, $zero, 0xfee0
+    subu $t1, $t1, $t5
+    sh $t1, -2($t0)
+narrow:
     ori $t2, $t1, 0x20
     addiu $t2, $t2, -0x61
     sltiu $t2, $t2, 26
@@ -319,6 +329,18 @@ scan:
     beqz $t1, done              # no letter: the game's own count
     addiu $t0, $t0, 1
     beq $t1, $t3, colour
+    ori $t2, $zero, 0x82
+    bne $t1, $t2, other
+    nop
+    lbu $t2, 0($t0)             # 82 60-79, 82 81-9A: a full-width letter is drawn as a letter
+    addiu $t4, $t2, -0x60
+    sltiu $t4, $t4, 26
+    bnez $t4, letter
+    addiu $t4, $t2, -0x81
+    sltiu $t4, $t4, 26
+    bnez $t4, letter
+    nop
+other:
     addiu $t2, $t1, -0x81
     sltiu $t2, $t2, 0x1f
     bnez $t2, scan              # 0x81-0x9F and 0xE0 up lead a double-byte character
@@ -333,6 +355,7 @@ scan:
     sltiu $t2, $t2, 26
     beqz $t2, scan
     nop
+letter:
     addiu $sp, $sp, -0x10
     sw $ra, 0($sp)
     ori $a0, $zero, 1

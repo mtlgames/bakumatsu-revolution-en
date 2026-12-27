@@ -470,7 +470,8 @@ def cutouts(name):
 
 
 def stress(name):
-    """A menu scene with the widest hero: six full-width W, 999,999 ryo, every number at its most digits."""
+    """A menu scene with the widest hero: six full cells (■, as a kana name; full-width letters are narrower, vwf.py),
+    999,999 ryo, every number at its most digits."""
     def job(b, out):
         scene = next(s for s in scenes.scenes() if s.name == name)
         start, rest = visit.start_of(scene)
@@ -478,7 +479,7 @@ def stress(name):
         try:
             g.wait(10)
             ram = g.ws.mem(RAM[0], RAM[1] - RAM[0])
-            old, new = ("あああ".encode("cp932") + b"\0", "ＷＷＷＷＷＷ".encode("cp932") + b"\0")
+            old, new = ("あああ".encode("cp932") + b"\0", "■■■■■■".encode("cp932") + b"\0")
             records = 0
             for m in re.finditer(re.escape(old), ram):
                 at = m.start()
