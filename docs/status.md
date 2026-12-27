@@ -2,9 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done (2026-12-27): every phase passes. v1.0 is `release/Bakumatsu_Revolution_EN_v1.0.zip`
-  (xdelta + README, local, gitignored), built and verified by `tools/release.py --version 1.0 --force`. Not published
-  (D9). Build: `build/bakumatsu_en.iso`, SHA-1 `da6a3dc21a4d5541781cb5c458d1cb3b3973b1ba`.
+- **Phase:** 9. Every phase passes. v1.0 was published on 2026-12-27 in the public repo (D10):
+  https://github.com/mtlgames/bakumatsu-revolution-en/releases/tag/v1.0. The zip is also in `release/` (gitignored),
+  built by `tools/release.py --version 1.0 --force`. Patched ISO SHA-1 `d599d3f3995d235be9c0f02d46206fbd345624d4`.
 - **Release playtest:** agents played all 46 events and a cold boot to the first dungeon (`docs/bugs.md`, all fixed or
   ruled; sessions in `work/playtest/`, states from `tools/debug/states.py`). Fixed: the Create Hero job hint glued its
   lines, typed names drew full-width, "0×10,000 koku", the B21 study pun.
@@ -25,8 +25,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   beside their Japanese twins (`work/qa/manifest.tsv`, `verdicts`). Fixed on the way: menu popups, the hero's values and
   the shop questions sat up to 14 px left (`vwf.CENTRED`), the vault's questions and the element question ran over their
   windows, lone words on last lines.
-- **How the last tour was made:** the full tour and forced run are on the release build; the 394 sheets all passed.
-- **Next:** nothing to build. Publishing is the owner's step (D9). Player reports come in as GitHub issues.
+- **How the last tour was made:** the full tour and forced run are on build `da6a3dc2`; the 394 sheets all passed. The
+  release differs from it only in `common/title.enc` (the title menu's labels, 5 px lower): its two title scenes were
+  shot again and their sheet reviewed, the rest is waived in `work/qa/manifest.tsv.waive`.
+- **Human QA:** the owner opened the build in the windowed PPSSPP and reported only the title menu (`docs/bugs.md`);
+  the game past the title has not been played by a person. The skill's `humanqa.py` has no PSP support: F2 in the
+  window (save state + picture) was the report key. The owner's save is in `work/saves/owner/`.
+- **Next:** nothing to build. Player reports come in as GitHub issues. After `tools/clean.py`: `build.py` makes the ISO
+  again, `fetch_emu.py ppsspp` and `xdelta3` the tools.
 - **After any edit** to `script/`, `tools/` or `gfx/`: `qa_gate.py scope` names the scenes to tour again; then
   `qasheets.py`, `qa_gate.py init`, `todo` and `vqa.py` for the sheets that changed (`docs/re/debug.md`). `git add` new
   tools before `init`: its snapshot holds tracked files only, so a tool committed later makes every sheet stale.
@@ -42,7 +48,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not tested:** real PSP hardware; the PSP's own save menu (PPSSPPHeadless has none); keyboard input in the windowed
   `tools/ppsspp/` (would need the owner's desktop).
 - **Open bugs:** none.
-- **Waiting on the user** (not urgent): the redrawn pictures in `gfx/` still hold the game's own art around the English.
-  The repo is private today; if it is ever made public, decide first whether they may stay in it (the same goes for
-  the 4 screenshots in `docs/screenshots/`).
-  The README's clone URL is the private repo's (`mtlgames/bakumatsu-revolution-en`).
+- **Waiting on the user:** nothing.
